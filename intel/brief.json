@@ -1,26 +1,26 @@
 {
-  "fecha": "2026-11-28",
+  "fecha": "2026-11-29",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Iraníes muertos en Kuwait",
-      "valor": "2 técnicos",
-      "fuente": "Gulf News"
+      "etiqueta": "Aranceles EE. UU. máx.",
+      "valor": "40 %",
+      "fuente": "The Star"
     },
     {
-      "etiqueta": "Aranceles EE. UU. a China",
-      "valor": "hasta 40 %",
+      "etiqueta": "Ataques largo alcance Ucrania",
+      "valor": "500",
       "fuente": "The Guardian"
     },
     {
-      "etiqueta": "Ingresos Nvidia Q3 FY27",
-      "valor": "115.800 M$",
-      "fuente": "Forbes"
+      "etiqueta": "Deuda CoreWeave",
+      "valor": "47.000 M$",
+      "fuente": "The Guardian"
     },
     {
-      "etiqueta": "M&A España 9M 2026",
-      "valor": "73.803 M€",
-      "fuente": "AGM Abogados"
+      "etiqueta": "Inversión Arvica",
+      "valor": "28 M$",
+      "fuente": "Dealroom News"
     }
   ],
   "horizontes": [
@@ -30,37 +30,41 @@
     },
     {
       "horizonte": "Esta semana",
-      "n": 3
+      "n": 8
     },
     {
       "horizonte": "Este mes",
-      "n": 5
+      "n": 4
     }
   ],
   "radar": null,
   "elaboracion": {
     "investigacion": "Gemini",
     "redaccion": [
-      "Nemotron"
+      "GLM"
     ],
     "revision": null,
-    "texto": "Investigación: Gemini · Redacción: Nemotron"
+    "texto": "Investigación: Gemini · Redacción: GLM"
   },
   "secciones": [
     {
       "titulo": "Hoy",
       "lineas": [
         {
-          "texto": "Irán negó formalmente su implicación en el ataque con drones del 26 de noviembre contra una instalación de defensa antiaérea en Kuwait que causó la muerte de dos técnicos italianos de Rheinmetall, mientras Kuwait convocaba al embajador iraní para entregarle una nota de protesta. Simultáneamente, las defensas aéreas saudíes interceptaron un misil de crucero hutí dirigido a Riad y un ataque contra una refinería en Jazan mató a un trabajador nepalí, obligando a suspender operaciones temporalmente",
-          "fuente": "Gulf News"
+          "texto": "La Casa Blanca eleva la apuesta comercial: la propuesta del USTR del 25 de noviembre contempla aranceles de hasta el 20 % sobre 14 economías con picos del 40 % si expira la tregua el 10 de enero de 2027, lo que ha provocado la réplica inmediata de Pekín y Brasil",
+          "fuente": "The Star"
         },
         {
-          "texto": "El Ministerio de Comercio de China advirtió que se reserva el derecho a adoptar «medidas necesarias» para defender sus intereses tras la propuesta de la administración Trump de imponer aranceles de hasta el 20 % a 14 economías bajo la Sección 301, lo que elevaría los gravámenes totales sobre bienes chinos hasta el 40 % si no se prorroga la tregua antes del 10 de enero",
-          "fuente": "The Guardian"
+          "texto": "Irán advierte formalmente a Corea del Sur contra ampliar su presencia naval en el Golfo de Omán, amenazando rutas por donde Seúl importa el 70 % de su crudo",
+          "fuente": "The National News"
         },
         {
-          "texto": "El BCE publicó las actas de su reunión de los días 28 y 29 de octubre, revelando que un gran número de miembros del Consejo de Gobierno abogaba ya entonces por endurecer los tipos debido a las presiones inflacionistas persistentes de la energía y al coste del ciclo de inversiones en IA financiado con deuda",
-          "fuente": "European Central Bank"
+          "texto": "En España, el presidente de M&A Fusiones y Adquisiciones, Jordi Alberich, subraya en el 40.º aniversario de la firma que las fusiones entre pymes son la vía más eficaz para dotar de tamaño y productividad al tejido empresarial ante la contracción del mercado",
+          "fuente": "La Vanguardia"
+        },
+        {
+          "texto": "En infraestructura de IA, la australiana Arvica cierra 28 millones de dólares para desplegar en Queensland racks refrigerados por líquido de hasta 250 kW con GPUs Nvidia H200, B200 y B300",
+          "fuente": "Dealroom News"
         }
       ]
     },
@@ -68,16 +72,20 @@
       "titulo": "Esta semana",
       "lineas": [
         {
-          "texto": "La USTR desveló el 25 de noviembre un paquete de aranceles de la Sección 301 contra 16 economías por capacidad industrial excedente, con Vietnam hasta el 35 %, India el 25 %, Singapur el 20 % y Japón, Corea del Sur, Taiwán y la UE enfrentando topes de hasta el 15 %",
-          "fuente": "TIME"
+          "texto": "Ucrania ha ejecutado cerca de 500 ataques de largo alcance (>500 km) contra territorio ruso en 2026, superando el acumulado de los cuatro primeros años de guerra; simultáneamente, Rusia consolidó una ganancia neta de 39 millas cuadradas en cuatro semanas, alcanzando el control del 19 % del país (45.244 millas cuadradas). En Oriente Medio, Arabia Saudí interceptó un misil hutí contra Riad mientras se registraban ataques en Saná y el puerto de Mokha, manteniendo en alerta el estrecho de Bab el-Mandeb",
+          "fuente": "The Guardian, Critical Threats, Gulf News"
         },
         {
-          "texto": "Datos de ACLED revelan que Ucrania ha lanzado cerca de 500 ataques de largo alcance (más de 500 km) contra territorio ruso en 2026, más que en los primeros cuatro años de guerra combinados, alcanzando objetivos en Moscú, San Petersburgo y Siberia",
-          "fuente": "The Guardian"
+          "texto": "El USTR abrió consultas públicas hasta el 5 de enero de 2027 sobre el paquete de la Sección 301 que fija un 15 % base para la UE y un 20 % escalable al 40 % para China",
+          "fuente": "Holland & Knight"
         },
         {
-          "texto": "Los mercados de derivados e índices OIS reflejan apuestas de que los tipos oficiales de la Fed, el BCE y el Banco de Inglaterra se mantendrán elevados hasta bien entrado 2031 debido al suelo estructural de la inflación energética y la intensa competencia por la financiación de infraestructuras tecnológicas",
-          "fuente": "KuCoin Research"
+          "texto": "El BCE advierte en sus actas de octubre que el repunte energético por encima del escenario adverso y el coste del ciclo de IA financiado con deuda intensifican las presiones inflacionistas; su encuesta de expectativas sitúa la inflación percibida a 12 meses en el 4,1 %, máximos desde julio de 2024",
+          "fuente": "European Central Bank, European Union"
+        },
+        {
+          "texto": "En IA y tecnología, las nuevas restricciones estadounidenses de chips y anti-destilación (vigentes desde el 19 de noviembre para clústeres >750 H100) retrasan lanzamientos chinos como el GLM-5.5 de Z.AI y modelos de Moonshot AI; en infraestructura, CoreWeave acumula 47.000 millones de dólares de deuda (10.000 exigibles en 2027) y pierde 709 millones trimestrales con 3.600 millones de ingresos, reflejando la tensión financiera de la construcción masiva de centros de datos",
+          "fuente": "MLQ.ai, The Guardian"
         }
       ]
     },
@@ -85,20 +93,20 @@
       "titulo": "Este mes",
       "lineas": [
         {
-          "texto": "El mercado transaccional español acumuló 73.803 millones de euros en 2.261 operaciones hasta el cierre del tercer trimestre de 2026, una contracción del 15 % en número pero una moderación de la caída en valor al 6 % interanual. El sector inmobiliario lideró la actividad con 510 transacciones, seguido por Internet, Software y Servicios IT (203) y Servicios de Apoyo Empresarial (168), mientras Estados Unidos se afianzó como principal inversor extranjero con 110 operaciones y 7.717 millones de euros",
-          "fuente": "AGM Abogados"
+          "texto": "El mercado transaccional español acumula 2.261 operaciones por 73.803 millones de euros hasta septiembre, con una caída del 15 % en volumen pero un desplazamiento claro hacia el lower mid-market y reestructuraciones",
+          "fuente": "Forbes España"
         },
         {
-          "texto": "La cumbre UE-Reino Unido del 20 de noviembre concluyó con un nuevo paquete de medidas para reconfigurar la relación post-Brexit, destacando un acuerdo clave sobre medidas sanitarias y fitosanitarias (SPS) que reduce barreras al comercio agroalimentario desde la aprobación del Marco de Windsor",
-          "fuente": "Irish Exporters / Trade Policy Analysis"
+          "texto": "La compraventa de despachos y asesorías crece un 15 % en el tercer trimestre frente a la caída general del M&A, impulsada por private equity y grandes grupos que buscan talento recurrente y tecnología",
+          "fuente": "Confilegal"
         },
         {
-          "texto": "El BCE publicó su Financial Stability Review de noviembre advirtiendo de las vulnerabilidades acumuladas en los balances soberanos de la eurozona, el aumento de los costes de financiación de la deuda pública y los riesgos sistémicos derivados de las valoraciones hiperinfladas del ciclo de inversiones en IA y su interconexión con el sector financiero no bancario",
-          "fuente": "European Central Bank"
+          "texto": "En regulación, Reino Unido y la UE imponen mandatos de gobernanza más estrictos sobre riesgo de \"pérdida de control\" en modelos fundacionales, obligando a directivos a certificar cumplimiento bajo marcos de gestión de riesgos tecnológicos",
+          "fuente": "Stephenson Harwood"
         },
         {
-          "texto": "A principios de noviembre se oficializó el tercer encuentro del año entre Donald Trump y Xi Jinping en Shenzhen, antes de que las tensiones comerciales repuntasen a finales de mes con el anuncio de nuevos aranceles punitivos por parte de la administración estadounidense",
-          "fuente": "South China Morning Post"
+          "texto": "La capacidad global de computación para IA se duplica cada 9 meses; gigacampus como Colossus 2 de xAI (946 MW) y Stargate Abilene de OpenAI (824 MW) lideran un consumo que la AIE proyecta en 950 TWh para 2030",
+          "fuente": "Fello AI"
         }
       ]
     },
@@ -110,13 +118,21 @@
           "titulo": "Edges para CT Advisory",
           "lineas": [
             {
-              "texto": "El lower mid-market español (500.000 €, 10 M€ facturación) concentra el mayor apetito de private equity y family offices con múltiplos muy diferenciados por sector y exigencia creciente de rigor legal en due diligence, creando pipeline estructural para asesoramiento especializado. La entrada del fondo italiano 21 Invest mediante la adquisición de Grupo Celesa (herramientas de precisión, Bizkaia) confirma el apetito transfronterizo por activos industriales medianos defensivos, replicable en roll-ups sectoriales. EE. UU. se consolida como primer inversor extranjero en España (110 deals, 7.717 M€), reforzando el corredor transatlántico para cross-border M&A",
-              "fuente": "Avrio Advocati, Albia IMAP, AGM Abogados"
+              "texto": "El lower mid-market español concentra el apetito de private equity y family offices (47,2 % de cartera en privados, 68 % quieren subir exposición) con múltiplos diferenciados y exigencia creciente de rigor en due diligence",
+              "fuente": "La Razón, Forbes España"
+            },
+            {
+              "texto": "La compra de asesorías crece un 15 % impulsada por fondos que buscan integrar talento y cartera recurrente, replicable en roll-ups sectoriales",
+              "fuente": "Confilegal"
+            },
+            {
+              "texto": "EE. UU. se afianza como primer inversor extranjero en España, reforzando el corredor transatlántico para cross-border M&A",
+              "fuente": "Forbes España"
             }
           ]
         }
       ]
     }
   ],
-  "markdown": "## Hoy\nIrán negó formalmente su implicación en el ataque con drones del 26 de noviembre contra una instalación de defensa antiaérea en Kuwait que causó la muerte de dos técnicos italianos de Rheinmetall, mientras Kuwait convocaba al embajador iraní para entregarle una nota de protesta. Simultáneamente, las defensas aéreas saudíes interceptaron un misil de crucero hutí dirigido a Riad y un ataque contra una refinería en Jazan mató a un trabajador nepalí, obligando a suspender operaciones temporalmente.\n\nEl Ministerio de Comercio de China advirtió que se reserva el derecho a adoptar «medidas necesarias» para defender sus intereses tras la propuesta de la administración Trump de imponer aranceles de hasta el 20 % a 14 economías bajo la Sección 301, lo que elevaría los gravámenes totales sobre bienes chinos hasta el 40 % si no se prorroga la tregua antes del 10 de enero.\n\nEl BCE publicó las actas de su reunión de los días 28 y 29 de octubre, revelando que un gran número de miembros del Consejo de Gobierno abogaba ya entonces por endurecer los tipos debido a las presiones inflacionistas persistentes de la energía y al coste del ciclo de inversiones en IA financiado con deuda.\n\nFuentes: Gulf News, The Guardian, European Central Bank\n\n## Esta semana\nLa USTR desveló el 25 de noviembre un paquete de aranceles de la Sección 301 contra 16 economías por capacidad industrial excedente, con Vietnam hasta el 35 %, India el 25 %, Singapur el 20 % y Japón, Corea del Sur, Taiwán y la UE enfrentando topes de hasta el 15 %.\n\nDatos de ACLED revelan que Ucrania ha lanzado cerca de 500 ataques de largo alcance (más de 500 km) contra territorio ruso en 2026, más que en los primeros cuatro años de guerra combinados, alcanzando objetivos en Moscú, San Petersburgo y Siberia.\n\nLos mercados de derivados e índices OIS reflejan apuestas de que los tipos oficiales de la Fed, el BCE y el Banco de Inglaterra se mantendrán elevados hasta bien entrado 2031 debido al suelo estructural de la inflación energética y la intensa competencia por la financiación de infraestructuras tecnológicas.\n\nFuentes: TIME, The Guardian, KuCoin Research\n\n## Este mes\nEl mercado transaccional español acumuló 73.803 millones de euros en 2.261 operaciones hasta el cierre del tercer trimestre de 2026, una contracción del 15 % en número pero una moderación de la caída en valor al 6 % interanual. El sector inmobiliario lideró la actividad con 510 transacciones, seguido por Internet, Software y Servicios IT (203) y Servicios de Apoyo Empresarial (168), mientras Estados Unidos se afianzó como principal inversor extranjero con 110 operaciones y 7.717 millones de euros.\n\nLa cumbre UE-Reino Unido del 20 de noviembre concluyó con un nuevo paquete de medidas para reconfigurar la relación post-Brexit, destacando un acuerdo clave sobre medidas sanitarias y fitosanitarias (SPS) que reduce barreras al comercio agroalimentario desde la aprobación del Marco de Windsor.\n\nEl BCE publicó su Financial Stability Review de noviembre advirtiendo de las vulnerabilidades acumuladas en los balances soberanos de la eurozona, el aumento de los costes de financiación de la deuda pública y los riesgos sistémicos derivados de las valoraciones hiperinfladas del ciclo de inversiones en IA y su interconexión con el sector financiero no bancario.\n\nA principios de noviembre se oficializó el tercer encuentro del año entre Donald Trump y Xi Jinping en Shenzhen, antes de que las tensiones comerciales repuntasen a finales de mes con el anuncio de nuevos aranceles punitivos por parte de la administración estadounidense.\n\nFuentes: AGM Abogados, Irish Exporters / Trade Policy Analysis, European Central Bank, South China Morning Post\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nEl lower mid-market español (500.000 €, 10 M€ facturación) concentra el mayor apetito de private equity y family offices con múltiplos muy diferenciados por sector y exigencia creciente de rigor legal en due diligence, creando pipeline estructural para asesoramiento especializado. La entrada del fondo italiano 21 Invest mediante la adquisición de Grupo Celesa (herramientas de precisión, Bizkaia) confirma el apetito transfronterizo por activos industriales medianos defensivos, replicable en roll-ups sectoriales. EE. UU. se consolida como primer inversor extranjero en España (110 deals, 7.717 M€), reforzando el corredor transatlántico para cross-border M&A.\n\nFuentes: Avrio Advocati, Albia IMAP, AGM Abogados"
+  "markdown": "## Hoy\nLa Casa Blanca eleva la apuesta comercial: la propuesta del USTR del 25 de noviembre contempla aranceles de hasta el 20 % sobre 14 economías con picos del 40 % si expira la tregua el 10 de enero de 2027, lo que ha provocado la réplica inmediata de Pekín y Brasil.\n\nIrán advierte formalmente a Corea del Sur contra ampliar su presencia naval en el Golfo de Omán, amenazando rutas por donde Seúl importa el 70 % de su crudo.\n\nEn España, el presidente de M&A Fusiones y Adquisiciones, Jordi Alberich, subraya en el 40.º aniversario de la firma que las fusiones entre pymes son la vía más eficaz para dotar de tamaño y productividad al tejido empresarial ante la contracción del mercado.\n\nEn infraestructura de IA, la australiana Arvica cierra 28 millones de dólares para desplegar en Queensland racks refrigerados por líquido de hasta 250 kW con GPUs Nvidia H200, B200 y B300.\n\nFuentes: The Star, The National News, La Vanguardia, Dealroom News\n\n## Esta semana\nUcrania ha ejecutado cerca de 500 ataques de largo alcance (>500 km) contra territorio ruso en 2026, superando el acumulado de los cuatro primeros años de guerra; simultáneamente, Rusia consolidó una ganancia neta de 39 millas cuadradas en cuatro semanas, alcanzando el control del 19 % del país (45.244 millas cuadradas). En Oriente Medio, Arabia Saudí interceptó un misil hutí contra Riad mientras se registraban ataques en Saná y el puerto de Mokha, manteniendo en alerta el estrecho de Bab el-Mandeb.\n\nEl USTR abrió consultas públicas hasta el 5 de enero de 2027 sobre el paquete de la Sección 301 que fija un 15 % base para la UE y un 20 % escalable al 40 % para China.\n\nEl BCE advierte en sus actas de octubre que el repunte energético por encima del escenario adverso y el coste del ciclo de IA financiado con deuda intensifican las presiones inflacionistas; su encuesta de expectativas sitúa la inflación percibida a 12 meses en el 4,1 %, máximos desde julio de 2024.\n\nEn IA y tecnología, las nuevas restricciones estadounidenses de chips y anti-destilación (vigentes desde el 19 de noviembre para clústeres >750 H100) retrasan lanzamientos chinos como el GLM-5.5 de Z.AI y modelos de Moonshot AI; en infraestructura, CoreWeave acumula 47.000 millones de dólares de deuda (10.000 exigibles en 2027) y pierde 709 millones trimestrales con 3.600 millones de ingresos, reflejando la tensión financiera de la construcción masiva de centros de datos.\n\nFuentes: The Guardian, Critical Threats, Gulf News, Holland & Knight, European Central Bank, European Union, MLQ.ai\n\n## Este mes\nEl mercado transaccional español acumula 2.261 operaciones por 73.803 millones de euros hasta septiembre, con una caída del 15 % en volumen pero un desplazamiento claro hacia el lower mid-market y reestructuraciones.\n\nLa compraventa de despachos y asesorías crece un 15 % en el tercer trimestre frente a la caída general del M&A, impulsada por private equity y grandes grupos que buscan talento recurrente y tecnología.\n\nEn regulación, Reino Unido y la UE imponen mandatos de gobernanza más estrictos sobre riesgo de \"pérdida de control\" en modelos fundacionales, obligando a directivos a certificar cumplimiento bajo marcos de gestión de riesgos tecnológicos.\n\nLa capacidad global de computación para IA se duplica cada 9 meses; gigacampus como Colossus 2 de xAI (946 MW) y Stargate Abilene de OpenAI (824 MW) lideran un consumo que la AIE proyecta en 950 TWh para 2030.\n\nFuentes: Forbes España, Confilegal, Stephenson Harwood, Fello AI\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nEl lower mid-market español concentra el apetito de private equity y family offices (47,2 % de cartera en privados, 68 % quieren subir exposición) con múltiplos diferenciados y exigencia creciente de rigor en due diligence.\n\nLa compra de asesorías crece un 15 % impulsada por fondos que buscan integrar talento y cartera recurrente, replicable en roll-ups sectoriales.\n\nEE. UU. se afianza como primer inversor extranjero en España, reforzando el corredor transatlántico para cross-border M&A.\n\nFuentes: La Razón, Forbes España, Confilegal"
 }
