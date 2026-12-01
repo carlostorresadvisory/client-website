@@ -1,70 +1,66 @@
 {
-  "fecha": "2026-11-29",
+  "fecha": "2026-12-01",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Aranceles EE. UU. máx.",
-      "valor": "40 %",
-      "fuente": "The Star"
+      "etiqueta": "Prob. subida BCE 25 pb (17-dic)",
+      "valor": "95%",
+      "fuente": "ECB Watch"
     },
     {
-      "etiqueta": "Ataques largo alcance Ucrania",
-      "valor": "500",
-      "fuente": "The Guardian"
+      "etiqueta": "Pérdidas Rusia acumuladas",
+      "valor": "1,66 M efectivos",
+      "fuente": "ArmyInform"
     },
     {
-      "etiqueta": "Deuda CoreWeave",
-      "valor": "47.000 M$",
-      "fuente": "The Guardian"
+      "etiqueta": "M&A España 9M 2026",
+      "valor": "73.803 M€ (-6%)",
+      "fuente": "AGM Abogados"
     },
     {
-      "etiqueta": "Inversión Arvica",
-      "valor": "28 M$",
-      "fuente": "Dealroom News"
+      "etiqueta": "Brent semanal",
+      "valor": "96,70 $/bbl (+4,5%)",
+      "fuente": "Anadolu Agency"
     }
   ],
   "horizontes": [
     {
       "horizonte": "Hoy",
-      "n": 4
+      "n": 6
     },
     {
       "horizonte": "Esta semana",
-      "n": 8
+      "n": 6
     },
     {
       "horizonte": "Este mes",
-      "n": 4
+      "n": 3
     }
   ],
   "radar": null,
   "elaboracion": {
     "investigacion": "Gemini",
     "redaccion": [
-      "GLM"
+      "Nemotron"
     ],
     "revision": null,
-    "texto": "Investigación: Gemini · Redacción: GLM"
+    "texto": "Investigación: Gemini · Redacción: Nemotron"
   },
   "secciones": [
     {
       "titulo": "Hoy",
       "lineas": [
         {
-          "texto": "La Casa Blanca eleva la apuesta comercial: la propuesta del USTR del 25 de noviembre contempla aranceles de hasta el 20 % sobre 14 economías con picos del 40 % si expira la tregua el 10 de enero de 2027, lo que ha provocado la réplica inmediata de Pekín y Brasil",
-          "fuente": "The Star"
+          "texto": "Estonia cierra desde hoy sus pasos fronterizos viales y peatonales con Rusia tras el ataque frustrado contra un fabricante estonio de drones; la medida se reevaluará en junio de 2027 y no afecta al transporte ferroviario de mercancías. En el frente militar, Rusia suma 1.658.374 bajas totales y 53.039 sistemas de artillería perdidos, con 2.031 efectivos adicionales en las últimas 24 horas",
+          "fuente": "ISW, ArmyInform"
         },
         {
-          "texto": "Irán advierte formalmente a Corea del Sur contra ampliar su presencia naval en el Golfo de Omán, amenazando rutas por donde Seúl importa el 70 % de su crudo",
-          "fuente": "The National News"
+          "texto": "Tras las elecciones del 29-N, Alberto Núñez Feijóo (PP, 132-134 escaños) se encamina a una investidura con mayoría absoluta de 186 escaños sumando a Vox (52), mientras Pedro Sánchez dimite como secretario general del PSOE y renuncia a su acta de diputado; China ha tomado nota de los resultados y muestra disposición a mantener la asociación estratégica bilateral",
+          "fuente": "RTVE.es, El País"
         },
         {
-          "texto": "En España, el presidente de M&A Fusiones y Adquisiciones, Jordi Alberich, subraya en el 40.º aniversario de la firma que las fusiones entre pymes son la vía más eficaz para dotar de tamaño y productividad al tejido empresarial ante la contracción del mercado",
-          "fuente": "La Vanguardia"
-        },
-        {
-          "texto": "En infraestructura de IA, la australiana Arvica cierra 28 millones de dólares para desplegar en Queensland racks refrigerados por líquido de hasta 250 kW con GPUs Nvidia H200, B200 y B300",
-          "fuente": "Dealroom News"
+          "texto": "Nvidia reorganiza su cúpula de cumplimiento creando el cargo de Chief Compliance Officer bajo supervisión directa de Jensen Huang y el consejo, y nombra un vicepresidente de inteligencia global enfocado en seguridad nacional ante sus comparecencias en el Congreso de EE. UU. esta semana; Jefferies sitúa a Google como líder del ecosistema de modelos de IA por sus avances con Gemini Neon",
+          "fuente": "Briefs Finance, Oninvest"
         }
       ]
     },
@@ -72,20 +68,16 @@
       "titulo": "Esta semana",
       "lineas": [
         {
-          "texto": "Ucrania ha ejecutado cerca de 500 ataques de largo alcance (>500 km) contra territorio ruso en 2026, superando el acumulado de los cuatro primeros años de guerra; simultáneamente, Rusia consolidó una ganancia neta de 39 millas cuadradas en cuatro semanas, alcanzando el control del 19 % del país (45.244 millas cuadradas). En Oriente Medio, Arabia Saudí interceptó un misil hutí contra Riad mientras se registraban ataques en Saná y el puerto de Mokha, manteniendo en alerta el estrecho de Bab el-Mandeb",
-          "fuente": "The Guardian, Critical Threats, Gulf News"
+          "texto": "La USTR impuso el 25 de noviembre hallazgos bajo la Sección 301 contra 14 economías, UE, Japón, Corea del Sur y China incluidas, por exceso de capacidad estructural, proponiendo techos arancelarios de hasta el 15% para la UE y del 35%-40% para terceros países, con comentarios hasta el 5 de enero de 2027 y audiencias el 25 de enero; en paralelo, Departamento de Estado y USTR alertaron el 30 de noviembre del deterioro del clima de inversión en China tras seis nuevos decretos de Pekín",
+          "fuente": "Troutman Pepper Locke, Al Jazeera"
         },
         {
-          "texto": "El USTR abrió consultas públicas hasta el 5 de enero de 2027 sobre el paquete de la Sección 301 que fija un 15 % base para la UE y un 20 % escalable al 40 % para China",
-          "fuente": "Holland & Knight"
+          "texto": "Los mercados descuentan un 95% de probabilidad de que el BCE suba 25 pb el 17 de diciembre (depósito al 2,75%) por presiones inflacionistas persistentes; la Reserva Federal camina hacia su reunión del 9 de diciembre con expectativas firmes de elevar los tipos al rango 4,00%-4,25%",
+          "fuente": "ECB Watch, Around Prague"
         },
         {
-          "texto": "El BCE advierte en sus actas de octubre que el repunte energético por encima del escenario adverso y el coste del ciclo de IA financiado con deuda intensifican las presiones inflacionistas; su encuesta de expectativas sitúa la inflación percibida a 12 meses en el 4,1 %, máximos desde julio de 2024",
-          "fuente": "European Central Bank, European Union"
-        },
-        {
-          "texto": "En IA y tecnología, las nuevas restricciones estadounidenses de chips y anti-destilación (vigentes desde el 19 de noviembre para clústeres >750 H100) retrasan lanzamientos chinos como el GLM-5.5 de Z.AI y modelos de Moonshot AI; en infraestructura, CoreWeave acumula 47.000 millones de dólares de deuda (10.000 exigibles en 2027) y pierde 709 millones trimestrales con 3.600 millones de ingresos, reflejando la tensión financiera de la construcción masiva de centros de datos",
-          "fuente": "MLQ.ai, The Guardian"
+          "texto": "El Brent cerró la semana en 96,70 $/bbl (+4,5% semanal) impulsado por la tensión en el Golfo Pérsico y ataques a infraestructuras energéticas que contrarrestan el superávit global previsto por la AIE; la ONU denunció el 30 de noviembre una política de \"confiscación masiva\" de más de 56.400 viviendas de ucranianos desplazados en territorios ocupados por Rusia",
+          "fuente": "Anadolu Agency, The Guardian"
         }
       ]
     },
@@ -93,20 +85,16 @@
       "titulo": "Este mes",
       "lineas": [
         {
-          "texto": "El mercado transaccional español acumula 2.261 operaciones por 73.803 millones de euros hasta septiembre, con una caída del 15 % en volumen pero un desplazamiento claro hacia el lower mid-market y reestructuraciones",
-          "fuente": "Forbes España"
+          "texto": "El Reglamento (UE) 2026/1744 (Digital Omnibus on AI) consolida los plazos del AI Act: obligaciones de transparencia y supervisión de GPAI vigentes desde agosto de 2026, y cita clave el 2 de diciembre de 2026 para marcado de contenido sintético y prohibiciones de deepfakes no consensuales, diferidas las obligaciones de alto riesgo a diciembre de 2027",
+          "fuente": "AI Act Service Desk"
         },
         {
-          "texto": "La compraventa de despachos y asesorías crece un 15 % en el tercer trimestre frente a la caída general del M&A, impulsada por private equity y grandes grupos que buscan talento recurrente y tecnología",
-          "fuente": "Confilegal"
+          "texto": "El conflicto en Oriente Medio y las repercusiones en el estrecho de Ormuz lastran las perspectivas macro de MENA; el FMI estima una contracción del 1,3% en 2026 antes de un rebote previsto para 2027",
+          "fuente": "Iran International"
         },
         {
-          "texto": "En regulación, Reino Unido y la UE imponen mandatos de gobernanza más estrictos sobre riesgo de \"pérdida de control\" en modelos fundacionales, obligando a directivos a certificar cumplimiento bajo marcos de gestión de riesgos tecnológicos",
-          "fuente": "Stephenson Harwood"
-        },
-        {
-          "texto": "La capacidad global de computación para IA se duplica cada 9 meses; gigacampus como Colossus 2 de xAI (946 MW) y Stargate Abilene de OpenAI (824 MW) lideran un consumo que la AIE proyecta en 950 TWh para 2030",
-          "fuente": "Fello AI"
+          "texto": "El private equity español acumula a comienzos de 2026 más de 32.979 compañías participadas, con un 34% superando los cinco años de antigüedad, lo que incrementa estructuralmente la presión vendedora y favorece operaciones de mercado secundario, continuation funds y desinversión en pymes maduras en el tramo final del año",
+          "fuente": "M&A Review"
         }
       ]
     },
@@ -118,21 +106,13 @@
           "titulo": "Edges para CT Advisory",
           "lineas": [
             {
-              "texto": "El lower mid-market español concentra el apetito de private equity y family offices (47,2 % de cartera en privados, 68 % quieren subir exposición) con múltiplos diferenciados y exigencia creciente de rigor en due diligence",
-              "fuente": "La Razón, Forbes España"
-            },
-            {
-              "texto": "La compra de asesorías crece un 15 % impulsada por fondos que buscan integrar talento y cartera recurrente, replicable en roll-ups sectoriales",
-              "fuente": "Confilegal"
-            },
-            {
-              "texto": "EE. UU. se afianza como primer inversor extranjero en España, reforzando el corredor transatlántico para cross-border M&A",
-              "fuente": "Forbes España"
+              "texto": "El giro regulatorio y fiscal previsto en España tras la mayoría absoluta PP-Vox, rebajas de carga impositiva y marco más favorable a banca, energía e inmobiliario, coincide con un mercado M&A en lower mid-market que, pese a caer un 6% en importe (73.803 M€ 9M 2026), mantiene volumen de 2.261 operaciones impulsado por fondos y family offices con presión vendedora estructural (32.979 participadas, 34% >5 años)",
+              "fuente": "El País, AGM Abogados, M&A Review"
             }
           ]
         }
       ]
     }
   ],
-  "markdown": "## Hoy\nLa Casa Blanca eleva la apuesta comercial: la propuesta del USTR del 25 de noviembre contempla aranceles de hasta el 20 % sobre 14 economías con picos del 40 % si expira la tregua el 10 de enero de 2027, lo que ha provocado la réplica inmediata de Pekín y Brasil.\n\nIrán advierte formalmente a Corea del Sur contra ampliar su presencia naval en el Golfo de Omán, amenazando rutas por donde Seúl importa el 70 % de su crudo.\n\nEn España, el presidente de M&A Fusiones y Adquisiciones, Jordi Alberich, subraya en el 40.º aniversario de la firma que las fusiones entre pymes son la vía más eficaz para dotar de tamaño y productividad al tejido empresarial ante la contracción del mercado.\n\nEn infraestructura de IA, la australiana Arvica cierra 28 millones de dólares para desplegar en Queensland racks refrigerados por líquido de hasta 250 kW con GPUs Nvidia H200, B200 y B300.\n\nFuentes: The Star, The National News, La Vanguardia, Dealroom News\n\n## Esta semana\nUcrania ha ejecutado cerca de 500 ataques de largo alcance (>500 km) contra territorio ruso en 2026, superando el acumulado de los cuatro primeros años de guerra; simultáneamente, Rusia consolidó una ganancia neta de 39 millas cuadradas en cuatro semanas, alcanzando el control del 19 % del país (45.244 millas cuadradas). En Oriente Medio, Arabia Saudí interceptó un misil hutí contra Riad mientras se registraban ataques en Saná y el puerto de Mokha, manteniendo en alerta el estrecho de Bab el-Mandeb.\n\nEl USTR abrió consultas públicas hasta el 5 de enero de 2027 sobre el paquete de la Sección 301 que fija un 15 % base para la UE y un 20 % escalable al 40 % para China.\n\nEl BCE advierte en sus actas de octubre que el repunte energético por encima del escenario adverso y el coste del ciclo de IA financiado con deuda intensifican las presiones inflacionistas; su encuesta de expectativas sitúa la inflación percibida a 12 meses en el 4,1 %, máximos desde julio de 2024.\n\nEn IA y tecnología, las nuevas restricciones estadounidenses de chips y anti-destilación (vigentes desde el 19 de noviembre para clústeres >750 H100) retrasan lanzamientos chinos como el GLM-5.5 de Z.AI y modelos de Moonshot AI; en infraestructura, CoreWeave acumula 47.000 millones de dólares de deuda (10.000 exigibles en 2027) y pierde 709 millones trimestrales con 3.600 millones de ingresos, reflejando la tensión financiera de la construcción masiva de centros de datos.\n\nFuentes: The Guardian, Critical Threats, Gulf News, Holland & Knight, European Central Bank, European Union, MLQ.ai\n\n## Este mes\nEl mercado transaccional español acumula 2.261 operaciones por 73.803 millones de euros hasta septiembre, con una caída del 15 % en volumen pero un desplazamiento claro hacia el lower mid-market y reestructuraciones.\n\nLa compraventa de despachos y asesorías crece un 15 % en el tercer trimestre frente a la caída general del M&A, impulsada por private equity y grandes grupos que buscan talento recurrente y tecnología.\n\nEn regulación, Reino Unido y la UE imponen mandatos de gobernanza más estrictos sobre riesgo de \"pérdida de control\" en modelos fundacionales, obligando a directivos a certificar cumplimiento bajo marcos de gestión de riesgos tecnológicos.\n\nLa capacidad global de computación para IA se duplica cada 9 meses; gigacampus como Colossus 2 de xAI (946 MW) y Stargate Abilene de OpenAI (824 MW) lideran un consumo que la AIE proyecta en 950 TWh para 2030.\n\nFuentes: Forbes España, Confilegal, Stephenson Harwood, Fello AI\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nEl lower mid-market español concentra el apetito de private equity y family offices (47,2 % de cartera en privados, 68 % quieren subir exposición) con múltiplos diferenciados y exigencia creciente de rigor en due diligence.\n\nLa compra de asesorías crece un 15 % impulsada por fondos que buscan integrar talento y cartera recurrente, replicable en roll-ups sectoriales.\n\nEE. UU. se afianza como primer inversor extranjero en España, reforzando el corredor transatlántico para cross-border M&A.\n\nFuentes: La Razón, Forbes España, Confilegal"
+  "markdown": "## Hoy\nEstonia cierra desde hoy sus pasos fronterizos viales y peatonales con Rusia tras el ataque frustrado contra un fabricante estonio de drones; la medida se reevaluará en junio de 2027 y no afecta al transporte ferroviario de mercancías. En el frente militar, Rusia suma 1.658.374 bajas totales y 53.039 sistemas de artillería perdidos, con 2.031 efectivos adicionales en las últimas 24 horas.\n\nTras las elecciones del 29-N, Alberto Núñez Feijóo (PP, 132-134 escaños) se encamina a una investidura con mayoría absoluta de 186 escaños sumando a Vox (52), mientras Pedro Sánchez dimite como secretario general del PSOE y renuncia a su acta de diputado; China ha tomado nota de los resultados y muestra disposición a mantener la asociación estratégica bilateral.\n\nNvidia reorganiza su cúpula de cumplimiento creando el cargo de Chief Compliance Officer bajo supervisión directa de Jensen Huang y el consejo, y nombra un vicepresidente de inteligencia global enfocado en seguridad nacional ante sus comparecencias en el Congreso de EE. UU. esta semana; Jefferies sitúa a Google como líder del ecosistema de modelos de IA por sus avances con Gemini Neon.\n\nFuentes: ISW, ArmyInform, RTVE.es, El País, Briefs Finance, Oninvest\n\n## Esta semana\nLa USTR impuso el 25 de noviembre hallazgos bajo la Sección 301 contra 14 economías, UE, Japón, Corea del Sur y China incluidas, por exceso de capacidad estructural, proponiendo techos arancelarios de hasta el 15% para la UE y del 35%-40% para terceros países, con comentarios hasta el 5 de enero de 2027 y audiencias el 25 de enero; en paralelo, Departamento de Estado y USTR alertaron el 30 de noviembre del deterioro del clima de inversión en China tras seis nuevos decretos de Pekín.\n\nLos mercados descuentan un 95% de probabilidad de que el BCE suba 25 pb el 17 de diciembre (depósito al 2,75%) por presiones inflacionistas persistentes; la Reserva Federal camina hacia su reunión del 9 de diciembre con expectativas firmes de elevar los tipos al rango 4,00%-4,25%.\n\nEl Brent cerró la semana en 96,70 $/bbl (+4,5% semanal) impulsado por la tensión en el Golfo Pérsico y ataques a infraestructuras energéticas que contrarrestan el superávit global previsto por la AIE; la ONU denunció el 30 de noviembre una política de \"confiscación masiva\" de más de 56.400 viviendas de ucranianos desplazados en territorios ocupados por Rusia.\n\nFuentes: Troutman Pepper Locke, Al Jazeera, ECB Watch, Around Prague, Anadolu Agency, The Guardian\n\n## Este mes\nEl Reglamento (UE) 2026/1744 (Digital Omnibus on AI) consolida los plazos del AI Act: obligaciones de transparencia y supervisión de GPAI vigentes desde agosto de 2026, y cita clave el 2 de diciembre de 2026 para marcado de contenido sintético y prohibiciones de deepfakes no consensuales, diferidas las obligaciones de alto riesgo a diciembre de 2027.\n\nEl conflicto en Oriente Medio y las repercusiones en el estrecho de Ormuz lastran las perspectivas macro de MENA; el FMI estima una contracción del 1,3% en 2026 antes de un rebote previsto para 2027.\n\nEl private equity español acumula a comienzos de 2026 más de 32.979 compañías participadas, con un 34% superando los cinco años de antigüedad, lo que incrementa estructuralmente la presión vendedora y favorece operaciones de mercado secundario, continuation funds y desinversión en pymes maduras en el tramo final del año.\n\nFuentes: AI Act Service Desk, Iran International, M&A Review\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nEl giro regulatorio y fiscal previsto en España tras la mayoría absoluta PP-Vox, rebajas de carga impositiva y marco más favorable a banca, energía e inmobiliario, coincide con un mercado M&A en lower mid-market que, pese a caer un 6% en importe (73.803 M€ 9M 2026), mantiene volumen de 2.261 operaciones impulsado por fondos y family offices con presión vendedora estructural (32.979 participadas, 34% >5 años).\n\nFuentes: El País, AGM Abogados, M&A Review"
 }
