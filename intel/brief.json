@@ -1,26 +1,26 @@
 {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Subida tipos Fed",
-      "valor": "86-97%",
-      "fuente": "SarkariResultine USA"
+      "etiqueta": "Bajas rusas acumuladas",
+      "valor": "1.665.157",
+      "fuente": "Ucrania"
+    },
+    {
+      "etiqueta": "Tipo RBI India",
+      "valor": "6%",
+      "fuente": "RBI"
     },
     {
       "etiqueta": "M&A España 9M",
-      "valor": "73.803 M€",
-      "fuente": "CincoDías"
+      "valor": "73.800 M€",
+      "fuente": "TTR/SpainCap"
     },
     {
-      "etiqueta": "PIB España 2026",
-      "valor": "2,6%",
-      "fuente": "Sigma Capital & Consulting"
-    },
-    {
-      "etiqueta": "Crecimiento empresas España",
-      "valor": "7%",
-      "fuente": "Informa D&B"
+      "etiqueta": "Inversión infraestructura IA EE.UU.",
+      "valor": "600.000 M$",
+      "fuente": "Nvidia"
     }
   ],
   "horizontes": [
@@ -30,7 +30,7 @@
     },
     {
       "horizonte": "Esta semana",
-      "n": 6
+      "n": 9
     },
     {
       "horizonte": "Este mes",
@@ -51,20 +51,16 @@
       "titulo": "Hoy",
       "lineas": [
         {
-          "texto": "La advertencia de Marco Rubio en la OTAN eleva el riesgo de contagio: la guerra en Ucrania puede \"metastasizar\" hacia territorio aliado tras los recientes impactos de misiles y drones, un escenario de peligrosidad \"casi inimaginable\"",
-          "fuente": "The Japan Times"
+          "texto": "El Banco Central de la India subió 50 puntos básicos su tipo de referencia hasta el 6% para contener la inflación importada por el bloqueo de Ormuz y el mal monzón, mientras Donald Trump presionaba públicamente a la Reserva Federal para que bajara los suyos",
+          "fuente": "RBI"
         },
         {
-          "texto": "Metralla de un misil de crucero interceptado hirió a cuatro personas en una torre de oficinas de Riad, con reivindicación hutí en paralelo a la intensificación naval en Ormuz",
-          "fuente": "The Guardian"
+          "texto": "Ucrania elevó a 1.665.157 las bajas rusas totales (+2.451 en 24 horas) y reportó nuevos ataques con drones sobre refinerías como Taneco",
+          "fuente": "Ucrania"
         },
         {
-          "texto": "Un tercer petrolero con diésel ruso amparado por el acuerdo tolerado por la administración Trump se alejó de aguas estadounidenses, tensando el cumplimiento del pacto Washington-Moscú",
-          "fuente": "The Guardian"
-        },
-        {
-          "texto": "Google DeepMind publicó la tarjeta de Gemini 4 Audio con sus capacidades Live y Live Translate y las evaluaciones de seguridad alineadas a IA responsable",
-          "fuente": "Google DeepMind"
+          "texto": "AWS lanzó AI Factories en re:Invent para ejecutar modelos de Anthropic y OpenAI en centros de datos propios con soberanía de datos garantizada por chips Nitro. Irán denunció nuevos petroleros afectados por minas marinas mientras Trump reivindicaba \"el mejor bloqueo naval de la historia\" en Ormuz sin desplegar fuerzas mayores",
+          "fuente": "AWS, Trump/Irán"
         }
       ]
     },
@@ -72,20 +68,20 @@
       "titulo": "Esta semana",
       "lineas": [
         {
-          "texto": "Los mercados descuentan con una probabilidad del 86-97% una subida de 25-50 pb de la Fed el 8-9 de diciembre, impulsada por inflación subyacente persistente del 0,3% mensual y rendimientos del bono a 10 años en el 5,05%",
-          "fuente": "SarkariResultine USA"
+          "texto": "La 33ª Reunión Ministerial de la OSCE en Lugano cerró el 3 de diciembre advirtiendo de un \"estado crítico\" de la seguridad europea tras el daño a la embajada alemana en Kiev, en paralelo a un ataque masivo ucraniano con cientos de drones sobre más de 20 regiones rusas y Moscú. Angela Merkel reclamó en Berlín autonomía diplomática europea frente a Rusia y criticó que las negociaciones dependan solo de los enviados estadounidenses Kushner y Witkoff",
+          "fuente": "OSCE, Tagesspiegel"
         },
         {
-          "texto": "El UK AI Safety Institute certificó que GPT-6 Astra y GPT-6.2 Astra resolvieron por completo su gama de ciberseguridad más exigente sin salvaguardas, con coste medio por solución de 168-429$. Amazon lanzó Ergo, su primer modelo de razonamiento agentico open-weight de 1,1 billones de parámetros (MoE) para ingeniería de software, disponible en Bedrock",
-          "fuente": "AI Safety Institute, No Code MBA"
+          "texto": "EE. UU. y la UE reactivaron en Bruselas el Diálogo sobre China tras casi dos años, mientras State, DHS y USTR advertían formalmente el 30 de noviembre de los riesgos de operar bajo los nuevos decretos chinos 834, 835, 837 y 839. Philip Lane abogó en Die Zeit por una subida de 25 pb del BCE el 17 de diciembre ante una inflación de la eurozona en el 3,7% en noviembre",
+          "fuente": "State/DHS/USTR, Die Zeit"
         },
         {
-          "texto": "La Comisión Europea proyecta PIB español del 2,6% en 2026 y 2,1% en 2027 con inflación al 3,3%, mientras industriales extranjeros (Lifco en Colortec, Talde en Elgorriaga) absorben pymes líderes. Indra cerró la venta de su consultoría MBC a Waterland PE y la filial BPO a Teknei, confirmando la rotación de activos en el mid-market ibérico",
-          "fuente": "Sigma Capital & Consulting, CNMV"
+          "texto": "Amazon presentó Ergo, modelo open-weight de 1,1 billones de parámetros optimizado para Trainium3, disponible gratis para descarga o en Bedrock a 1$/3$ por millón de tokens entrada/salida. Jensen Huang testificó en el Senado que los chips de Nvidia sufren contrabando a través de cadenas complejas y cifró en 600.000 millones de dólares la inversión en infraestructura de superinteligencia en EE. UU. en el último año, impulsando el 25% del crecimiento del PIB",
+          "fuente": "Amazon, Senado/Nvidia"
         },
         {
-          "texto": "Trump declaró que ya no busca acuerdo con Irán para terminar la guerra del Golfo, mientras Teherán promete romper el bloqueo naval estadounidense",
-          "fuente": "CBS News"
+          "texto": "En España, las elecciones del 29 de noviembre abrieron un compás de espera inversor aunque Uría y Garrigues ven estabilidad regulatoria hasta la constitución de Cortes el 23 de diciembre; Forvis Mazars y Mergermarket sitúan a España como segundo mercado del sur de Europa con 600 operaciones y 28.700 M€ en el primer tramo de 2026 (41% regional); Buenavista Equity Partners cerró el 71,2% de TIRYAQ Medical Group (13 M€ ingresos) e Investcorp Technology Partners entró en Connectif (marketing/IA)",
+          "fuente": "Uría/Garrigues, Forvis/Mergermarket, Buenavista/Investcorp"
         }
       ]
     },
@@ -93,12 +89,16 @@
       "titulo": "Este mes",
       "lineas": [
         {
-          "texto": "Forvis Mazars e InfoMergermarket sitúan a España como segundo mercado del sur de Europa en 1S 2026 con 600 operaciones por 28.700 M€ (+9% valor interanual), con private equity ejecutando transacciones regionales significativas. UBS detecta que el 60% de grandes patrimonios familiares globales prevé modificar su asignación estratégica en 12 meses, récord histórico, orientándose a infraestructuras, energía y participaciones directas",
-          "fuente": "Capital-Riesgo.es, La Razón"
+          "texto": "El cierre de Ormuz se consolidó como el choque macro adverso más persistente del trimestre, forzando re-ruteo logístico global y activación de defensas aéreas en Arabia Saudí. La USTR propuso el 25 de noviembre aranceles adicionales de hasta el 20% sobre productos chinos por exceso de capacidad industrial",
+          "fuente": "Golfo, USTR"
         },
         {
-          "texto": "Informa D&B registra 112.025 nuevas empresas en 10M 2026 (+7% interanual) con 5.150 M€ de capital (+12%), destacando 2.223 sociedades de alta tecnología (+5%). El coste de endeudamiento corporativo en la eurozona se mantuvo estable en octubre según el indicador sintético del BCE, sin descensos abruptos pese a la volatilidad soberana",
-          "fuente": "Informa D&B, European Central Bank"
+          "texto": "La Comisión Europea proyecta PIB español del 2,6% en 2026 y 2,1% en 2027 con inflación media al 3,9%. La proliferación de marcos de soberanía digital en UE y EE. UU. acelera despliegues on-premises y air-gapped en grandes corporaciones e infraestructuras críticas, reduciendo peso de nubes públicas multitenant",
+          "fuente": "Comisión UE, Regulación"
+        },
+        {
+          "texto": "TTR Data y SpainCap registran 2.261 operaciones y 73.800 M€ en 9M 2026 (-15% volumen interanual) con récord de dry powder de private equity (7.800 M€) y mayor valor medio en grandes acuerdos; el 43% de los deals cerrados en España tienen vendedor empresa familiar, impulsado por la jubilación de más de medio millón de empresarios sin relevo hacia 2030",
+          "fuente": "TTR/SpainCap"
         }
       ]
     },
@@ -110,17 +110,13 @@
           "titulo": "Edges para CT Advisory",
           "lineas": [
             {
-              "texto": "El M&A español cierra 9M 2026 en 2.261 deals por 73.803 M€ con foco inversor en activos con escala y valoración selectiva bajo presión regulatoria, mientras el 1S consolida a España como segundo destino del sur de Europa (600 ops, 28.700 M€, +9%) con PE activo",
-              "fuente": "CincoDías, Capital-Riesgo.es"
-            },
-            {
-              "texto": "El crecimiento empresarial (+7% nuevas sociedades, +12% capital, +5% alta tecnología) y el PIB al 2,6% dan fundamento macro a carve-outs industriales y sucesión como drivers estructurales. El 60% de family offices globales rotando hacia infraestructuras, energía y direct equity abre canal de co-inversión y buy-and-build en mid-market español",
-              "fuente": "Informa D&B, Sigma Capital & Consulting, La Razón"
+              "texto": "España cierra 9M 2026 con 2.261 deals por 73.800 M€ (-15% volumen, + valor medio) y 7.800 M€ de dry powder de PE, mientras Forvis/Mergermarket confirman 600 ops y 28.700 M€ en el primer tramo de 2026 (41% sur de Europa). Buenavista cierra 71,2% de TIRYAQ (13 M€ ingresos) e Investcorp entra en Connectif (IA/marketing), confirmando apetito por salud y software vertical. El 43% de deals tienen vendedor empresa familiar y medio millón de empresarios sin relevo hacia 2030 estructuran una pipeline de sucesión forzada. Elecciones del 29-N abren pausa táctica hasta constitución de Cortes el 23-D, con Uría/Garrigues señalando estabilidad regulatoria de fondo",
+              "fuente": "TTR/Forvis, Buenavista/Investcorp, TTR, Uría/Garrigues"
             }
           ]
         }
       ]
     }
   ],
-  "markdown": "## Hoy\nLa advertencia de Marco Rubio en la OTAN eleva el riesgo de contagio: la guerra en Ucrania puede \"metastasizar\" hacia territorio aliado tras los recientes impactos de misiles y drones, un escenario de peligrosidad \"casi inimaginable\".\n\nMetralla de un misil de crucero interceptado hirió a cuatro personas en una torre de oficinas de Riad, con reivindicación hutí en paralelo a la intensificación naval en Ormuz.\n\nUn tercer petrolero con diésel ruso amparado por el acuerdo tolerado por la administración Trump se alejó de aguas estadounidenses, tensando el cumplimiento del pacto Washington-Moscú.\n\nGoogle DeepMind publicó la tarjeta de Gemini 4 Audio con sus capacidades Live y Live Translate y las evaluaciones de seguridad alineadas a IA responsable.\n\nFuentes: The Japan Times, The Guardian, Google DeepMind\n\n## Esta semana\nLos mercados descuentan con una probabilidad del 86-97% una subida de 25-50 pb de la Fed el 8-9 de diciembre, impulsada por inflación subyacente persistente del 0,3% mensual y rendimientos del bono a 10 años en el 5,05%.\n\nEl UK AI Safety Institute certificó que GPT-6 Astra y GPT-6.2 Astra resolvieron por completo su gama de ciberseguridad más exigente sin salvaguardas, con coste medio por solución de 168-429$. Amazon lanzó Ergo, su primer modelo de razonamiento agentico open-weight de 1,1 billones de parámetros (MoE) para ingeniería de software, disponible en Bedrock.\n\nLa Comisión Europea proyecta PIB español del 2,6% en 2026 y 2,1% en 2027 con inflación al 3,3%, mientras industriales extranjeros (Lifco en Colortec, Talde en Elgorriaga) absorben pymes líderes. Indra cerró la venta de su consultoría MBC a Waterland PE y la filial BPO a Teknei, confirmando la rotación de activos en el mid-market ibérico.\n\nTrump declaró que ya no busca acuerdo con Irán para terminar la guerra del Golfo, mientras Teherán promete romper el bloqueo naval estadounidense.\n\nFuentes: SarkariResultine USA, AI Safety Institute, No Code MBA, Sigma Capital & Consulting, CNMV, CBS News\n\n## Este mes\nForvis Mazars e InfoMergermarket sitúan a España como segundo mercado del sur de Europa en 1S 2026 con 600 operaciones por 28.700 M€ (+9% valor interanual), con private equity ejecutando transacciones regionales significativas. UBS detecta que el 60% de grandes patrimonios familiares globales prevé modificar su asignación estratégica en 12 meses, récord histórico, orientándose a infraestructuras, energía y participaciones directas.\n\nInforma D&B registra 112.025 nuevas empresas en 10M 2026 (+7% interanual) con 5.150 M€ de capital (+12%), destacando 2.223 sociedades de alta tecnología (+5%). El coste de endeudamiento corporativo en la eurozona se mantuvo estable en octubre según el indicador sintético del BCE, sin descensos abruptos pese a la volatilidad soberana.\n\nFuentes: Capital-Riesgo.es, La Razón, Informa D&B, European Central Bank\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nEl M&A español cierra 9M 2026 en 2.261 deals por 73.803 M€ con foco inversor en activos con escala y valoración selectiva bajo presión regulatoria, mientras el 1S consolida a España como segundo destino del sur de Europa (600 ops, 28.700 M€, +9%) con PE activo.\n\nEl crecimiento empresarial (+7% nuevas sociedades, +12% capital, +5% alta tecnología) y el PIB al 2,6% dan fundamento macro a carve-outs industriales y sucesión como drivers estructurales. El 60% de family offices globales rotando hacia infraestructuras, energía y direct equity abre canal de co-inversión y buy-and-build en mid-market español.\n\nFuentes: CincoDías, Capital-Riesgo.es, Informa D&B, Sigma Capital & Consulting, La Razón"
+  "markdown": "## Hoy\nEl Banco Central de la India subió 50 puntos básicos su tipo de referencia hasta el 6% para contener la inflación importada por el bloqueo de Ormuz y el mal monzón, mientras Donald Trump presionaba públicamente a la Reserva Federal para que bajara los suyos.\n\nUcrania elevó a 1.665.157 las bajas rusas totales (+2.451 en 24 horas) y reportó nuevos ataques con drones sobre refinerías como Taneco.\n\nAWS lanzó AI Factories en re:Invent para ejecutar modelos de Anthropic y OpenAI en centros de datos propios con soberanía de datos garantizada por chips Nitro. Irán denunció nuevos petroleros afectados por minas marinas mientras Trump reivindicaba \"el mejor bloqueo naval de la historia\" en Ormuz sin desplegar fuerzas mayores.\n\nFuentes: RBI, Ucrania, AWS, Trump/Irán\n\n## Esta semana\nLa 33ª Reunión Ministerial de la OSCE en Lugano cerró el 3 de diciembre advirtiendo de un \"estado crítico\" de la seguridad europea tras el daño a la embajada alemana en Kiev, en paralelo a un ataque masivo ucraniano con cientos de drones sobre más de 20 regiones rusas y Moscú. Angela Merkel reclamó en Berlín autonomía diplomática europea frente a Rusia y criticó que las negociaciones dependan solo de los enviados estadounidenses Kushner y Witkoff.\n\nEE. UU. y la UE reactivaron en Bruselas el Diálogo sobre China tras casi dos años, mientras State, DHS y USTR advertían formalmente el 30 de noviembre de los riesgos de operar bajo los nuevos decretos chinos 834, 835, 837 y 839. Philip Lane abogó en Die Zeit por una subida de 25 pb del BCE el 17 de diciembre ante una inflación de la eurozona en el 3,7% en noviembre.\n\nAmazon presentó Ergo, modelo open-weight de 1,1 billones de parámetros optimizado para Trainium3, disponible gratis para descarga o en Bedrock a 1$/3$ por millón de tokens entrada/salida. Jensen Huang testificó en el Senado que los chips de Nvidia sufren contrabando a través de cadenas complejas y cifró en 600.000 millones de dólares la inversión en infraestructura de superinteligencia en EE. UU. en el último año, impulsando el 25% del crecimiento del PIB.\n\nEn España, las elecciones del 29 de noviembre abrieron un compás de espera inversor aunque Uría y Garrigues ven estabilidad regulatoria hasta la constitución de Cortes el 23 de diciembre; Forvis Mazars y Mergermarket sitúan a España como segundo mercado del sur de Europa con 600 operaciones y 28.700 M€ en el primer tramo de 2026 (41% regional); Buenavista Equity Partners cerró el 71,2% de TIRYAQ Medical Group (13 M€ ingresos) e Investcorp Technology Partners entró en Connectif (marketing/IA).\n\nFuentes: OSCE, Tagesspiegel, State/DHS/USTR, Die Zeit, Amazon, Senado/Nvidia, Uría/Garrigues, Forvis/Mergermarket, Buenavista/Investcorp\n\n## Este mes\nEl cierre de Ormuz se consolidó como el choque macro adverso más persistente del trimestre, forzando re-ruteo logístico global y activación de defensas aéreas en Arabia Saudí. La USTR propuso el 25 de noviembre aranceles adicionales de hasta el 20% sobre productos chinos por exceso de capacidad industrial.\n\nLa Comisión Europea proyecta PIB español del 2,6% en 2026 y 2,1% en 2027 con inflación media al 3,9%. La proliferación de marcos de soberanía digital en UE y EE. UU. acelera despliegues on-premises y air-gapped en grandes corporaciones e infraestructuras críticas, reduciendo peso de nubes públicas multitenant.\n\nTTR Data y SpainCap registran 2.261 operaciones y 73.800 M€ en 9M 2026 (-15% volumen interanual) con récord de dry powder de private equity (7.800 M€) y mayor valor medio en grandes acuerdos; el 43% de los deals cerrados en España tienen vendedor empresa familiar, impulsado por la jubilación de más de medio millón de empresarios sin relevo hacia 2030.\n\nFuentes: Golfo, USTR, Comisión UE, Regulación, TTR/SpainCap\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nEspaña cierra 9M 2026 con 2.261 deals por 73.800 M€ (-15% volumen, + valor medio) y 7.800 M€ de dry powder de PE, mientras Forvis/Mergermarket confirman 600 ops y 28.700 M€ en el primer tramo de 2026 (41% sur de Europa). Buenavista cierra 71,2% de TIRYAQ (13 M€ ingresos) e Investcorp entra en Connectif (IA/marketing), confirmando apetito por salud y software vertical. El 43% de deals tienen vendedor empresa familiar y medio millón de empresarios sin relevo hacia 2030 estructuran una pipeline de sucesión forzada. Elecciones del 29-N abren pausa táctica hasta constitución de Cortes el 23-D, con Uría/Garrigues señalando estabilidad regulatoria de fondo.\n\nFuentes: TTR/Forvis, Buenavista/Investcorp, TTR, Uría/Garrigues"
 }
