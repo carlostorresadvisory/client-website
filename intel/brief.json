@@ -1,40 +1,40 @@
 {
-  "fecha": "2026-12-04",
+  "fecha": "2026-12-05",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Bajas rusas acumuladas",
-      "valor": "1.665.157",
-      "fuente": "Ucrania"
+      "etiqueta": "PIB España 2026",
+      "valor": "2,6%",
+      "fuente": "OCDE"
     },
     {
-      "etiqueta": "Tipo RBI India",
-      "valor": "6%",
-      "fuente": "RBI"
+      "etiqueta": "Reservas gas Europa",
+      "valor": "64%",
+      "fuente": "Bloomberg"
     },
     {
-      "etiqueta": "M&A España 9M",
-      "valor": "73.800 M€",
-      "fuente": "TTR/SpainCap"
+      "etiqueta": "Brent",
+      "valor": "91,63 $/b",
+      "fuente": "LaSexta"
     },
     {
-      "etiqueta": "Inversión infraestructura IA EE.UU.",
-      "valor": "600.000 M$",
-      "fuente": "Nvidia"
+      "etiqueta": "Supervivencia pymes 5 años",
+      "valor": "41,9%",
+      "fuente": "CGE/Faedpyme"
     }
   ],
   "horizontes": [
     {
       "horizonte": "Hoy",
-      "n": 4
+      "n": 7
     },
     {
       "horizonte": "Esta semana",
-      "n": 9
+      "n": 7
     },
     {
       "horizonte": "Este mes",
-      "n": 6
+      "n": 4
     }
   ],
   "radar": null,
@@ -51,16 +51,20 @@
       "titulo": "Hoy",
       "lineas": [
         {
-          "texto": "El Banco Central de la India subió 50 puntos básicos su tipo de referencia hasta el 6% para contener la inflación importada por el bloqueo de Ormuz y el mal monzón, mientras Donald Trump presionaba públicamente a la Reserva Federal para que bajara los suyos",
-          "fuente": "RBI"
+          "texto": "El Cuerpo de Guardianes de la Revolución Islámica iraní confirmó la explosión de tres petroleros por minas marinas en Ormuz y el desvío de otros dos, mientras Trump reconoció la pérdida de un F-16 en la zona con rescate del piloto por dron marino. El Brent cerró la semana en 91,63 dólares, cayendo un 1,41% por las previsiones de superávit ante la demanda débil de China",
+          "fuente": "Proceso, LaSexta"
         },
         {
-          "texto": "Ucrania elevó a 1.665.157 las bajas rusas totales (+2.451 en 24 horas) y reportó nuevos ataques con drones sobre refinerías como Taneco",
-          "fuente": "Ucrania"
+          "texto": "En Rusia, el Centro Nuclear Federal confirmó cinco fallecidos en una explosión experimental en Sarov, oficialmente desvinculada de ataques ucranianos, mientras el Ministerio de Defensa propone elevar un 30% la prima de reclutamiento a 600.000 rublos (7.200 $) desde el 1 de enero de 2027 ante la escasez de efectivos",
+          "fuente": "Negocios.com, Meduza / Infobae"
         },
         {
-          "texto": "AWS lanzó AI Factories en re:Invent para ejecutar modelos de Anthropic y OpenAI en centros de datos propios con soberanía de datos garantizada por chips Nitro. Irán denunció nuevos petroleros afectados por minas marinas mientras Trump reivindicaba \"el mejor bloqueo naval de la historia\" en Ormuz sin desplegar fuerzas mayores",
-          "fuente": "AWS, Trump/Irán"
+          "texto": "La OCDE sitúa el crecimiento español en el 2,6% para 2026 con inflación media al 3,8%, confirmando expansión sólida pero persistencias de precios",
+          "fuente": "Diario Público"
+        },
+        {
+          "texto": "El exgobernador asistente del Banco de España impulsa con IE University una IA predictiva para anticipar decisiones del Consejo de Gobierno del BCE. Nvidia actualizó en su GTC de Washington el ecosistema local (RTX Spark, DGX Spark, OpenShell) para ejecutar grandes modelos abiertos en infraestructura propia sin depender de la nube",
+          "fuente": "El Confidencial, Infobae"
         }
       ]
     },
@@ -68,20 +72,20 @@
       "titulo": "Esta semana",
       "lineas": [
         {
-          "texto": "La 33ª Reunión Ministerial de la OSCE en Lugano cerró el 3 de diciembre advirtiendo de un \"estado crítico\" de la seguridad europea tras el daño a la embajada alemana en Kiev, en paralelo a un ataque masivo ucraniano con cientos de drones sobre más de 20 regiones rusas y Moscú. Angela Merkel reclamó en Berlín autonomía diplomática europea frente a Rusia y criticó que las negociaciones dependan solo de los enviados estadounidenses Kushner y Witkoff",
-          "fuente": "OSCE, Tagesspiegel"
+          "texto": "Marco Rubio advirtió en Bruselas a ministros de la OTAN del riesgo extremo de que la guerra en Ucrania se extienda a territorio aliado tras incidentes con misiles en Polonia y operaciones en el Mediterráneo, señalando que Moscú no se toma en serio un acuerdo de paz",
+          "fuente": "Pagina12"
         },
         {
-          "texto": "EE. UU. y la UE reactivaron en Bruselas el Diálogo sobre China tras casi dos años, mientras State, DHS y USTR advertían formalmente el 30 de noviembre de los riesgos de operar bajo los nuevos decretos chinos 834, 835, 837 y 839. Philip Lane abogó en Die Zeit por una subida de 25 pb del BCE el 17 de diciembre ante una inflación de la eurozona en el 3,7% en noviembre",
-          "fuente": "State/DHS/USTR, Die Zeit"
+          "texto": "Philip Lane declaró a Die Zeit que sería \"prudente\" una subida de 25 pb del BCE el 17 de diciembre (depósito al 2,75%), mientras el mercado descuenta movimiento idéntico de la Fed el 8-9 de diciembre",
+          "fuente": "El Economista, CaixaBank Research"
         },
         {
-          "texto": "Amazon presentó Ergo, modelo open-weight de 1,1 billones de parámetros optimizado para Trainium3, disponible gratis para descarga o en Bedrock a 1$/3$ por millón de tokens entrada/salida. Jensen Huang testificó en el Senado que los chips de Nvidia sufren contrabando a través de cadenas complejas y cifró en 600.000 millones de dólares la inversión en infraestructura de superinteligencia en EE. UU. en el último año, impulsando el 25% del crecimiento del PIB",
-          "fuente": "Amazon, Senado/Nvidia"
+          "texto": "El Informe Pyme 2026 del CGE y Faedpyme revela que solo el 41,9% de las empresas nacidas en 2018 seguían activas a cinco años (mortalidad del 58%), citando la elevada fiscalidad, incluidos 230 millones de coste de la tasa Google, como primer factor de cierre por delante del relevo generacional. BBVA Research prevé PIB español al 2,6% en 2026 y 2,2% en 2027",
+          "fuente": "Libre Mercado, BBVA Research"
         },
         {
-          "texto": "En España, las elecciones del 29 de noviembre abrieron un compás de espera inversor aunque Uría y Garrigues ven estabilidad regulatoria hasta la constitución de Cortes el 23 de diciembre; Forvis Mazars y Mergermarket sitúan a España como segundo mercado del sur de Europa con 600 operaciones y 28.700 M€ en el primer tramo de 2026 (41% regional); Buenavista Equity Partners cerró el 71,2% de TIRYAQ Medical Group (13 M€ ingresos) e Investcorp Technology Partners entró en Connectif (marketing/IA)",
-          "fuente": "Uría/Garrigues, Forvis/Mergermarket, Buenavista/Investcorp"
+          "texto": "CNBC documentó que chips Nvidia A800 (bajo control de exportación desde 2023) fueron integrados en satélites chinos (Chang Guang Satellite Technology) adquiridos por la Guardia Revolucionaria iraní para optimizar identificación de objetivos contra bases estadounidenses. Nvidia lanzó la familia de modelos abiertos Nemotron 4 el 1 de diciembre",
+          "fuente": "LaSexta, Forbes Centroamérica"
         }
       ]
     },
@@ -89,16 +93,20 @@
       "titulo": "Este mes",
       "lineas": [
         {
-          "texto": "El cierre de Ormuz se consolidó como el choque macro adverso más persistente del trimestre, forzando re-ruteo logístico global y activación de defensas aéreas en Arabia Saudí. La USTR propuso el 25 de noviembre aranceles adicionales de hasta el 20% sobre productos chinos por exceso de capacidad industrial",
-          "fuente": "Golfo, USTR"
+          "texto": "El bloqueo continuado de Ormuz desde febrero de 2026 reconfigura permanentemente rutas globales de GNL y crudo, impulsando la dependencia de suministros norteamericanos",
+          "fuente": "elEconomista.es"
         },
         {
-          "texto": "La Comisión Europea proyecta PIB español del 2,6% en 2026 y 2,1% en 2027 con inflación media al 3,9%. La proliferación de marcos de soberanía digital en UE y EE. UU. acelera despliegues on-premises y air-gapped en grandes corporaciones e infraestructuras críticas, reduciendo peso de nubes públicas multitenant",
-          "fuente": "Comisión UE, Regulación"
+          "texto": "Tanto la Fed como el BCE encaminan diciembre a cerrar con endurecimiento (depósito BCE al 2,75%, Fed funds hacia 4%-4,25%), revirtiendo expectativas de recortes de finales de 2025",
+          "fuente": "Raisin"
         },
         {
-          "texto": "TTR Data y SpainCap registran 2.261 operaciones y 73.800 M€ en 9M 2026 (-15% volumen interanual) con récord de dry powder de private equity (7.800 M€) y mayor valor medio en grandes acuerdos; el 43% de los deals cerrados en España tienen vendedor empresa familiar, impulsado por la jubilación de más de medio millón de empresarios sin relevo hacia 2030",
-          "fuente": "TTR/SpainCap"
+          "texto": "Bank of America proyecta para 2027 Brent hacia 80 $/b y recuperación de inventarios de gas, advirtiendo de vulnerabilidad geopolítica estructural que amenaza con picos de volatilidad",
+          "fuente": "Ámbito"
+        },
+        {
+          "texto": "El III Informe Hiscox muestra que el 40,9% de pymes prevé aumentar facturación y el 36,5% beneficios, con optimismo moderado condicionado por incertidumbre geopolítica y costes de financiación",
+          "fuente": "Emprendedores"
         }
       ]
     },
@@ -110,13 +118,21 @@
           "titulo": "Edges para CT Advisory",
           "lineas": [
             {
-              "texto": "España cierra 9M 2026 con 2.261 deals por 73.800 M€ (-15% volumen, + valor medio) y 7.800 M€ de dry powder de PE, mientras Forvis/Mergermarket confirman 600 ops y 28.700 M€ en el primer tramo de 2026 (41% sur de Europa). Buenavista cierra 71,2% de TIRYAQ (13 M€ ingresos) e Investcorp entra en Connectif (IA/marketing), confirmando apetito por salud y software vertical. El 43% de deals tienen vendedor empresa familiar y medio millón de empresarios sin relevo hacia 2030 estructuran una pipeline de sucesión forzada. Elecciones del 29-N abren pausa táctica hasta constitución de Cortes el 23-D, con Uría/Garrigues señalando estabilidad regulatoria de fondo",
-              "fuente": "TTR/Forvis, Buenavista/Investcorp, TTR, Uría/Garrigues"
+              "texto": "La mortalidad empresarial del 58% a cinco años (solo 41,9% supervivencia) con la fiscalidad como primer driver de cierre por delante del relevo generacional estructura una pipeline de sucesión forzada y distress en el segmento pyme",
+              "fuente": "Libre Mercado"
+            },
+            {
+              "texto": "El 40,9% de pymes prevé crecer en facturación y el 36,5% en beneficios, pero condicionado a geopolítica y coste de deuda, lo que abre ventana para reestructuración de pasivos y growth equity selectivo",
+              "fuente": "Emprendedores"
+            },
+            {
+              "texto": "BBVA Research y OCDE convergen en PIB 2,6% 2026 / 2,2% 2027, dando base macro compartida para fairness opinions y earn-outs",
+              "fuente": "BBVA Research, Diario Público"
             }
           ]
         }
       ]
     }
   ],
-  "markdown": "## Hoy\nEl Banco Central de la India subió 50 puntos básicos su tipo de referencia hasta el 6% para contener la inflación importada por el bloqueo de Ormuz y el mal monzón, mientras Donald Trump presionaba públicamente a la Reserva Federal para que bajara los suyos.\n\nUcrania elevó a 1.665.157 las bajas rusas totales (+2.451 en 24 horas) y reportó nuevos ataques con drones sobre refinerías como Taneco.\n\nAWS lanzó AI Factories en re:Invent para ejecutar modelos de Anthropic y OpenAI en centros de datos propios con soberanía de datos garantizada por chips Nitro. Irán denunció nuevos petroleros afectados por minas marinas mientras Trump reivindicaba \"el mejor bloqueo naval de la historia\" en Ormuz sin desplegar fuerzas mayores.\n\nFuentes: RBI, Ucrania, AWS, Trump/Irán\n\n## Esta semana\nLa 33ª Reunión Ministerial de la OSCE en Lugano cerró el 3 de diciembre advirtiendo de un \"estado crítico\" de la seguridad europea tras el daño a la embajada alemana en Kiev, en paralelo a un ataque masivo ucraniano con cientos de drones sobre más de 20 regiones rusas y Moscú. Angela Merkel reclamó en Berlín autonomía diplomática europea frente a Rusia y criticó que las negociaciones dependan solo de los enviados estadounidenses Kushner y Witkoff.\n\nEE. UU. y la UE reactivaron en Bruselas el Diálogo sobre China tras casi dos años, mientras State, DHS y USTR advertían formalmente el 30 de noviembre de los riesgos de operar bajo los nuevos decretos chinos 834, 835, 837 y 839. Philip Lane abogó en Die Zeit por una subida de 25 pb del BCE el 17 de diciembre ante una inflación de la eurozona en el 3,7% en noviembre.\n\nAmazon presentó Ergo, modelo open-weight de 1,1 billones de parámetros optimizado para Trainium3, disponible gratis para descarga o en Bedrock a 1$/3$ por millón de tokens entrada/salida. Jensen Huang testificó en el Senado que los chips de Nvidia sufren contrabando a través de cadenas complejas y cifró en 600.000 millones de dólares la inversión en infraestructura de superinteligencia en EE. UU. en el último año, impulsando el 25% del crecimiento del PIB.\n\nEn España, las elecciones del 29 de noviembre abrieron un compás de espera inversor aunque Uría y Garrigues ven estabilidad regulatoria hasta la constitución de Cortes el 23 de diciembre; Forvis Mazars y Mergermarket sitúan a España como segundo mercado del sur de Europa con 600 operaciones y 28.700 M€ en el primer tramo de 2026 (41% regional); Buenavista Equity Partners cerró el 71,2% de TIRYAQ Medical Group (13 M€ ingresos) e Investcorp Technology Partners entró en Connectif (marketing/IA).\n\nFuentes: OSCE, Tagesspiegel, State/DHS/USTR, Die Zeit, Amazon, Senado/Nvidia, Uría/Garrigues, Forvis/Mergermarket, Buenavista/Investcorp\n\n## Este mes\nEl cierre de Ormuz se consolidó como el choque macro adverso más persistente del trimestre, forzando re-ruteo logístico global y activación de defensas aéreas en Arabia Saudí. La USTR propuso el 25 de noviembre aranceles adicionales de hasta el 20% sobre productos chinos por exceso de capacidad industrial.\n\nLa Comisión Europea proyecta PIB español del 2,6% en 2026 y 2,1% en 2027 con inflación media al 3,9%. La proliferación de marcos de soberanía digital en UE y EE. UU. acelera despliegues on-premises y air-gapped en grandes corporaciones e infraestructuras críticas, reduciendo peso de nubes públicas multitenant.\n\nTTR Data y SpainCap registran 2.261 operaciones y 73.800 M€ en 9M 2026 (-15% volumen interanual) con récord de dry powder de private equity (7.800 M€) y mayor valor medio en grandes acuerdos; el 43% de los deals cerrados en España tienen vendedor empresa familiar, impulsado por la jubilación de más de medio millón de empresarios sin relevo hacia 2030.\n\nFuentes: Golfo, USTR, Comisión UE, Regulación, TTR/SpainCap\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nEspaña cierra 9M 2026 con 2.261 deals por 73.800 M€ (-15% volumen, + valor medio) y 7.800 M€ de dry powder de PE, mientras Forvis/Mergermarket confirman 600 ops y 28.700 M€ en el primer tramo de 2026 (41% sur de Europa). Buenavista cierra 71,2% de TIRYAQ (13 M€ ingresos) e Investcorp entra en Connectif (IA/marketing), confirmando apetito por salud y software vertical. El 43% de deals tienen vendedor empresa familiar y medio millón de empresarios sin relevo hacia 2030 estructuran una pipeline de sucesión forzada. Elecciones del 29-N abren pausa táctica hasta constitución de Cortes el 23-D, con Uría/Garrigues señalando estabilidad regulatoria de fondo.\n\nFuentes: TTR/Forvis, Buenavista/Investcorp, TTR, Uría/Garrigues"
+  "markdown": "## Hoy\nEl Cuerpo de Guardianes de la Revolución Islámica iraní confirmó la explosión de tres petroleros por minas marinas en Ormuz y el desvío de otros dos, mientras Trump reconoció la pérdida de un F-16 en la zona con rescate del piloto por dron marino. El Brent cerró la semana en 91,63 dólares, cayendo un 1,41% por las previsiones de superávit ante la demanda débil de China.\n\nEn Rusia, el Centro Nuclear Federal confirmó cinco fallecidos en una explosión experimental en Sarov, oficialmente desvinculada de ataques ucranianos, mientras el Ministerio de Defensa propone elevar un 30% la prima de reclutamiento a 600.000 rublos (7.200 $) desde el 1 de enero de 2027 ante la escasez de efectivos.\n\nLa OCDE sitúa el crecimiento español en el 2,6% para 2026 con inflación media al 3,8%, confirmando expansión sólida pero persistencias de precios.\n\nEl exgobernador asistente del Banco de España impulsa con IE University una IA predictiva para anticipar decisiones del Consejo de Gobierno del BCE. Nvidia actualizó en su GTC de Washington el ecosistema local (RTX Spark, DGX Spark, OpenShell) para ejecutar grandes modelos abiertos en infraestructura propia sin depender de la nube.\n\nFuentes: Proceso, LaSexta, Negocios.com, Meduza / Infobae, Diario Público, El Confidencial, Infobae\n\n## Esta semana\nMarco Rubio advirtió en Bruselas a ministros de la OTAN del riesgo extremo de que la guerra en Ucrania se extienda a territorio aliado tras incidentes con misiles en Polonia y operaciones en el Mediterráneo, señalando que Moscú no se toma en serio un acuerdo de paz.\n\nPhilip Lane declaró a Die Zeit que sería \"prudente\" una subida de 25 pb del BCE el 17 de diciembre (depósito al 2,75%), mientras el mercado descuenta movimiento idéntico de la Fed el 8-9 de diciembre.\n\nEl Informe Pyme 2026 del CGE y Faedpyme revela que solo el 41,9% de las empresas nacidas en 2018 seguían activas a cinco años (mortalidad del 58%), citando la elevada fiscalidad, incluidos 230 millones de coste de la tasa Google, como primer factor de cierre por delante del relevo generacional. BBVA Research prevé PIB español al 2,6% en 2026 y 2,2% en 2027.\n\nCNBC documentó que chips Nvidia A800 (bajo control de exportación desde 2023) fueron integrados en satélites chinos (Chang Guang Satellite Technology) adquiridos por la Guardia Revolucionaria iraní para optimizar identificación de objetivos contra bases estadounidenses. Nvidia lanzó la familia de modelos abiertos Nemotron 4 el 1 de diciembre.\n\nFuentes: Pagina12, El Economista, CaixaBank Research, Libre Mercado, BBVA Research, LaSexta, Forbes Centroamérica\n\n## Este mes\nEl bloqueo continuado de Ormuz desde febrero de 2026 reconfigura permanentemente rutas globales de GNL y crudo, impulsando la dependencia de suministros norteamericanos.\n\nTanto la Fed como el BCE encaminan diciembre a cerrar con endurecimiento (depósito BCE al 2,75%, Fed funds hacia 4%-4,25%), revirtiendo expectativas de recortes de finales de 2025.\n\nBank of America proyecta para 2027 Brent hacia 80 $/b y recuperación de inventarios de gas, advirtiendo de vulnerabilidad geopolítica estructural que amenaza con picos de volatilidad.\n\nEl III Informe Hiscox muestra que el 40,9% de pymes prevé aumentar facturación y el 36,5% beneficios, con optimismo moderado condicionado por incertidumbre geopolítica y costes de financiación.\n\nFuentes: elEconomista.es, Raisin, Ámbito, Emprendedores\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nLa mortalidad empresarial del 58% a cinco años (solo 41,9% supervivencia) con la fiscalidad como primer driver de cierre por delante del relevo generacional estructura una pipeline de sucesión forzada y distress en el segmento pyme.\n\nEl 40,9% de pymes prevé crecer en facturación y el 36,5% en beneficios, pero condicionado a geopolítica y coste de deuda, lo que abre ventana para reestructuración de pasivos y growth equity selectivo.\n\nBBVA Research y OCDE convergen en PIB 2,6% 2026 / 2,2% 2027, dando base macro compartida para fairness opinions y earn-outs.\n\nFuentes: Libre Mercado, Emprendedores, BBVA Research, Diario Público"
 }
