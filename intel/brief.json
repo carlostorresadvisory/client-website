@@ -1,40 +1,40 @@
 {
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-06",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "PIB España 2026",
-      "valor": "2,6%",
-      "fuente": "OCDE"
+      "etiqueta": "M&A España",
+      "valor": "-15% interanual",
+      "fuente": "TTR Data"
     },
     {
-      "etiqueta": "Reservas gas Europa",
-      "valor": "64%",
-      "fuente": "Bloomberg"
+      "etiqueta": "Dry powder capital privado",
+      "valor": "8.000 M€",
+      "fuente": "TTR Data"
     },
     {
-      "etiqueta": "Brent",
-      "valor": "91,63 $/b",
-      "fuente": "LaSexta"
+      "etiqueta": "Family offices pymes",
+      "valor": "63% cuota",
+      "fuente": "El Nacional"
     },
     {
-      "etiqueta": "Supervivencia pymes 5 años",
-      "valor": "41,9%",
-      "fuente": "CGE/Faedpyme"
+      "etiqueta": "Inflación eurozona",
+      "valor": "3,8%",
+      "fuente": "Valora Analitik"
     }
   ],
   "horizontes": [
     {
       "horizonte": "Hoy",
-      "n": 7
+      "n": 2
     },
     {
       "horizonte": "Esta semana",
-      "n": 7
+      "n": 3
     },
     {
       "horizonte": "Este mes",
-      "n": 4
+      "n": 3
     }
   ],
   "radar": null,
@@ -49,66 +49,20 @@
   "secciones": [
     {
       "titulo": "Hoy",
-      "lineas": [
-        {
-          "texto": "El Cuerpo de Guardianes de la Revolución Islámica iraní confirmó la explosión de tres petroleros por minas marinas en Ormuz y el desvío de otros dos, mientras Trump reconoció la pérdida de un F-16 en la zona con rescate del piloto por dron marino. El Brent cerró la semana en 91,63 dólares, cayendo un 1,41% por las previsiones de superávit ante la demanda débil de China",
-          "fuente": "Proceso, LaSexta"
-        },
-        {
-          "texto": "En Rusia, el Centro Nuclear Federal confirmó cinco fallecidos en una explosión experimental en Sarov, oficialmente desvinculada de ataques ucranianos, mientras el Ministerio de Defensa propone elevar un 30% la prima de reclutamiento a 600.000 rublos (7.200 $) desde el 1 de enero de 2027 ante la escasez de efectivos",
-          "fuente": "Negocios.com, Meduza / Infobae"
-        },
-        {
-          "texto": "La OCDE sitúa el crecimiento español en el 2,6% para 2026 con inflación media al 3,8%, confirmando expansión sólida pero persistencias de precios",
-          "fuente": "Diario Público"
-        },
-        {
-          "texto": "El exgobernador asistente del Banco de España impulsa con IE University una IA predictiva para anticipar decisiones del Consejo de Gobierno del BCE. Nvidia actualizó en su GTC de Washington el ecosistema local (RTX Spark, DGX Spark, OpenShell) para ejecutar grandes modelos abiertos en infraestructura propia sin depender de la nube",
-          "fuente": "El Confidencial, Infobae"
-        }
-      ]
+      "lineas": []
     },
     {
       "titulo": "Esta semana",
       "lineas": [
         {
-          "texto": "Marco Rubio advirtió en Bruselas a ministros de la OTAN del riesgo extremo de que la guerra en Ucrania se extienda a territorio aliado tras incidentes con misiles en Polonia y operaciones en el Mediterráneo, señalando que Moscú no se toma en serio un acuerdo de paz",
-          "fuente": "Pagina12"
-        },
-        {
-          "texto": "Philip Lane declaró a Die Zeit que sería \"prudente\" una subida de 25 pb del BCE el 17 de diciembre (depósito al 2,75%), mientras el mercado descuenta movimiento idéntico de la Fed el 8-9 de diciembre",
-          "fuente": "El Economista, CaixaBank Research"
-        },
-        {
-          "texto": "El Informe Pyme 2026 del CGE y Faedpyme revela que solo el 41,9% de las empresas nacidas en 2018 seguían activas a cinco años (mortalidad del 58%), citando la elevada fiscalidad, incluidos 230 millones de coste de la tasa Google, como primer factor de cierre por delante del relevo generacional. BBVA Research prevé PIB español al 2,6% en 2026 y 2,2% en 2027",
-          "fuente": "Libre Mercado, BBVA Research"
-        },
-        {
-          "texto": "CNBC documentó que chips Nvidia A800 (bajo control de exportación desde 2023) fueron integrados en satélites chinos (Chang Guang Satellite Technology) adquiridos por la Guardia Revolucionaria iraní para optimizar identificación de objetivos contra bases estadounidenses. Nvidia lanzó la familia de modelos abiertos Nemotron 4 el 1 de diciembre",
-          "fuente": "LaSexta, Forbes Centroamérica"
+          "texto": "Google DeepMind publicó el 3 de diciembre un preprint de 191 páginas donde agentes basados en Gemini 4 ayudaron a demostrar un resultado vinculado a la conjetura de Cohen-Lenstra de 1984",
+          "fuente": "The AI Gazette, Afternoon edition, Thursday 3 December 2026"
         }
       ]
     },
     {
       "titulo": "Este mes",
-      "lineas": [
-        {
-          "texto": "El bloqueo continuado de Ormuz desde febrero de 2026 reconfigura permanentemente rutas globales de GNL y crudo, impulsando la dependencia de suministros norteamericanos",
-          "fuente": "elEconomista.es"
-        },
-        {
-          "texto": "Tanto la Fed como el BCE encaminan diciembre a cerrar con endurecimiento (depósito BCE al 2,75%, Fed funds hacia 4%-4,25%), revirtiendo expectativas de recortes de finales de 2025",
-          "fuente": "Raisin"
-        },
-        {
-          "texto": "Bank of America proyecta para 2027 Brent hacia 80 $/b y recuperación de inventarios de gas, advirtiendo de vulnerabilidad geopolítica estructural que amenaza con picos de volatilidad",
-          "fuente": "Ámbito"
-        },
-        {
-          "texto": "El III Informe Hiscox muestra que el 40,9% de pymes prevé aumentar facturación y el 36,5% beneficios, con optimismo moderado condicionado por incertidumbre geopolítica y costes de financiación",
-          "fuente": "Emprendedores"
-        }
-      ]
+      "lineas": []
     },
     {
       "titulo": "Radar estratégico",
@@ -116,23 +70,10 @@
       "subsecciones": [
         {
           "titulo": "Edges para CT Advisory",
-          "lineas": [
-            {
-              "texto": "La mortalidad empresarial del 58% a cinco años (solo 41,9% supervivencia) con la fiscalidad como primer driver de cierre por delante del relevo generacional estructura una pipeline de sucesión forzada y distress en el segmento pyme",
-              "fuente": "Libre Mercado"
-            },
-            {
-              "texto": "El 40,9% de pymes prevé crecer en facturación y el 36,5% en beneficios, pero condicionado a geopolítica y coste de deuda, lo que abre ventana para reestructuración de pasivos y growth equity selectivo",
-              "fuente": "Emprendedores"
-            },
-            {
-              "texto": "BBVA Research y OCDE convergen en PIB 2,6% 2026 / 2,2% 2027, dando base macro compartida para fairness opinions y earn-outs",
-              "fuente": "BBVA Research, Diario Público"
-            }
-          ]
+          "lineas": []
         }
       ]
     }
   ],
-  "markdown": "## Hoy\nEl Cuerpo de Guardianes de la Revolución Islámica iraní confirmó la explosión de tres petroleros por minas marinas en Ormuz y el desvío de otros dos, mientras Trump reconoció la pérdida de un F-16 en la zona con rescate del piloto por dron marino. El Brent cerró la semana en 91,63 dólares, cayendo un 1,41% por las previsiones de superávit ante la demanda débil de China.\n\nEn Rusia, el Centro Nuclear Federal confirmó cinco fallecidos en una explosión experimental en Sarov, oficialmente desvinculada de ataques ucranianos, mientras el Ministerio de Defensa propone elevar un 30% la prima de reclutamiento a 600.000 rublos (7.200 $) desde el 1 de enero de 2027 ante la escasez de efectivos.\n\nLa OCDE sitúa el crecimiento español en el 2,6% para 2026 con inflación media al 3,8%, confirmando expansión sólida pero persistencias de precios.\n\nEl exgobernador asistente del Banco de España impulsa con IE University una IA predictiva para anticipar decisiones del Consejo de Gobierno del BCE. Nvidia actualizó en su GTC de Washington el ecosistema local (RTX Spark, DGX Spark, OpenShell) para ejecutar grandes modelos abiertos en infraestructura propia sin depender de la nube.\n\nFuentes: Proceso, LaSexta, Negocios.com, Meduza / Infobae, Diario Público, El Confidencial, Infobae\n\n## Esta semana\nMarco Rubio advirtió en Bruselas a ministros de la OTAN del riesgo extremo de que la guerra en Ucrania se extienda a territorio aliado tras incidentes con misiles en Polonia y operaciones en el Mediterráneo, señalando que Moscú no se toma en serio un acuerdo de paz.\n\nPhilip Lane declaró a Die Zeit que sería \"prudente\" una subida de 25 pb del BCE el 17 de diciembre (depósito al 2,75%), mientras el mercado descuenta movimiento idéntico de la Fed el 8-9 de diciembre.\n\nEl Informe Pyme 2026 del CGE y Faedpyme revela que solo el 41,9% de las empresas nacidas en 2018 seguían activas a cinco años (mortalidad del 58%), citando la elevada fiscalidad, incluidos 230 millones de coste de la tasa Google, como primer factor de cierre por delante del relevo generacional. BBVA Research prevé PIB español al 2,6% en 2026 y 2,2% en 2027.\n\nCNBC documentó que chips Nvidia A800 (bajo control de exportación desde 2023) fueron integrados en satélites chinos (Chang Guang Satellite Technology) adquiridos por la Guardia Revolucionaria iraní para optimizar identificación de objetivos contra bases estadounidenses. Nvidia lanzó la familia de modelos abiertos Nemotron 4 el 1 de diciembre.\n\nFuentes: Pagina12, El Economista, CaixaBank Research, Libre Mercado, BBVA Research, LaSexta, Forbes Centroamérica\n\n## Este mes\nEl bloqueo continuado de Ormuz desde febrero de 2026 reconfigura permanentemente rutas globales de GNL y crudo, impulsando la dependencia de suministros norteamericanos.\n\nTanto la Fed como el BCE encaminan diciembre a cerrar con endurecimiento (depósito BCE al 2,75%, Fed funds hacia 4%-4,25%), revirtiendo expectativas de recortes de finales de 2025.\n\nBank of America proyecta para 2027 Brent hacia 80 $/b y recuperación de inventarios de gas, advirtiendo de vulnerabilidad geopolítica estructural que amenaza con picos de volatilidad.\n\nEl III Informe Hiscox muestra que el 40,9% de pymes prevé aumentar facturación y el 36,5% beneficios, con optimismo moderado condicionado por incertidumbre geopolítica y costes de financiación.\n\nFuentes: elEconomista.es, Raisin, Ámbito, Emprendedores\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nLa mortalidad empresarial del 58% a cinco años (solo 41,9% supervivencia) con la fiscalidad como primer driver de cierre por delante del relevo generacional estructura una pipeline de sucesión forzada y distress en el segmento pyme.\n\nEl 40,9% de pymes prevé crecer en facturación y el 36,5% en beneficios, pero condicionado a geopolítica y coste de deuda, lo que abre ventana para reestructuración de pasivos y growth equity selectivo.\n\nBBVA Research y OCDE convergen en PIB 2,6% 2026 / 2,2% 2027, dando base macro compartida para fairness opinions y earn-outs.\n\nFuentes: Libre Mercado, Emprendedores, BBVA Research, Diario Público"
+  "markdown": "## Hoy\nAnthropic y OpenAI anunciaron el 5 de diciembre que sus investigadores detectaron de forma independiente vulnerabilidades matemáticas en algoritmos de criptografía durante pruebas de modelos no lanzados, sin riesgo inmediato pero acelerando la migración interna a criptografía post-cuántica para el primer semestre de 2027.\n\nLa UE, la OTAN, Ucrania y cinco potencias europeas exigieron el 5 de diciembre a Rusia que fije fecha para negociaciones de paz tras una cumbre virtual con asesores de seguridad nacionales y la participación de Steve Witkoff y Jared Kushner.\n\nFuentes: Joint statement from Anthropic and OpenAI on recent advances in cryptography / Anthropic and OpenAI say they are speeding up implementation of AI safeguards | US news, La UE, la OTAN y Ucrania piden a Rusia que fije una fecha para negociar el fin de la guerra | - El Cotidiano\n\n## Esta semana\nEl mercado M&A español cierra 2026 con 2.261 operaciones y 73.800 M€ hasta el tercer trimestre, un 15% menos interanual, mientras el capital privado nacional registra desinversiones récord en el primer semestre y gestiona un dry powder cercano a 8.000 M€.\n\nBuenavista Equity Partners adquirió el 71,2% de TIRYAQ Medical Group, Alerce (participada por Oakley Capital) compró Transportlive para integrar IA en optimización logística y Laboratorios Ordesa vendió DonnaPlus a Aristo Pharma Iberia.\n\nGoogle DeepMind publicó el 3 de diciembre un preprint de 191 páginas donde agentes basados en Gemini 4 ayudaron a demostrar un resultado vinculado a la conjetura de Cohen-Lenstra de 1984.\n\nFuentes: M&A en España: 2027, un año de oportunidades para pymes y empresas medianas, M&A AND PRIVATE EQUITY EN ESPAÑA. PRINCIPALES OPERACIONES DE LA SEMANA 42 DE 2026 - Albia IMAP, The AI Gazette, Afternoon edition, Thursday 3 December 2026\n\n## Este mes\nLos family offices españoles duplicaron su peso en adquisiciones de pymes industriales del 33% al 63% entre 2023 y 2025, huyendo de la incertidumbre regulatoria inmobiliaria y enfocándose en negocios locales rentables ante la falta de relevo generacional.\n\nNvidia evalúa a mediados de octubre un acqui-hire o inyección de computación en Reflection AI, startup de exinvestigadores de DeepMind centrada en agentes de programación, para consolidar alternativas occidentales.\n\nBank of America ratificó en noviembre la divergencia estructural entre la Fed (endurecimiento por inflación subyacente y de servicios en 3,8%) y el BCE, con el dólar cerca de mínimos anuales frente al franco suizo y el euro.\n\nFuentes: Los 'family offices' huyen del inmobiliario y apuestan por las pymes industriales, Nvidia is considering a possible acqui-hire of Reflection AI - Techzine Global, La Fed subirá los tipos dos veces más en 2026, según Bank of America - Morningstar\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nEl dry powder de 8.000 M€ en capital privado nacional convive con una caída del 15% en deal flow, creando presión de despliegue que favorece procesos competitivos en el segmento lower-mid market donde los family offices ya controlan el 63% de las adquisiciones industriales.\n\nFuentes: M&A en España: 2027, un año de oportunidades para pymes y empresas medianas, Los 'family offices' huyen del inmobiliario y apuestan por las pymes industriales"
 }
