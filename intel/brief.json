@@ -1,40 +1,40 @@
 {
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "M&A España",
-      "valor": "-15% interanual",
-      "fuente": "TTR Data"
+      "etiqueta": "Inflación eurozona (nov)",
+      "valor": "3,7%",
+      "fuente": "Reuters"
     },
     {
-      "etiqueta": "Dry powder capital privado",
-      "valor": "8.000 M€",
-      "fuente": "TTR Data"
+      "etiqueta": "Fed funds esperado",
+      "valor": "4,00%-4,25%",
+      "fuente": "FT"
     },
     {
-      "etiqueta": "Family offices pymes",
-      "valor": "63% cuota",
-      "fuente": "El Nacional"
+      "etiqueta": "Chips Nvidia en Israel (2030)",
+      "valor": "200.000",
+      "fuente": "Anadolu Ajansı"
     },
     {
-      "etiqueta": "Inflación eurozona",
-      "valor": "3,8%",
-      "fuente": "Valora Analitik"
+      "etiqueta": "Múltiplos pymes España",
+      "valor": "5x-9x EBITDA",
+      "fuente": "Capittal"
     }
   ],
   "horizontes": [
     {
       "horizonte": "Hoy",
-      "n": 2
+      "n": 5
     },
     {
       "horizonte": "Esta semana",
-      "n": 3
+      "n": 5
     },
     {
       "horizonte": "Este mes",
-      "n": 3
+      "n": 5
     }
   ],
   "radar": null,
@@ -49,20 +49,66 @@
   "secciones": [
     {
       "titulo": "Hoy",
-      "lineas": []
+      "lineas": [
+        {
+          "texto": "Los hutíes atacaron el 6 de diciembre la torre Al Faisaliah en Riad y una planta energética en la isla de Farasan, mientras el UKMTO confirmaba un incidente contra el buque Alexandra frente a los EAU, elevando la tensión en el Mar Rojo y el Golfo",
+          "fuente": "The Guardian, ISW"
+        },
+        {
+          "texto": "En el frente ruso-ucraniano, Zelenskyy cifró en 29 los aviones de combate rusos destruidos en 2026, pero el director de la CIA, John Ratcliffe, advirtió que Putin no contempla negociaciones serias hasta la primavera de 2027",
+          "fuente": "Kyiv Independent, ISW"
+        },
+        {
+          "texto": "En Washington, el demócrata Gregory Meeks anunció que el próximo Congreso usará su mayoría para frenar la \"guerra de Irán\" de Trump, que estima en 2.000 dólares por hogar, mientras el propio Trump exigía un recorte de tipos \"gigante\" antes de la reunión de la Fed del 8-9 de diciembre",
+          "fuente": "Al Jazeera"
+        },
+        {
+          "texto": "Los mercados descuentan ya una subida de 25 pb de la Fed (al 4,00%-4,25%) apoyada por 45 economistas del FT ante una inflación subyacente del 3,3%-3,8%, y Villeroy de Galhau (Banco de Francia) señaló que el BCE probablemente subirá el 17 de diciembre con la inflación eurozona anclada en el 3,7%",
+          "fuente": "FT, Reuters"
+        },
+        {
+          "texto": "En IA, un estudio de la Universidad de Florida sobre 420 casos mostró que el 80% de los ataques de inyección de prompts logran vulnerar modelos de OpenAI, Google y Anthropic cuando operan como agentes con herramientas, y ambas empresas confirmaron el 5 de diciembre debilidades matemáticas en la criptografía actual, acelerando la migración a post-cuántica para el primer semestre de 2027",
+          "fuente": "Help Net Security, Joint statement from OpenAI and Anthropic"
+        }
+      ]
     },
     {
       "titulo": "Esta semana",
       "lineas": [
         {
-          "texto": "Google DeepMind publicó el 3 de diciembre un preprint de 191 páginas donde agentes basados en Gemini 4 ayudaron a demostrar un resultado vinculado a la conjetura de Cohen-Lenstra de 1984",
-          "fuente": "The AI Gazette, Afternoon edition, Thursday 3 December 2026"
+          "texto": "Zelenskyy se reunió el 6 de diciembre en Londres con el primer ministro británico Andy Burnham para reforzar la defensa antiaérea, mientras en Doha el presidente alemán Steinmeier alertó de la interconexión profunda entre las crisis de Ucrania y Oriente Medio",
+          "fuente": "The Guardian, Bundespräsident"
+        },
+        {
+          "texto": "Jensen Huang (Nvidia) admitió bajo juramento en el Congreso (1-3 de diciembre) que chips de su compañía han llegado a China vía contrabando y desvío a través de intermediarios",
+          "fuente": "Crypto Briefing"
+        },
+        {
+          "texto": "Irán extendió hasta el 10 de enero de 2027 su aviso de seguridad aeronáutica y marítima en el Golfo de Omán y norte del mar Arábigo por interferencias GPS y guerra electrónica",
+          "fuente": "Gulf News"
+        },
+        {
+          "texto": "Nvidia anunció un macroproyecto en Israel para desplegar más de 200.000 chips avanzados (Blackwell y Rubin) de aquí a 2030 con socios como Nebius y Crusoe, y presentó en el GTC Washington el sistema espacial Kyber Galaxy con SpaceX para órbita en 2027",
+          "fuente": "Anadolu Ajansı, NVIDIA's Ian Buck"
         }
       ]
     },
     {
       "titulo": "Este mes",
-      "lineas": []
+      "lineas": [
+        {
+          "texto": "El conflicto de Oriente Medio ha encarecido los fletes y los seguros marítimos en Ormuz y el Mar Rojo durante noviembre, obligando a rutas de rodeo",
+          "fuente": "Hallazgo sin medio identificado en la lista"
+        },
+        {
+          "texto": "La deuda soberana global vivió volatilidad en noviembre por inflación importada y la expectativa de que Fed y BCE mantengan endurecimiento, descartando recortes agresivos",
+          "fuente": "Hallazgo sin medio identificado en la lista"
+        },
+        {
+          "texto": "El M&A español de pymes cierra 2026 con caída interanual del 10-15% en número de operaciones y múltiplos habituales de 5x-9x EBITDA, mientras el dry powder de private equity supera los 4.000 M€ enfocado en buy & build en tecnología B2B, salud y servicios de nicho",
+          "fuente": "Capittal, BMC"
+        }
+      ]
     },
     {
       "titulo": "Radar estratégico",
@@ -75,5 +121,5 @@
       ]
     }
   ],
-  "markdown": "## Hoy\nAnthropic y OpenAI anunciaron el 5 de diciembre que sus investigadores detectaron de forma independiente vulnerabilidades matemáticas en algoritmos de criptografía durante pruebas de modelos no lanzados, sin riesgo inmediato pero acelerando la migración interna a criptografía post-cuántica para el primer semestre de 2027.\n\nLa UE, la OTAN, Ucrania y cinco potencias europeas exigieron el 5 de diciembre a Rusia que fije fecha para negociaciones de paz tras una cumbre virtual con asesores de seguridad nacionales y la participación de Steve Witkoff y Jared Kushner.\n\nFuentes: Joint statement from Anthropic and OpenAI on recent advances in cryptography / Anthropic and OpenAI say they are speeding up implementation of AI safeguards | US news, La UE, la OTAN y Ucrania piden a Rusia que fije una fecha para negociar el fin de la guerra | - El Cotidiano\n\n## Esta semana\nEl mercado M&A español cierra 2026 con 2.261 operaciones y 73.800 M€ hasta el tercer trimestre, un 15% menos interanual, mientras el capital privado nacional registra desinversiones récord en el primer semestre y gestiona un dry powder cercano a 8.000 M€.\n\nBuenavista Equity Partners adquirió el 71,2% de TIRYAQ Medical Group, Alerce (participada por Oakley Capital) compró Transportlive para integrar IA en optimización logística y Laboratorios Ordesa vendió DonnaPlus a Aristo Pharma Iberia.\n\nGoogle DeepMind publicó el 3 de diciembre un preprint de 191 páginas donde agentes basados en Gemini 4 ayudaron a demostrar un resultado vinculado a la conjetura de Cohen-Lenstra de 1984.\n\nFuentes: M&A en España: 2027, un año de oportunidades para pymes y empresas medianas, M&A AND PRIVATE EQUITY EN ESPAÑA. PRINCIPALES OPERACIONES DE LA SEMANA 42 DE 2026 - Albia IMAP, The AI Gazette, Afternoon edition, Thursday 3 December 2026\n\n## Este mes\nLos family offices españoles duplicaron su peso en adquisiciones de pymes industriales del 33% al 63% entre 2023 y 2025, huyendo de la incertidumbre regulatoria inmobiliaria y enfocándose en negocios locales rentables ante la falta de relevo generacional.\n\nNvidia evalúa a mediados de octubre un acqui-hire o inyección de computación en Reflection AI, startup de exinvestigadores de DeepMind centrada en agentes de programación, para consolidar alternativas occidentales.\n\nBank of America ratificó en noviembre la divergencia estructural entre la Fed (endurecimiento por inflación subyacente y de servicios en 3,8%) y el BCE, con el dólar cerca de mínimos anuales frente al franco suizo y el euro.\n\nFuentes: Los 'family offices' huyen del inmobiliario y apuestan por las pymes industriales, Nvidia is considering a possible acqui-hire of Reflection AI - Techzine Global, La Fed subirá los tipos dos veces más en 2026, según Bank of America - Morningstar\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nEl dry powder de 8.000 M€ en capital privado nacional convive con una caída del 15% en deal flow, creando presión de despliegue que favorece procesos competitivos en el segmento lower-mid market donde los family offices ya controlan el 63% de las adquisiciones industriales.\n\nFuentes: M&A en España: 2027, un año de oportunidades para pymes y empresas medianas, Los 'family offices' huyen del inmobiliario y apuestan por las pymes industriales"
+  "markdown": "## Hoy\nLos hutíes atacaron el 6 de diciembre la torre Al Faisaliah en Riad y una planta energética en la isla de Farasan, mientras el UKMTO confirmaba un incidente contra el buque Alexandra frente a los EAU, elevando la tensión en el Mar Rojo y el Golfo.\n\nEn el frente ruso-ucraniano, Zelenskyy cifró en 29 los aviones de combate rusos destruidos en 2026, pero el director de la CIA, John Ratcliffe, advirtió que Putin no contempla negociaciones serias hasta la primavera de 2027.\n\nEn Washington, el demócrata Gregory Meeks anunció que el próximo Congreso usará su mayoría para frenar la \"guerra de Irán\" de Trump, que estima en 2.000 dólares por hogar, mientras el propio Trump exigía un recorte de tipos \"gigante\" antes de la reunión de la Fed del 8-9 de diciembre.\n\nLos mercados descuentan ya una subida de 25 pb de la Fed (al 4,00%-4,25%) apoyada por 45 economistas del FT ante una inflación subyacente del 3,3%-3,8%, y Villeroy de Galhau (Banco de Francia) señaló que el BCE probablemente subirá el 17 de diciembre con la inflación eurozona anclada en el 3,7%.\n\nEn IA, un estudio de la Universidad de Florida sobre 420 casos mostró que el 80% de los ataques de inyección de prompts logran vulnerar modelos de OpenAI, Google y Anthropic cuando operan como agentes con herramientas, y ambas empresas confirmaron el 5 de diciembre debilidades matemáticas en la criptografía actual, acelerando la migración a post-cuántica para el primer semestre de 2027.\n\nFuentes: The Guardian, ISW, Kyiv Independent, Next Congress will work immediately to end Trump's Iran war, Democrats say, Al Jazeera, FT, Reuters, Help Net Security, Joint statement from OpenAI and Anthropic\n\n## Esta semana\nZelenskyy se reunió el 6 de diciembre en Londres con el primer ministro británico Andy Burnham para reforzar la defensa antiaérea, mientras en Doha el presidente alemán Steinmeier alertó de la interconexión profunda entre las crisis de Ucrania y Oriente Medio.\n\nJensen Huang (Nvidia) admitió bajo juramento en el Congreso (1-3 de diciembre) que chips de su compañía han llegado a China vía contrabando y desvío a través de intermediarios.\n\nEurostat situó la inflación eurozona de noviembre en el 3,7% (subyacente al 2,4%), consolidando la expectativa de subida del BCE el 17 de diciembre.\n\nIrán extendió hasta el 10 de enero de 2027 su aviso de seguridad aeronáutica y marítima en el Golfo de Omán y norte del mar Arábigo por interferencias GPS y guerra electrónica.\n\nNvidia anunció un macroproyecto en Israel para desplegar más de 200.000 chips avanzados (Blackwell y Rubin) de aquí a 2030 con socios como Nebius y Crusoe, y presentó en el GTC Washington el sistema espacial Kyber Galaxy con SpaceX para órbita en 2027.\n\nFuentes: The Guardian, Bundespräsident, Crypto Briefing, Eurozone Inflation Slows More Than Expected; ECB Rate Hike Remains on Track, Gulf News, Anadolu Ajansı, NVIDIA's Ian Buck\n\n## Este mes\nEl conflicto de Oriente Medio ha encarecido los fletes y los seguros marítimos en Ormuz y el Mar Rojo durante noviembre, obligando a rutas de rodeo.\n\nLa resaca electoral de EE. UU. deja a los demócratas con mayorías en comités clave (Meeks en Asuntos Exteriores) para bloquear desde enero de 2027 el coste presupuestario de las operaciones en Irán.\n\nLa deuda soberana global vivió volatilidad en noviembre por inflación importada y la expectativa de que Fed y BCE mantengan endurecimiento, descartando recortes agresivos.\n\nEl M&A español de pymes cierra 2026 con caída interanual del 10-15% en número de operaciones y múltiplos habituales de 5x-9x EBITDA, mientras el dry powder de private equity supera los 4.000 M€ enfocado en buy & build en tecnología B2B, salud y servicios de nicho.\n\nFuentes: Hallazgo sin medio identificado en la lista, Next Congress will work immediately to end Trump's Iran war, Democrats say, Capittal, BMC"
 }
