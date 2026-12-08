@@ -1,40 +1,40 @@
 {
-  "fecha": "2026-12-07",
+  "fecha": "2026-12-08",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Inflación eurozona (nov)",
-      "valor": "3,7%",
-      "fuente": "Reuters"
+      "etiqueta": "Presupuesto defensa Rusia 2027",
+      "valor": "200.000 M$",
+      "fuente": "La Razón"
     },
     {
-      "etiqueta": "Fed funds esperado",
-      "valor": "4,00%-4,25%",
-      "fuente": "FT"
+      "etiqueta": "Tránsitos Ormuz diarios",
+      "valor": "7-13",
+      "fuente": "Lloyd's List Intelligence"
     },
     {
-      "etiqueta": "Chips Nvidia en Israel (2030)",
-      "valor": "200.000",
-      "fuente": "Anadolu Ajansı"
+      "etiqueta": "M&A España 10M 2026",
+      "valor": "2.525 deals / 81.328 M€",
+      "fuente": "Valencia Plaza / DropsTab"
     },
     {
-      "etiqueta": "Múltiplos pymes España",
-      "valor": "5x-9x EBITDA",
-      "fuente": "Capittal"
+      "etiqueta": "Rendimiento por $ chips IA CAGR 2023-26",
+      "valor": "49%",
+      "fuente": "Epoch AI"
     }
   ],
   "horizontes": [
     {
       "horizonte": "Hoy",
-      "n": 5
+      "n": 3
     },
     {
       "horizonte": "Esta semana",
-      "n": 5
+      "n": 3
     },
     {
       "horizonte": "Este mes",
-      "n": 5
+      "n": 3
     }
   ],
   "radar": null,
@@ -51,24 +51,16 @@
       "titulo": "Hoy",
       "lineas": [
         {
-          "texto": "Los hutíes atacaron el 6 de diciembre la torre Al Faisaliah en Riad y una planta energética en la isla de Farasan, mientras el UKMTO confirmaba un incidente contra el buque Alexandra frente a los EAU, elevando la tensión en el Mar Rojo y el Golfo",
-          "fuente": "The Guardian, ISW"
+          "texto": "Putin ha decidido aparcar cualquier acuerdo de paz en Ucrania al menos hasta 2027, respaldado por un presupuesto de defensa e interior para ese año que supera los 200.000 millones de dólares, un 35% del gasto total y un 27% más que en 2026, según coinciden informes de inteligencia de la CIA y agencias europeas de este 8 de diciembre",
+          "fuente": "La Razón"
         },
         {
-          "texto": "En el frente ruso-ucraniano, Zelenskyy cifró en 29 los aviones de combate rusos destruidos en 2026, pero el director de la CIA, John Ratcliffe, advirtió que Putin no contempla negociaciones serias hasta la primavera de 2027",
-          "fuente": "Kyiv Independent, ISW"
+          "texto": "El CEO de Nvidia, Jensen Huang, se enfrenta a una nueva ronda de presión política en Washington con su comparecencia prevista para este jueves 10 de diciembre ante el Comité de Inteligencia de la Cámara de Representantes, mientras la compañía intenta calmar a los inversores tras retrasar su presentación de resultados (10-Q) al 9 de diciembre debido a \"debilidades materiales\" en sus controles de información financiera",
+          "fuente": "The Washington Post"
         },
         {
-          "texto": "En Washington, el demócrata Gregory Meeks anunció que el próximo Congreso usará su mayoría para frenar la \"guerra de Irán\" de Trump, que estima en 2.000 dólares por hogar, mientras el propio Trump exigía un recorte de tipos \"gigante\" antes de la reunión de la Fed del 8-9 de diciembre",
-          "fuente": "Al Jazeera"
-        },
-        {
-          "texto": "Los mercados descuentan ya una subida de 25 pb de la Fed (al 4,00%-4,25%) apoyada por 45 economistas del FT ante una inflación subyacente del 3,3%-3,8%, y Villeroy de Galhau (Banco de Francia) señaló que el BCE probablemente subirá el 17 de diciembre con la inflación eurozona anclada en el 3,7%",
-          "fuente": "FT, Reuters"
-        },
-        {
-          "texto": "En IA, un estudio de la Universidad de Florida sobre 420 casos mostró que el 80% de los ataques de inyección de prompts logran vulnerar modelos de OpenAI, Google y Anthropic cuando operan como agentes con herramientas, y ambas empresas confirmaron el 5 de diciembre debilidades matemáticas en la criptografía actual, acelerando la migración a post-cuántica para el primer semestre de 2027",
-          "fuente": "Help Net Security, Joint statement from OpenAI and Anthropic"
+          "texto": "El precio del petróleo Brent experimenta una ligera corrección a la baja del 0,38% situándose en 89,55 dólares por barril, en una jornada marcada por la persistencia del cierre virtual del Estrecho de Ormuz y la continua tensión en las infraestructuras energéticas de la región del Golfo",
+          "fuente": "LaSexta"
         }
       ]
     },
@@ -76,20 +68,16 @@
       "titulo": "Esta semana",
       "lineas": [
         {
-          "texto": "Zelenskyy se reunió el 6 de diciembre en Londres con el primer ministro británico Andy Burnham para reforzar la defensa antiaérea, mientras en Doha el presidente alemán Steinmeier alertó de la interconexión profunda entre las crisis de Ucrania y Oriente Medio",
-          "fuente": "The Guardian, Bundespräsident"
+          "texto": "Las fuerzas hutíes intensificaron su campaña con ataques directos contra instalaciones energéticas en Arabia Saudí, incluyendo la emblemática Torre Al Faisaliah en Riad y una planta de energía en una isla turística del Mar Rojo, reportado el 7 de diciembre de 2026",
+          "fuente": "France 24 / AP / The Guardian"
         },
         {
-          "texto": "Jensen Huang (Nvidia) admitió bajo juramento en el Congreso (1-3 de diciembre) que chips de su compañía han llegado a China vía contrabando y desvío a través de intermediarios",
-          "fuente": "Crypto Briefing"
+          "texto": "El Consejo de Gobierno del BCE, a través de declaraciones de miembros como Emmanuel Moulin (Banco de Francia) el 6 de diciembre, anticipa una inminente subida de 25 puntos básicos en los tipos de interés de la facilidad de depósito (hasta el 2,75%) en la reunión clave del próximo 17 de diciembre de 2026, impulsada por una inflación general en la eurozona que se situó en el 3,7% en noviembre",
+          "fuente": "Investing.com"
         },
         {
-          "texto": "Irán extendió hasta el 10 de enero de 2027 su aviso de seguridad aeronáutica y marítima en el Golfo de Omán y norte del mar Arábigo por interferencias GPS y guerra electrónica",
-          "fuente": "Gulf News"
-        },
-        {
-          "texto": "Nvidia anunció un macroproyecto en Israel para desplegar más de 200.000 chips avanzados (Blackwell y Rubin) de aquí a 2030 con socios como Nebius y Crusoe, y presentó en el GTC Washington el sistema espacial Kyber Galaxy con SpaceX para órbita en 2027",
-          "fuente": "Anadolu Ajansı, NVIDIA's Ian Buck"
+          "texto": "La Oficina del Representante Comercial de EE. UU. (USTR) propuso formalmente el 25 de noviembre / principios de diciembre de 2026 un nuevo paquete de aranceles basados en investigaciones de \"exceso de capacidad estructural\", añadiendo gravámenes que podrían elevar la tarifa global sobre las importaciones chinas hasta el 45%-47% general",
+          "fuente": "Seatrade Maritime News"
         }
       ]
     },
@@ -97,16 +85,16 @@
       "titulo": "Este mes",
       "lineas": [
         {
-          "texto": "El conflicto de Oriente Medio ha encarecido los fletes y los seguros marítimos en Ormuz y el Mar Rojo durante noviembre, obligando a rutas de rodeo",
-          "fuente": "Hallazgo sin medio identificado en la lista"
+          "texto": "Se consolida la división en bloques comerciales y logísticos estancos tras nueve meses de bloqueo sostenido en el Mar Rojo y el Golfo Pérsico, obligando a las cadenas de suministro globales a reconfigurar permanentemente rutas terrestres alternativas a través de Oriente Medio y África",
+          "fuente": "Carra Globe"
         },
         {
-          "texto": "La deuda soberana global vivió volatilidad en noviembre por inflación importada y la expectativa de que Fed y BCE mantengan endurecimiento, descartando recortes agresivos",
-          "fuente": "Hallazgo sin medio identificado en la lista"
+          "texto": "El Panel de Funcas e informes de grandes entidades publicados a finales de noviembre y diciembre de 2026 apuntan a que el Euríbor se mantendrá firmemente por encima del 3% de media durante todo 2027, reflejando el fin de la expectativa de recortes rápidos de tipos en la eurozona ante la persistencia de presiones inflacionistas de origen energético",
+          "fuente": "Idealista"
         },
         {
-          "texto": "El M&A español de pymes cierra 2026 con caída interanual del 10-15% en número de operaciones y múltiplos habituales de 5x-9x EBITDA, mientras el dry powder de private equity supera los 4.000 M€ enfocado en buy & build en tecnología B2B, salud y servicios de nicho",
-          "fuente": "Capittal, BMC"
+          "texto": "Los datos agregados de TTR Data a cierre de los primeros diez meses de 2026 sitúan el mercado de M&A en España en 2.525 operaciones por un valor agregado de 81.328 millones de euros, donde las pymes representan entre el 75% y el 80% de los deals, estando el 43% de las operaciones de pymes protagonizadas por empresas familiares impulsadas principalmente por la jubilación del fundador y la falta de relevo generacional (60% de los casos, según análisis sectoriales de Deale)",
+          "fuente": "Valencia Plaza / DropsTab"
         }
       ]
     },
@@ -116,10 +104,15 @@
       "subsecciones": [
         {
           "titulo": "Edges para CT Advisory",
-          "lineas": []
+          "lineas": [
+            {
+              "texto": "Boiron (Francia) adquiere el 100% de Hivital Labs (salud digital/complementos online) con asesoramiento de Gómez-Acebo & Pombo, confirmando el apetito transfronterizo por marcas de consumo saludable escalables en España; Buenavista Equity Partners ficha a Rafael López Armenta para escalar a 2.000 M€ en participaciones mayoritarias de pymes industriales consolidadas, señalando capital paciente para buy & build en el segmento medio; el mercado M&A español 2026 (2.525 deals / 81.328 M€) muestra que el 75-80% son pymes y el 43% de éstas son familiares con sucesión fallida (60% por jubilación sin relevo), configurando un pipeline estructural de deals de sucesión en nichos industriales y de salud",
+              "fuente": "Valencia Plaza / DropsTab"
+            }
+          ]
         }
       ]
     }
   ],
-  "markdown": "## Hoy\nLos hutíes atacaron el 6 de diciembre la torre Al Faisaliah en Riad y una planta energética en la isla de Farasan, mientras el UKMTO confirmaba un incidente contra el buque Alexandra frente a los EAU, elevando la tensión en el Mar Rojo y el Golfo.\n\nEn el frente ruso-ucraniano, Zelenskyy cifró en 29 los aviones de combate rusos destruidos en 2026, pero el director de la CIA, John Ratcliffe, advirtió que Putin no contempla negociaciones serias hasta la primavera de 2027.\n\nEn Washington, el demócrata Gregory Meeks anunció que el próximo Congreso usará su mayoría para frenar la \"guerra de Irán\" de Trump, que estima en 2.000 dólares por hogar, mientras el propio Trump exigía un recorte de tipos \"gigante\" antes de la reunión de la Fed del 8-9 de diciembre.\n\nLos mercados descuentan ya una subida de 25 pb de la Fed (al 4,00%-4,25%) apoyada por 45 economistas del FT ante una inflación subyacente del 3,3%-3,8%, y Villeroy de Galhau (Banco de Francia) señaló que el BCE probablemente subirá el 17 de diciembre con la inflación eurozona anclada en el 3,7%.\n\nEn IA, un estudio de la Universidad de Florida sobre 420 casos mostró que el 80% de los ataques de inyección de prompts logran vulnerar modelos de OpenAI, Google y Anthropic cuando operan como agentes con herramientas, y ambas empresas confirmaron el 5 de diciembre debilidades matemáticas en la criptografía actual, acelerando la migración a post-cuántica para el primer semestre de 2027.\n\nFuentes: The Guardian, ISW, Kyiv Independent, Next Congress will work immediately to end Trump's Iran war, Democrats say, Al Jazeera, FT, Reuters, Help Net Security, Joint statement from OpenAI and Anthropic\n\n## Esta semana\nZelenskyy se reunió el 6 de diciembre en Londres con el primer ministro británico Andy Burnham para reforzar la defensa antiaérea, mientras en Doha el presidente alemán Steinmeier alertó de la interconexión profunda entre las crisis de Ucrania y Oriente Medio.\n\nJensen Huang (Nvidia) admitió bajo juramento en el Congreso (1-3 de diciembre) que chips de su compañía han llegado a China vía contrabando y desvío a través de intermediarios.\n\nEurostat situó la inflación eurozona de noviembre en el 3,7% (subyacente al 2,4%), consolidando la expectativa de subida del BCE el 17 de diciembre.\n\nIrán extendió hasta el 10 de enero de 2027 su aviso de seguridad aeronáutica y marítima en el Golfo de Omán y norte del mar Arábigo por interferencias GPS y guerra electrónica.\n\nNvidia anunció un macroproyecto en Israel para desplegar más de 200.000 chips avanzados (Blackwell y Rubin) de aquí a 2030 con socios como Nebius y Crusoe, y presentó en el GTC Washington el sistema espacial Kyber Galaxy con SpaceX para órbita en 2027.\n\nFuentes: The Guardian, Bundespräsident, Crypto Briefing, Eurozone Inflation Slows More Than Expected; ECB Rate Hike Remains on Track, Gulf News, Anadolu Ajansı, NVIDIA's Ian Buck\n\n## Este mes\nEl conflicto de Oriente Medio ha encarecido los fletes y los seguros marítimos en Ormuz y el Mar Rojo durante noviembre, obligando a rutas de rodeo.\n\nLa resaca electoral de EE. UU. deja a los demócratas con mayorías en comités clave (Meeks en Asuntos Exteriores) para bloquear desde enero de 2027 el coste presupuestario de las operaciones en Irán.\n\nLa deuda soberana global vivió volatilidad en noviembre por inflación importada y la expectativa de que Fed y BCE mantengan endurecimiento, descartando recortes agresivos.\n\nEl M&A español de pymes cierra 2026 con caída interanual del 10-15% en número de operaciones y múltiplos habituales de 5x-9x EBITDA, mientras el dry powder de private equity supera los 4.000 M€ enfocado en buy & build en tecnología B2B, salud y servicios de nicho.\n\nFuentes: Hallazgo sin medio identificado en la lista, Next Congress will work immediately to end Trump's Iran war, Democrats say, Capittal, BMC"
+  "markdown": "## Hoy\nPutin ha decidido aparcar cualquier acuerdo de paz en Ucrania al menos hasta 2027, respaldado por un presupuesto de defensa e interior para ese año que supera los 200.000 millones de dólares, un 35% del gasto total y un 27% más que en 2026, según coinciden informes de inteligencia de la CIA y agencias europeas de este 8 de diciembre.\n\nEl CEO de Nvidia, Jensen Huang, se enfrenta a una nueva ronda de presión política en Washington con su comparecencia prevista para este jueves 10 de diciembre ante el Comité de Inteligencia de la Cámara de Representantes, mientras la compañía intenta calmar a los inversores tras retrasar su presentación de resultados (10-Q) al 9 de diciembre debido a \"debilidades materiales\" en sus controles de información financiera.\n\nEl precio del petróleo Brent experimenta una ligera corrección a la baja del 0,38% situándose en 89,55 dólares por barril, en una jornada marcada por la persistencia del cierre virtual del Estrecho de Ormuz y la continua tensión en las infraestructuras energéticas de la región del Golfo.\n\nFuentes: La Razón, The Washington Post, LaSexta\n\n## Esta semana\nLas fuerzas hutíes intensificaron su campaña con ataques directos contra instalaciones energéticas en Arabia Saudí, incluyendo la emblemática Torre Al Faisaliah en Riad y una planta de energía en una isla turística del Mar Rojo, reportado el 7 de diciembre de 2026.\n\nEl Consejo de Gobierno del BCE, a través de declaraciones de miembros como Emmanuel Moulin (Banco de Francia) el 6 de diciembre, anticipa una inminente subida de 25 puntos básicos en los tipos de interés de la facilidad de depósito (hasta el 2,75%) en la reunión clave del próximo 17 de diciembre de 2026, impulsada por una inflación general en la eurozona que se situó en el 3,7% en noviembre.\n\nLa Oficina del Representante Comercial de EE. UU. (USTR) propuso formalmente el 25 de noviembre / principios de diciembre de 2026 un nuevo paquete de aranceles basados en investigaciones de \"exceso de capacidad estructural\", añadiendo gravámenes que podrían elevar la tarifa global sobre las importaciones chinas hasta el 45%-47% general.\n\nFuentes: France 24 / AP / The Guardian, Investing.com, Seatrade Maritime News\n\n## Este mes\nSe consolida la división en bloques comerciales y logísticos estancos tras nueve meses de bloqueo sostenido en el Mar Rojo y el Golfo Pérsico, obligando a las cadenas de suministro globales a reconfigurar permanentemente rutas terrestres alternativas a través de Oriente Medio y África.\n\nEl Panel de Funcas e informes de grandes entidades publicados a finales de noviembre y diciembre de 2026 apuntan a que el Euríbor se mantendrá firmemente por encima del 3% de media durante todo 2027, reflejando el fin de la expectativa de recortes rápidos de tipos en la eurozona ante la persistencia de presiones inflacionistas de origen energético.\n\nLos datos agregados de TTR Data a cierre de los primeros diez meses de 2026 sitúan el mercado de M&A en España en 2.525 operaciones por un valor agregado de 81.328 millones de euros, donde las pymes representan entre el 75% y el 80% de los deals, estando el 43% de las operaciones de pymes protagonizadas por empresas familiares impulsadas principalmente por la jubilación del fundador y la falta de relevo generacional (60% de los casos, según análisis sectoriales de Deale).\n\nFuentes: Carra Globe, Idealista, Valencia Plaza / DropsTab\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nBoiron (Francia) adquiere el 100% de Hivital Labs (salud digital/complementos online) con asesoramiento de Gómez-Acebo & Pombo, confirmando el apetito transfronterizo por marcas de consumo saludable escalables en España; Buenavista Equity Partners ficha a Rafael López Armenta para escalar a 2.000 M€ en participaciones mayoritarias de pymes industriales consolidadas, señalando capital paciente para buy & build en el segmento medio; el mercado M&A español 2026 (2.525 deals / 81.328 M€) muestra que el 75-80% son pymes y el 43% de éstas son familiares con sucesión fallida (60% por jubilación sin relevo), configurando un pipeline estructural de deals de sucesión en nichos industriales y de salud.\n\nFuentes: Gómez-Acebo & Pombo, Buenavista Equity Partners, Valencia Plaza / DropsTab"
 }
