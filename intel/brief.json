@@ -1,40 +1,40 @@
 {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Presupuesto defensa Rusia 2027",
-      "valor": "200.000 M$",
-      "fuente": "La Razón"
+      "etiqueta": "Inflación eurozona",
+      "valor": "3,7% /",
+      "fuente": "Pomegra"
     },
     {
-      "etiqueta": "Tránsitos Ormuz diarios",
-      "valor": "7-13",
-      "fuente": "Lloyd's List Intelligence"
+      "etiqueta": "Arancel EEUU-China",
+      "valor": "45%-47%",
+      "fuente": "Seatrade Maritime News"
     },
     {
-      "etiqueta": "M&A España 10M 2026",
-      "valor": "2.525 deals / 81.328 M€",
-      "fuente": "Valencia Plaza / DropsTab"
+      "etiqueta": "M&A España Q3",
+      "valor": "73.803 M€",
+      "fuente": "AGM Abogados"
     },
     {
-      "etiqueta": "Rendimiento por $ chips IA CAGR 2023-26",
-      "valor": "49%",
-      "fuente": "Epoch AI"
+      "etiqueta": "Suicidios US Navy",
+      "valor": "14",
+      "fuente": "The Guardian"
     }
   ],
   "horizontes": [
     {
       "horizonte": "Hoy",
-      "n": 3
+      "n": 5
     },
     {
       "horizonte": "Esta semana",
-      "n": 3
+      "n": 5
     },
     {
       "horizonte": "Este mes",
-      "n": 3
+      "n": 5
     }
   ],
   "radar": null,
@@ -48,19 +48,44 @@
   },
   "secciones": [
     {
+      "titulo": "Cifras clave",
+      "lineas": [
+        {
+          "texto": "Inflación eurozona: 3,7%",
+          "fuente": "Morningstar UK, Pomegra"
+        },
+        {
+          "texto": "Arancel EEUU-China: 45%-47%",
+          "fuente": "Seatrade Maritime News"
+        },
+        {
+          "texto": "M&A España Q3: 73.803 M€",
+          "fuente": "AGM Abogados"
+        },
+        {
+          "texto": "Suicidios US Navy: 14",
+          "fuente": "The Guardian"
+        }
+      ]
+    },
+    {
       "titulo": "Hoy",
       "lineas": [
         {
-          "texto": "Putin ha decidido aparcar cualquier acuerdo de paz en Ucrania al menos hasta 2027, respaldado por un presupuesto de defensa e interior para ese año que supera los 200.000 millones de dólares, un 35% del gasto total y un 27% más que en 2026, según coinciden informes de inteligencia de la CIA y agencias europeas de este 8 de diciembre",
-          "fuente": "La Razón"
+          "texto": "Un proyectil hutí impactó el 9 de diciembre en el distrito financiero de Riad dañando la Kingdom Tower e hiriendo a 13 personas, mientras la coalición saudí interceptaba dos misiles balísticos, dos de crucero y dos drones adicionales. Washington endureció simultáneamente la presión sobre Teherán con un nuevo paquete de sanciones a redes marítimas que exportan crudo iraní",
+          "fuente": "Gulf News, CNN"
         },
         {
-          "texto": "El CEO de Nvidia, Jensen Huang, se enfrenta a una nueva ronda de presión política en Washington con su comparecencia prevista para este jueves 10 de diciembre ante el Comité de Inteligencia de la Cámara de Representantes, mientras la compañía intenta calmar a los inversores tras retrasar su presentación de resultados (10-Q) al 9 de diciembre debido a \"debilidades materiales\" en sus controles de información financiera",
-          "fuente": "The Washington Post"
+          "texto": "Zelenskyy denunció en Londres la intensificación de ataques rusos contra infraestructuras civiles, incluido el bombardeo de un árbol navideño en Zaporizhzhia, calificándolo de estrategia para quebrar la moral en el cuarto invierno de guerra",
+          "fuente": "The Guardian"
         },
         {
-          "texto": "El precio del petróleo Brent experimenta una ligera corrección a la baja del 0,38% situándose en 89,55 dólares por barril, en una jornada marcada por la persistencia del cierre virtual del Estrecho de Ormuz y la continua tensión en las infraestructuras energéticas de la región del Golfo",
-          "fuente": "LaSexta"
+          "texto": "Los mercados abrieron pendientes de la Fed, que tiene descontada una subida de 25 puntos básicos al rango 4,00%-4,25%",
+          "fuente": "Gulf News"
+        },
+        {
+          "texto": "En tecnología, Nvidia, OpenAI, Microsoft y Notion lanzaron el consorcio \"Interoperable Context\" para estandarizar la portabilidad de datos entre agentes de IA y evitar el vendor lock-in empresarial",
+          "fuente": "IT Pro"
         }
       ]
     },
@@ -68,16 +93,24 @@
       "titulo": "Esta semana",
       "lineas": [
         {
-          "texto": "Las fuerzas hutíes intensificaron su campaña con ataques directos contra instalaciones energéticas en Arabia Saudí, incluyendo la emblemática Torre Al Faisaliah en Riad y una planta de energía en una isla turística del Mar Rojo, reportado el 7 de diciembre de 2026",
-          "fuente": "France 24 / AP / The Guardian"
+          "texto": "El AI Act entró en fase plena de cumplimiento el 2 de diciembre, imponiendo marcado legible por máquina en contenidos generados por IA y prohibiendo deepfakes sexuales no consentidos con multas de hasta 35 millones de euros o el 7% de facturación global",
+          "fuente": "Complaion, THE INTELLIGENCE"
         },
         {
-          "texto": "El Consejo de Gobierno del BCE, a través de declaraciones de miembros como Emmanuel Moulin (Banco de Francia) el 6 de diciembre, anticipa una inminente subida de 25 puntos básicos en los tipos de interés de la facilidad de depósito (hasta el 2,75%) en la reunión clave del próximo 17 de diciembre de 2026, impulsada por una inflación general en la eurozona que se situó en el 3,7% en noviembre",
-          "fuente": "Investing.com"
+          "texto": "El BCE mantiene descontada una subida de 25 puntos básicos al 2,75% para el 17 de diciembre, sosteniendo el endurecimiento pese a la inflación del 3,7% en noviembre",
+          "fuente": "Morningstar UK, Pomegra"
         },
         {
-          "texto": "La Oficina del Representante Comercial de EE. UU. (USTR) propuso formalmente el 25 de noviembre / principios de diciembre de 2026 un nuevo paquete de aranceles basados en investigaciones de \"exceso de capacidad estructural\", añadiendo gravámenes que podrían elevar la tarifa global sobre las importaciones chinas hasta el 45%-47% general",
-          "fuente": "Seatrade Maritime News"
+          "texto": "El Pentágono confirmó 14 suicidios y 124 intentos en la US Navy durante 2026, atribuidos al estrés operativo de los grupos de aeronaus desplegados contra Irán",
+          "fuente": "The Guardian"
+        },
+        {
+          "texto": "La USTR publicó análisis de impacto asimétrico de sus nuevos aranceles Sección 301 por \"exceso de capacidad estructural\", que penalizan a 14 economías y golpean especialmente el modelo exportador chino",
+          "fuente": "Rhodium Group, American Action Forum"
+        },
+        {
+          "texto": "El balance de diciembre registra 17 lanzamientos de modelos de 14 proveedores, destacando el Ergo de Amazon (open-weight) y los avances de Nvidia en NeurIPS para eficiencia de agentes",
+          "fuente": "AI Model Releases, TechTarget"
         }
       ]
     },
@@ -85,16 +118,12 @@
       "titulo": "Este mes",
       "lineas": [
         {
-          "texto": "Se consolida la división en bloques comerciales y logísticos estancos tras nueve meses de bloqueo sostenido en el Mar Rojo y el Golfo Pérsico, obligando a las cadenas de suministro globales a reconfigurar permanentemente rutas terrestres alternativas a través de Oriente Medio y África",
-          "fuente": "Carra Globe"
+          "texto": "La salida rusa de Europa ha acelerado una trampa de dependencia industrial: China concentra ya cerca del 30% del valor añadido manufacturero mundial según UNIDO",
+          "fuente": "Asia Times"
         },
         {
-          "texto": "El Panel de Funcas e informes de grandes entidades publicados a finales de noviembre y diciembre de 2026 apuntan a que el Euríbor se mantendrá firmemente por encima del 3% de media durante todo 2027, reflejando el fin de la expectativa de recortes rápidos de tipos en la eurozona ante la persistencia de presiones inflacionistas de origen energético",
-          "fuente": "Idealista"
-        },
-        {
-          "texto": "Los datos agregados de TTR Data a cierre de los primeros diez meses de 2026 sitúan el mercado de M&A en España en 2.525 operaciones por un valor agregado de 81.328 millones de euros, donde las pymes representan entre el 75% y el 80% de los deals, estando el 43% de las operaciones de pymes protagonizadas por empresas familiares impulsadas principalmente por la jubilación del fundador y la falta de relevo generacional (60% de los casos, según análisis sectoriales de Deale)",
-          "fuente": "Valencia Plaza / DropsTab"
+          "texto": "El M&A español acumula 2.261 operaciones y 73.803 M€ hasta septiembre, cayendo un 15% en número y un 6% en valor interanual, señal de normalización selectiva",
+          "fuente": "AGM Abogados"
         }
       ]
     },
@@ -106,13 +135,13 @@
           "titulo": "Edges para CT Advisory",
           "lineas": [
             {
-              "texto": "Boiron (Francia) adquiere el 100% de Hivital Labs (salud digital/complementos online) con asesoramiento de Gómez-Acebo & Pombo, confirmando el apetito transfronterizo por marcas de consumo saludable escalables en España; Buenavista Equity Partners ficha a Rafael López Armenta para escalar a 2.000 M€ en participaciones mayoritarias de pymes industriales consolidadas, señalando capital paciente para buy & build en el segmento medio; el mercado M&A español 2026 (2.525 deals / 81.328 M€) muestra que el 75-80% son pymes y el 43% de éstas son familiares con sucesión fallida (60% por jubilación sin relevo), configurando un pipeline estructural de deals de sucesión en nichos industriales y de salud",
-              "fuente": "Valencia Plaza / DropsTab"
+              "texto": "El private equity tecnológico y sanitario (Connectif AI, Farmadosis) y el repunte del 15% en traspasos de asesorías validan nichos buy-and-build resistentes al ciclo. La cuota del 19% de family offices como compradores middle-market redefine la origenación: capital paciente sin deadline de fondo compite con ventaja en sucesiones familiares que rechazan plazos de salida clásicos",
+              "fuente": "Albia IMAP, TTR Data, RLD"
             }
           ]
         }
       ]
     }
   ],
-  "markdown": "## Hoy\nPutin ha decidido aparcar cualquier acuerdo de paz en Ucrania al menos hasta 2027, respaldado por un presupuesto de defensa e interior para ese año que supera los 200.000 millones de dólares, un 35% del gasto total y un 27% más que en 2026, según coinciden informes de inteligencia de la CIA y agencias europeas de este 8 de diciembre.\n\nEl CEO de Nvidia, Jensen Huang, se enfrenta a una nueva ronda de presión política en Washington con su comparecencia prevista para este jueves 10 de diciembre ante el Comité de Inteligencia de la Cámara de Representantes, mientras la compañía intenta calmar a los inversores tras retrasar su presentación de resultados (10-Q) al 9 de diciembre debido a \"debilidades materiales\" en sus controles de información financiera.\n\nEl precio del petróleo Brent experimenta una ligera corrección a la baja del 0,38% situándose en 89,55 dólares por barril, en una jornada marcada por la persistencia del cierre virtual del Estrecho de Ormuz y la continua tensión en las infraestructuras energéticas de la región del Golfo.\n\nFuentes: La Razón, The Washington Post, LaSexta\n\n## Esta semana\nLas fuerzas hutíes intensificaron su campaña con ataques directos contra instalaciones energéticas en Arabia Saudí, incluyendo la emblemática Torre Al Faisaliah en Riad y una planta de energía en una isla turística del Mar Rojo, reportado el 7 de diciembre de 2026.\n\nEl Consejo de Gobierno del BCE, a través de declaraciones de miembros como Emmanuel Moulin (Banco de Francia) el 6 de diciembre, anticipa una inminente subida de 25 puntos básicos en los tipos de interés de la facilidad de depósito (hasta el 2,75%) en la reunión clave del próximo 17 de diciembre de 2026, impulsada por una inflación general en la eurozona que se situó en el 3,7% en noviembre.\n\nLa Oficina del Representante Comercial de EE. UU. (USTR) propuso formalmente el 25 de noviembre / principios de diciembre de 2026 un nuevo paquete de aranceles basados en investigaciones de \"exceso de capacidad estructural\", añadiendo gravámenes que podrían elevar la tarifa global sobre las importaciones chinas hasta el 45%-47% general.\n\nFuentes: France 24 / AP / The Guardian, Investing.com, Seatrade Maritime News\n\n## Este mes\nSe consolida la división en bloques comerciales y logísticos estancos tras nueve meses de bloqueo sostenido en el Mar Rojo y el Golfo Pérsico, obligando a las cadenas de suministro globales a reconfigurar permanentemente rutas terrestres alternativas a través de Oriente Medio y África.\n\nEl Panel de Funcas e informes de grandes entidades publicados a finales de noviembre y diciembre de 2026 apuntan a que el Euríbor se mantendrá firmemente por encima del 3% de media durante todo 2027, reflejando el fin de la expectativa de recortes rápidos de tipos en la eurozona ante la persistencia de presiones inflacionistas de origen energético.\n\nLos datos agregados de TTR Data a cierre de los primeros diez meses de 2026 sitúan el mercado de M&A en España en 2.525 operaciones por un valor agregado de 81.328 millones de euros, donde las pymes representan entre el 75% y el 80% de los deals, estando el 43% de las operaciones de pymes protagonizadas por empresas familiares impulsadas principalmente por la jubilación del fundador y la falta de relevo generacional (60% de los casos, según análisis sectoriales de Deale).\n\nFuentes: Carra Globe, Idealista, Valencia Plaza / DropsTab\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nBoiron (Francia) adquiere el 100% de Hivital Labs (salud digital/complementos online) con asesoramiento de Gómez-Acebo & Pombo, confirmando el apetito transfronterizo por marcas de consumo saludable escalables en España; Buenavista Equity Partners ficha a Rafael López Armenta para escalar a 2.000 M€ en participaciones mayoritarias de pymes industriales consolidadas, señalando capital paciente para buy & build en el segmento medio; el mercado M&A español 2026 (2.525 deals / 81.328 M€) muestra que el 75-80% son pymes y el 43% de éstas son familiares con sucesión fallida (60% por jubilación sin relevo), configurando un pipeline estructural de deals de sucesión en nichos industriales y de salud.\n\nFuentes: Gómez-Acebo & Pombo, Buenavista Equity Partners, Valencia Plaza / DropsTab"
+  "markdown": "## Hoy\nUn proyectil hutí impactó el 9 de diciembre en el distrito financiero de Riad dañando la Kingdom Tower e hiriendo a 13 personas, mientras la coalición saudí interceptaba dos misiles balísticos, dos de crucero y dos drones adicionales. Washington endureció simultáneamente la presión sobre Teherán con un nuevo paquete de sanciones a redes marítimas que exportan crudo iraní.\n\nZelenskyy denunció en Londres la intensificación de ataques rusos contra infraestructuras civiles, incluido el bombardeo de un árbol navideño en Zaporizhzhia, calificándolo de estrategia para quebrar la moral en el cuarto invierno de guerra.\n\nLos mercados abrieron pendientes de la Fed, que tiene descontada una subida de 25 puntos básicos al rango 4,00%-4,25%.\n\nEn tecnología, Nvidia, OpenAI, Microsoft y Notion lanzaron el consorcio \"Interoperable Context\" para estandarizar la portabilidad de datos entre agentes de IA y evitar el vendor lock-in empresarial.\n\nFuentes: Gulf News, CNN, The Guardian, IT Pro\n\n## Esta semana\nEl AI Act entró en fase plena de cumplimiento el 2 de diciembre, imponiendo marcado legible por máquina en contenidos generados por IA y prohibiendo deepfakes sexuales no consentidos con multas de hasta 35 millones de euros o el 7% de facturación global.\n\nEl BCE mantiene descontada una subida de 25 puntos básicos al 2,75% para el 17 de diciembre, sosteniendo el endurecimiento pese a la inflación del 3,7% en noviembre.\n\nEl Pentágono confirmó 14 suicidios y 124 intentos en la US Navy durante 2026, atribuidos al estrés operativo de los grupos de aeronaus desplegados contra Irán.\n\nLa USTR publicó análisis de impacto asimétrico de sus nuevos aranceles Sección 301 por \"exceso de capacidad estructural\", que penalizan a 14 economías y golpean especialmente el modelo exportador chino.\n\nEl balance de diciembre registra 17 lanzamientos de modelos de 14 proveedores, destacando el Ergo de Amazon (open-weight) y los avances de Nvidia en NeurIPS para eficiencia de agentes.\n\nFuentes: Complaion, THE INTELLIGENCE, Morningstar UK, Pomegra, The Guardian, Rhodium Group, American Action Forum, AI Model Releases, TechTarget\n\n## Este mes\nLa salida rusa de Europa ha acelerado una trampa de dependencia industrial: China concentra ya cerca del 30% del valor añadido manufacturero mundial según UNIDO.\n\nEl M&A español acumula 2.261 operaciones y 73.803 M€ hasta septiembre, cayendo un 15% en número y un 6% en valor interanual, señal de normalización selectiva.\n\nFuentes: Asia Times, AGM Abogados\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nEl private equity tecnológico y sanitario (Connectif AI, Farmadosis) y el repunte del 15% en traspasos de asesorías validan nichos buy-and-build resistentes al ciclo. La cuota del 19% de family offices como compradores middle-market redefine la origenación: capital paciente sin deadline de fondo compite con ventaja en sucesiones familiares que rechazan plazos de salida clásicos.\n\nFuentes: Albia IMAP, TTR Data, RLD"
 }
