@@ -1,26 +1,26 @@
 {
-  "fecha": "2026-12-09",
+  "fecha": "2026-12-10",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Inflación eurozona",
-      "valor": "3,7% /",
-      "fuente": "Pomegra"
+      "etiqueta": "Pérdidas rusas acumuladas",
+      "valor": "1.676.365",
+      "fuente": "Estado Mayor Ucrania"
     },
     {
-      "etiqueta": "Arancel EEUU-China",
-      "valor": "45%-47%",
-      "fuente": "Seatrade Maritime News"
+      "etiqueta": "Tipos BCE depósito",
+      "valor": "2,75%",
+      "fuente": "Reuters"
     },
     {
-      "etiqueta": "M&A España Q3",
-      "valor": "73.803 M€",
-      "fuente": "AGM Abogados"
+      "etiqueta": "Ingresos centros datos Nvidia",
+      "valor": "107.600 M$",
+      "fuente": "The Motley Fool"
     },
     {
-      "etiqueta": "Suicidios US Navy",
-      "valor": "14",
-      "fuente": "The Guardian"
+      "etiqueta": "M&A España 10M 2026",
+      "valor": "81.330 M€",
+      "fuente": "TTR Data"
     }
   ],
   "horizontes": [
@@ -30,11 +30,11 @@
     },
     {
       "horizonte": "Esta semana",
-      "n": 5
+      "n": 4
     },
     {
       "horizonte": "Este mes",
-      "n": 5
+      "n": 4
     }
   ],
   "radar": null,
@@ -48,44 +48,19 @@
   },
   "secciones": [
     {
-      "titulo": "Cifras clave",
-      "lineas": [
-        {
-          "texto": "Inflación eurozona: 3,7%",
-          "fuente": "Morningstar UK, Pomegra"
-        },
-        {
-          "texto": "Arancel EEUU-China: 45%-47%",
-          "fuente": "Seatrade Maritime News"
-        },
-        {
-          "texto": "M&A España Q3: 73.803 M€",
-          "fuente": "AGM Abogados"
-        },
-        {
-          "texto": "Suicidios US Navy: 14",
-          "fuente": "The Guardian"
-        }
-      ]
-    },
-    {
       "titulo": "Hoy",
       "lineas": [
         {
-          "texto": "Un proyectil hutí impactó el 9 de diciembre en el distrito financiero de Riad dañando la Kingdom Tower e hiriendo a 13 personas, mientras la coalición saudí interceptaba dos misiles balísticos, dos de crucero y dos drones adicionales. Washington endureció simultáneamente la presión sobre Teherán con un nuevo paquete de sanciones a redes marítimas que exportan crudo iraní",
-          "fuente": "Gulf News, CNN"
+          "texto": "El Estado Mayor ucraniano eleva a 1.676.365 las bajas rusas acumuladas desde febrero de 2022, con 1.728 en las últimas 24 horas, mientras el ISW revela que Gerasimov presentó a Putin avances exagerados en Zaporiyia el 9 de diciembre como operación de guerra cognitiva para condicionar a Washington",
+          "fuente": "Estado Mayor Ucrania, ISW"
         },
         {
-          "texto": "Zelenskyy denunció en Londres la intensificación de ataques rusos contra infraestructuras civiles, incluido el bombardeo de un árbol navideño en Zaporizhzhia, calificándolo de estrategia para quebrar la moral en el cuarto invierno de guerra",
-          "fuente": "The Guardian"
+          "texto": "En el flanco diplomático, Marco Rubio tachó de \"ingratas\" las reacciones de Zelenskyy tras la amenaza de Trump de congelar la ayuda si no hay acuerdo presupuestario antes del viernes. Simultáneamente, UANI identifica al excomandante de la Guardia Revolucionaria Mohammad Ali Jafari como nuevo jefe de la Oficina Militar de Mojtaba Khamenei, consolidando el control duro sobre la estrategia de seguridad iraní, mientras The New York Times difunde la advertencia del almirante Brad Cooper de febrero sobre los riesgos de una contienda prolongada sin planificación rigurosa",
+          "fuente": "Marco Rubio, UANI, The New York Times"
         },
         {
-          "texto": "Los mercados abrieron pendientes de la Fed, que tiene descontada una subida de 25 puntos básicos al rango 4,00%-4,25%",
-          "fuente": "Gulf News"
-        },
-        {
-          "texto": "En tecnología, Nvidia, OpenAI, Microsoft y Notion lanzaron el consorcio \"Interoperable Context\" para estandarizar la portabilidad de datos entre agentes de IA y evitar el vendor lock-in empresarial",
-          "fuente": "IT Pro"
+          "texto": "En tecnología, Google Cloud lanza globalmente su agente de IA integrado en Workspace sobre Gemini 4 Neon para delegar flujos multi-etapa y coordinar agendas de forma autónoma, mientras los ingresos de centros de datos de Nvidia crecen un 110% interanual hasta 107.600 millones de dólares en el tercer trimestre fiscal 2027",
+          "fuente": "Google Cloud, The Motley Fool"
         }
       ]
     },
@@ -93,24 +68,20 @@
       "titulo": "Esta semana",
       "lineas": [
         {
-          "texto": "El AI Act entró en fase plena de cumplimiento el 2 de diciembre, imponiendo marcado legible por máquina en contenidos generados por IA y prohibiendo deepfakes sexuales no consentidos con multas de hasta 35 millones de euros o el 7% de facturación global",
-          "fuente": "Complaion, THE INTELLIGENCE"
+          "texto": "La USTR formalizó el 3 de diciembre aranceles Sección 301 por \"exceso de capacidad estructural\" sobre 14 economías, UE y China incluidas, con tipos del 10% al 35% y un gravamen de reserva del 40% para Pekín; alegaciones hasta el 5 de enero y audiencias el 25 de enero de 2027",
+          "fuente": "USTR"
         },
         {
-          "texto": "El BCE mantiene descontada una subida de 25 puntos básicos al 2,75% para el 17 de diciembre, sosteniendo el endurecimiento pese a la inflación del 3,7% en noviembre",
-          "fuente": "Morningstar UK, Pomegra"
+          "texto": "OpenAI y Anthropic emitieron el 5 de diciembre una alerta conjunta sin precedentes sobre vulnerabilidades matemáticas en modelos no lanzados que comprometen la criptografía actual de internet, reclamando acelerar la migración a estándares post-cuánticos en el primer semestre de 2027",
+          "fuente": "OpenAI, Anthropic"
         },
         {
-          "texto": "El Pentágono confirmó 14 suicidios y 124 intentos en la US Navy durante 2026, atribuidos al estrés operativo de los grupos de aeronaus desplegados contra Irán",
-          "fuente": "The Guardian"
+          "texto": "Firmus Technologies e Iren aseguraron con Nvidia en la cumbre GTC de Washington el suministro de 170.000 chips para la macro-instalación de IA en Batam, Indonesia, sujeta a compromisos financieros de hasta 1.000 millones de dólares este mes",
+          "fuente": "Firmus Technologies, Iren, Nvidia"
         },
         {
-          "texto": "La USTR publicó análisis de impacto asimétrico de sus nuevos aranceles Sección 301 por \"exceso de capacidad estructural\", que penalizan a 14 economías y golpean especialmente el modelo exportador chino",
-          "fuente": "Rhodium Group, American Action Forum"
-        },
-        {
-          "texto": "El balance de diciembre registra 17 lanzamientos de modelos de 14 proveedores, destacando el Ergo de Amazon (open-weight) y los avances de Nvidia en NeurIPS para eficiencia de agentes",
-          "fuente": "AI Model Releases, TechTarget"
+          "texto": "TTR Data y asesoras patrimoniales sitúan el M&A español en 2.525 transacciones y 81.330 millones de euros en los primeros diez meses de 2026, mientras RLD confirma que los family offices alcanzan el 19% de compradores middle-market, frente al 12% de 2020, consolidándose como capital paciente de referencia ante más de 500.000 jubilaciones de empresarios previstas hasta 2030",
+          "fuente": "TTR Data, RLD"
         }
       ]
     },
@@ -118,12 +89,20 @@
       "titulo": "Este mes",
       "lineas": [
         {
-          "texto": "La salida rusa de Europa ha acelerado una trampa de dependencia industrial: China concentra ya cerca del 30% del valor añadido manufacturero mundial según UNIDO",
-          "fuente": "Asia Times"
+          "texto": "La ONU y organismos de comercio advierten que el Estrecho de Ormuz permanece severamente restringido desde la campaña aeronaval de EE. UU. e Israel contra Irán a principios de año, manteniendo la tensión en rutas marítimas críticas",
+          "fuente": "ONU, Organismos comercio"
         },
         {
-          "texto": "El M&A español acumula 2.261 operaciones y 73.803 M€ hasta septiembre, cayendo un 15% en número y un 6% en valor interanual, señal de normalización selectiva",
-          "fuente": "AGM Abogados"
+          "texto": "Eurostat confirma inflación interanual del 3,7% en noviembre, desde el 4% de octubre, y subyacente al 2,4%, niveles que no disuaden al BCE de su senda de endurecimiento ante el shock energético persistente",
+          "fuente": "Eurostat"
+        },
+        {
+          "texto": "El Real Instituto Elcano analiza la crisis de gobernanza de Nvidia y la restitución de Jensen Huang como CEO a finales de noviembre, tras una caída del 12,75% en bolsa en el mes y la intervención directa de la administración estadounidense, ilustrando un poder corporativo extremadamente centralizado en el Nasdaq",
+          "fuente": "Real Instituto Elcano"
+        },
+        {
+          "texto": "Dealsuite publica su European Deal Terms Report 2026 mostrando endurecimiento contractual en SPAs de pymes: más vendor loans, earn-outs más largos y exigencias estrictas de due diligence contable y de privacidad para evitar destrucción de valor en el cierre",
+          "fuente": "Dealsuite"
         }
       ]
     },
@@ -135,13 +114,13 @@
           "titulo": "Edges para CT Advisory",
           "lineas": [
             {
-              "texto": "El private equity tecnológico y sanitario (Connectif AI, Farmadosis) y el repunte del 15% en traspasos de asesorías validan nichos buy-and-build resistentes al ciclo. La cuota del 19% de family offices como compradores middle-market redefine la origenación: capital paciente sin deadline de fondo compite con ventaja en sucesiones familiares que rechazan plazos de salida clásicos",
-              "fuente": "Albia IMAP, TTR Data, RLD"
+              "texto": "La compra de Transportlive por Alerce-Oakley Capital y el repunte de family offices al 19% de compradores middle-market validan nichos buy-and-build resistentes al ciclo en software logístico y salud. El endurecimiento de términos contractuales, vendor loans, earn-outs extendidos, due diligence reforzada, que recoge Dealsuite obliga a preparar vendedores con datos limpios y expectativas realistas para cerrar sin destrucción de valor en el tramo final",
+              "fuente": "Albia IMAP, RLD, Dealsuite"
             }
           ]
         }
       ]
     }
   ],
-  "markdown": "## Hoy\nUn proyectil hutí impactó el 9 de diciembre en el distrito financiero de Riad dañando la Kingdom Tower e hiriendo a 13 personas, mientras la coalición saudí interceptaba dos misiles balísticos, dos de crucero y dos drones adicionales. Washington endureció simultáneamente la presión sobre Teherán con un nuevo paquete de sanciones a redes marítimas que exportan crudo iraní.\n\nZelenskyy denunció en Londres la intensificación de ataques rusos contra infraestructuras civiles, incluido el bombardeo de un árbol navideño en Zaporizhzhia, calificándolo de estrategia para quebrar la moral en el cuarto invierno de guerra.\n\nLos mercados abrieron pendientes de la Fed, que tiene descontada una subida de 25 puntos básicos al rango 4,00%-4,25%.\n\nEn tecnología, Nvidia, OpenAI, Microsoft y Notion lanzaron el consorcio \"Interoperable Context\" para estandarizar la portabilidad de datos entre agentes de IA y evitar el vendor lock-in empresarial.\n\nFuentes: Gulf News, CNN, The Guardian, IT Pro\n\n## Esta semana\nEl AI Act entró en fase plena de cumplimiento el 2 de diciembre, imponiendo marcado legible por máquina en contenidos generados por IA y prohibiendo deepfakes sexuales no consentidos con multas de hasta 35 millones de euros o el 7% de facturación global.\n\nEl BCE mantiene descontada una subida de 25 puntos básicos al 2,75% para el 17 de diciembre, sosteniendo el endurecimiento pese a la inflación del 3,7% en noviembre.\n\nEl Pentágono confirmó 14 suicidios y 124 intentos en la US Navy durante 2026, atribuidos al estrés operativo de los grupos de aeronaus desplegados contra Irán.\n\nLa USTR publicó análisis de impacto asimétrico de sus nuevos aranceles Sección 301 por \"exceso de capacidad estructural\", que penalizan a 14 economías y golpean especialmente el modelo exportador chino.\n\nEl balance de diciembre registra 17 lanzamientos de modelos de 14 proveedores, destacando el Ergo de Amazon (open-weight) y los avances de Nvidia en NeurIPS para eficiencia de agentes.\n\nFuentes: Complaion, THE INTELLIGENCE, Morningstar UK, Pomegra, The Guardian, Rhodium Group, American Action Forum, AI Model Releases, TechTarget\n\n## Este mes\nLa salida rusa de Europa ha acelerado una trampa de dependencia industrial: China concentra ya cerca del 30% del valor añadido manufacturero mundial según UNIDO.\n\nEl M&A español acumula 2.261 operaciones y 73.803 M€ hasta septiembre, cayendo un 15% en número y un 6% en valor interanual, señal de normalización selectiva.\n\nFuentes: Asia Times, AGM Abogados\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nEl private equity tecnológico y sanitario (Connectif AI, Farmadosis) y el repunte del 15% en traspasos de asesorías validan nichos buy-and-build resistentes al ciclo. La cuota del 19% de family offices como compradores middle-market redefine la origenación: capital paciente sin deadline de fondo compite con ventaja en sucesiones familiares que rechazan plazos de salida clásicos.\n\nFuentes: Albia IMAP, TTR Data, RLD"
+  "markdown": "## Hoy\nEl Estado Mayor ucraniano eleva a 1.676.365 las bajas rusas acumuladas desde febrero de 2022, con 1.728 en las últimas 24 horas, mientras el ISW revela que Gerasimov presentó a Putin avances exagerados en Zaporiyia el 9 de diciembre como operación de guerra cognitiva para condicionar a Washington.\n\nEn el flanco diplomático, Marco Rubio tachó de \"ingratas\" las reacciones de Zelenskyy tras la amenaza de Trump de congelar la ayuda si no hay acuerdo presupuestario antes del viernes. Simultáneamente, UANI identifica al excomandante de la Guardia Revolucionaria Mohammad Ali Jafari como nuevo jefe de la Oficina Militar de Mojtaba Khamenei, consolidando el control duro sobre la estrategia de seguridad iraní, mientras The New York Times difunde la advertencia del almirante Brad Cooper de febrero sobre los riesgos de una contienda prolongada sin planificación rigurosa.\n\nEn tecnología, Google Cloud lanza globalmente su agente de IA integrado en Workspace sobre Gemini 4 Neon para delegar flujos multi-etapa y coordinar agendas de forma autónoma, mientras los ingresos de centros de datos de Nvidia crecen un 110% interanual hasta 107.600 millones de dólares en el tercer trimestre fiscal 2027.\n\nFuentes: Estado Mayor Ucrania, ISW, Marco Rubio, UANI, The New York Times, Google Cloud, The Motley Fool\n\n## Esta semana\nLa USTR formalizó el 3 de diciembre aranceles Sección 301 por \"exceso de capacidad estructural\" sobre 14 economías, UE y China incluidas, con tipos del 10% al 35% y un gravamen de reserva del 40% para Pekín; alegaciones hasta el 5 de enero y audiencias el 25 de enero de 2027.\n\nOpenAI y Anthropic emitieron el 5 de diciembre una alerta conjunta sin precedentes sobre vulnerabilidades matemáticas en modelos no lanzados que comprometen la criptografía actual de internet, reclamando acelerar la migración a estándares post-cuánticos en el primer semestre de 2027.\n\nFirmus Technologies e Iren aseguraron con Nvidia en la cumbre GTC de Washington el suministro de 170.000 chips para la macro-instalación de IA en Batam, Indonesia, sujeta a compromisos financieros de hasta 1.000 millones de dólares este mes.\n\nTTR Data y asesoras patrimoniales sitúan el M&A español en 2.525 transacciones y 81.330 millones de euros en los primeros diez meses de 2026, mientras RLD confirma que los family offices alcanzan el 19% de compradores middle-market, frente al 12% de 2020, consolidándose como capital paciente de referencia ante más de 500.000 jubilaciones de empresarios previstas hasta 2030.\n\nFuentes: USTR, OpenAI, Anthropic, Firmus Technologies, Iren, Nvidia, TTR Data, RLD\n\n## Este mes\nLa ONU y organismos de comercio advierten que el Estrecho de Ormuz permanece severamente restringido desde la campaña aeronaval de EE. UU. e Israel contra Irán a principios de año, manteniendo la tensión en rutas marítimas críticas.\n\nEurostat confirma inflación interanual del 3,7% en noviembre, desde el 4% de octubre, y subyacente al 2,4%, niveles que no disuaden al BCE de su senda de endurecimiento ante el shock energético persistente.\n\nEl Real Instituto Elcano analiza la crisis de gobernanza de Nvidia y la restitución de Jensen Huang como CEO a finales de noviembre, tras una caída del 12,75% en bolsa en el mes y la intervención directa de la administración estadounidense, ilustrando un poder corporativo extremadamente centralizado en el Nasdaq.\n\nDealsuite publica su European Deal Terms Report 2026 mostrando endurecimiento contractual en SPAs de pymes: más vendor loans, earn-outs más largos y exigencias estrictas de due diligence contable y de privacidad para evitar destrucción de valor en el cierre.\n\nFuentes: ONU, Organismos comercio, Eurostat, Real Instituto Elcano, Dealsuite\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nLa compra de Transportlive por Alerce-Oakley Capital y el repunte de family offices al 19% de compradores middle-market validan nichos buy-and-build resistentes al ciclo en software logístico y salud. El endurecimiento de términos contractuales, vendor loans, earn-outs extendidos, due diligence reforzada, que recoge Dealsuite obliga a preparar vendedores con datos limpios y expectativas realistas para cerrar sin destrucción de valor en el tramo final.\n\nFuentes: Albia IMAP, RLD, Dealsuite"
 }
