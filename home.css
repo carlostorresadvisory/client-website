@@ -482,8 +482,6 @@ p,li,summary,dd,label,.pp-x,.pp-pie,.puente-n{text-wrap:pretty}
       rgba(0,0,0,.24) 41%,rgba(0,0,0,.46) 54%,rgba(0,0,0,.72) 68%,#000 84%);
   }
   .hero .wrap{position:relative;z-index:1}
-  .hero-inner{padding:clamp(1.6rem,3.2vw,2.5rem) 0 clamp(3.5rem,8vw,6rem)}
-
   .mode-switch{display:flex;align-items:center;gap:var(--e-2);margin-bottom:var(--e-4)}
   .mode-switch-label{font-size:var(--t-1);color:var(--ink-3)}
   .mode-switch-opts{
@@ -529,7 +527,7 @@ p,li,summary,dd,label,.pp-x,.pp-pie,.puente-n{text-wrap:pretty}
      cortas y microcopy de una línea siguen en bandera, y el hero es
      composición, no párrafo. */
   .si-inner p,.faq-a p,.ph-sub,.idea-p,.puente-n,.pp-x,.ci-d,.brf-lectura,
-  .phase-cierre,.cont-sub,.pie-legal,.intel-aviso,.ci-aviso{
+  .phase-cierre,.cont-sub,.pie-legal,.ci-aviso{
     text-align:justify;hyphens:none;
   }
   /* Cada frase ocupa UNA línea en escritorio: sin max-width que la parta,
@@ -1150,15 +1148,6 @@ p,li,summary,dd,label,.pp-x,.pp-pie,.puente-n{text-wrap:pretty}
      columna y no cada pieza por su cuenta. */
   .about-txt{max-width:none}
   .about-in{display:grid;grid-template-columns:minmax(0,313px) 1fr;gap:clamp(2.5rem,5vw,5rem);align-items:stretch}
-  /* Encuadre (Carlos, 29-ago-2026, 19:58): en escritorio la columna de la foto
-     mide lo mismo que la del texto, arriba y abajo, a cualquier ancho: la foto
-     se estira (object-fit:cover) y el nombre cierra la columna. En móvil vuelve
-     a su 4:5. */
-  @media (min-width:1001px){
-    .about-in > div:first-child{display:flex;flex-direction:column}
-    .about-foto{flex:1 1 auto;aspect-ratio:auto;min-height:0}
-    .about-datos{flex:0 0 auto}
-  }
   .about-foto{
     position:relative;aspect-ratio:4/5;margin:0;overflow:hidden;border-radius:2px;
     background:var(--surface);
@@ -1202,10 +1191,19 @@ p,li,summary,dd,label,.pp-x,.pp-pie,.puente-n{text-wrap:pretty}
   /* La identidad vive al pie del texto, no en la columna de la foto: asi el
      alto de la seccion lo fija el texto y la foto se estira hasta el, en vez
      de dejar media pantalla vacia al lado. */
-  .about-in > div:first-child{display:block}
   .about-id{margin-top:0}
   .about-id .about-name{margin-top:0}
   .about-id .about-ficha{max-width:none}
+  /* Equilibrio de las dos columnas en escritorio (Carlos, 18-dic-2026: «no recortes la foto»): la foto va entera,
+     en su 4:5, algo más estrecha; las dos columnas empiezan arriba a la misma altura y acaban a la misma altura
+     porque el nombre se pega al pie de la columna de la foto y la ficha al pie de la columna de texto. */
+  @media (min-width:1001px){
+    .about-in{grid-template-columns:minmax(0,280px) 1fr}
+    .about-in > div:first-child,.about-txt{display:flex;flex-direction:column}
+    .about-datos,.about-id{margin-top:auto}
+    .about-foto{margin-bottom:var(--e-4)}
+    .about-id{padding-top:var(--e-4)}
+  }
 
   /* ══════════ PREGUNTAS ══════════ */
   .faq{padding:clamp(4rem,8vw,7rem) 0;border-top:1px solid var(--line)}
@@ -1455,7 +1453,7 @@ p,li,summary,dd,label,.pp-x,.pp-pie,.puente-n{text-wrap:pretty}
      Mismo cuerpo y color que los eyebrows, sin mayusculas: se leen, no
      gritan. */
   .ci-aviso{margin:var(--e-2) 0 0;font-size:var(--t-0);line-height:1.5;color:var(--ink-3)}
-  .intel-aviso{margin:clamp(1.25rem,2vw,1.9rem) 0 0;font-size:var(--t-0);line-height:1.55;color:var(--ink-3);max-width:70ch}
+  .intel-aviso{text-align:left;margin:clamp(1.25rem,2vw,1.9rem) 0 0;font-size:var(--t-0);line-height:1.55;color:var(--ink-3);max-width:70ch}
 
   /* El bloque del brief y el punto de directo se apagan desde el guion que
      lee /intel/brief.json; el atributo hidden tiene que ganar a cualquier
@@ -1522,7 +1520,7 @@ p,li,summary,dd,label,.pp-x,.pp-pie,.puente-n{text-wrap:pretty}
      exactamente, así que el contenido no se mueve ni un píxel. */
   .consent{display:flex;gap:var(--e-2);align-items:flex-start;font-size:var(--t-1);color:var(--ink-3);
     margin:2px 0;padding-block:14px}
-  .consent input{margin-top:var(--e-0);accent-color:var(--accent)}
+  .consent input{margin:var(--e-0) 0 0;accent-color:var(--accent)}
   .consent a{color:var(--accent)}
   .form-nota{font-size:var(--t-1);color:var(--ink-3);margin:var(--e-3) 0 0}
   /* El boton del header es pequeno a proposito; aqui pide mas presencia. */
@@ -1652,6 +1650,8 @@ p,li,summary,dd,label,.pp-x,.pp-pie,.puente-n{text-wrap:pretty}
     .mode-opt{display:inline-flex;align-items:center;justify-content:center;min-height:44px}
     .si-more{min-height:44px}
     .proc-cta{min-height:44px}
+    /* Cada enlace ya mide 44 px de alto: el relleno de la fila se quita para que las tres líneas formen una lista compacta, sin 60 px de hueco entre ellas. */
+    .cont-datos li{padding:0}
     .cont-datos a{display:flex;align-items:center;min-height:44px}
     /* La casilla nativa mide 13x13; se agranda a 24x24 y la etiqueta que la
        envuelve pasa a 44px de alto con el contenido centrado, sin tocar el
@@ -1662,7 +1662,7 @@ p,li,summary,dd,label,.pp-x,.pp-pie,.puente-n{text-wrap:pretty}
        esté escrito (medido con Playwright: sin esto se quedaba en 13px de
        ancho pese al 24px declarado). */
     label.consent{min-height:44px;align-items:center}
-    .consent input{width:24px;height:24px;flex-shrink:0}
+    .consent input{width:24px;height:24px;flex-shrink:0;margin:0}
   }
   @media (max-width:860px){
     .header-inner{min-height:72px;gap:var(--e-3)}
@@ -2394,11 +2394,14 @@ main,footer{position:relative;z-index:1}
    final de la hoja para que gane a los ajustes sueltos de cada sección
    (misma especificidad, va el último). El hero no lleva relleno propio: su
    aire hacia Servicios es el de Servicios. */
-:root{--y-sec:clamp(3.5rem,6.5vw,6rem)}
+/* 18-dic-2026: panel de tres (director de arte, UX, dueño de pyme), unánime: el mismo aire entre todas las secciones,
+   168 px a 1440 y 96 px en móvil (dos veces --y-sec), y el pie con el mismo aire que el resto. */
+:root{--y-sec:clamp(3rem,5.834vw,5.25rem)}
 /* !important a propósito: es la capa final del ritmo y tiene que ganar a
    cualquier regla más específica de cada sección (p. ej. .proc con su
    cabeza corta), medido: sin él El proceso se quedaba en 72px arriba. */
 .svc,.idea,.proc,.intel,.about,.faq,.cont{padding-top:var(--y-sec)!important;padding-bottom:var(--y-sec)!important}
+.pie{padding-top:var(--y-sec)!important}
 /* El caso respira menos que el resto (Carlos, 30-ago-2026, 20:54: «mucho
    espacio hasta Una visión clara», «demasiado espacio hasta El proceso»).
    Son los dos huecos que rodean esta sección, y con el ritmo único medían

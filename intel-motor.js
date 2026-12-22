@@ -127,8 +127,8 @@
     {
       id: 'horizonte',
       dimension: 'capacidad',
-      texto: '¿Cuándo prevé necesitar la mayor parte de este dinero?',
-      ayuda: 'El plazo decide cuánto tiempo hay para recuperarse de una caída. En la guía de clases de activo, la renta variable tardó hasta 2013 en recuperar, en euros, el valor que tenía a comienzos de 2000.',
+      texto: '¿Cuándo prevé necesitar la mayor parte de este capital?',
+      ayuda: 'Cuanto más plazo, más tiempo para recuperarse de una caída.',
       opciones: [
         { codigo: 'menos2', texto: 'Antes de 2 años' },
         { codigo: 'de2a5', texto: 'Entre 2 y 5 años' },
@@ -140,21 +140,21 @@
     {
       id: 'objetivo',
       dimension: 'tolerancia',
-      texto: '¿Para qué es este dinero?',
+      texto: '¿Qué objetivo tiene este capital?',
       opciones: [
-        { codigo: 'preservar', texto: 'Conservar el valor de lo que ya tengo' },
-        { codigo: 'compra', texto: 'Una compra concreta que ya tengo prevista' },
-        { codigo: 'crecer', texto: 'Que crezca, sin una fecha fija' },
-        { codigo: 'ingresos', texto: 'Complementar mis ingresos dentro de muchos años' },
+        { codigo: 'preservar', texto: 'Conservar su valor' },
+        { codigo: 'compra', texto: 'Una compra concreta ya prevista' },
+        { codigo: 'crecer', texto: 'Hacerlo crecer, sin una fecha fija' },
+        { codigo: 'ingresos', texto: 'Complementar los ingresos, ahora o más adelante' },
       ],
     },
     {
       id: 'emergencia',
       dimension: 'capacidad',
-      texto: 'Sin contar este dinero, ¿cuántos meses de gastos tiene cubiertos en efectivo?',
-      ayuda: 'Quien no tiene colchón acaba vendiendo la inversión cuando llega un imprevisto, y los imprevistos no eligen el momento.',
+      texto: 'Sin contar este capital, ¿cuántos meses de gastos tiene cubiertos en efectivo?',
+      ayuda: 'En cuentas personales, sin contar las de su sociedad. Sin esa reserva, un imprevisto obliga a vender en mal momento.',
       opciones: [
-        { codigo: 'ninguno', texto: 'No tengo nada reservado' },
+        { codigo: 'ninguno', texto: 'Ninguno' },
         { codigo: 'menos3', texto: 'Menos de 3 meses' },
         { codigo: 'de3a6', texto: 'Entre 3 y 6 meses' },
         { codigo: 'mas6', texto: 'Más de 6 meses' },
@@ -167,9 +167,9 @@
       ayuda: 'Poder seguir aportando después de una caída cambia mucho el resultado. Una cartera sin aportaciones nuevas se recupera sola o no se recupera.',
       opciones: [
         { codigo: 'nada', texto: 'Nada, o gasto más de lo que ingreso' },
-        { codigo: 'hasta10', texto: 'Hasta un 10%' },
-        { codigo: 'de10a25', texto: 'Entre un 10% y un 25%' },
-        { codigo: 'mas25', texto: 'Más de un 25%' },
+        { codigo: 'hasta10', texto: 'Hasta un 10 %' },
+        { codigo: 'de10a25', texto: 'Entre un 10 % y un 25 %' },
+        { codigo: 'mas25', texto: 'Más de un 25 %' },
       ],
     },
     {
@@ -185,10 +185,10 @@
     {
       id: 'proporcion',
       dimension: 'capacidad',
-      texto: '¿Qué parte de todo su dinero financiero representa esta cantidad?',
-      ayuda: 'Una caída del 40% sobre todo lo que alguien tiene y una caída del 40% sobre la quinta parte son dos situaciones distintas, aunque el porcentaje sea el mismo.',
+      texto: '¿Qué parte de su patrimonio financiero representa esta cantidad?',
+      ayuda: 'Ahorros e inversiones a su nombre, sin contar la vivienda, otros inmuebles ni su empresa.',
       opciones: [
-        { codigo: 'casitodo', texto: 'Casi todo lo que tengo' },
+        { codigo: 'casitodo', texto: 'Casi todo' },
         { codigo: 'masmitad', texto: 'Más de la mitad' },
         { codigo: 'entrecuarto', texto: 'Entre un cuarto y la mitad' },
         { codigo: 'menoscuarto', texto: 'Menos de un cuarto' },
@@ -197,46 +197,47 @@
     {
       id: 'liquidez',
       dimension: 'capacidad',
-      texto: '¿Qué probabilidad hay de que necesite sacar una parte importante antes de ese plazo?',
+      texto: '¿Qué probabilidad hay de que necesite retirar una parte importante antes de ese plazo?',
+      ayuda: 'Si sus ingresos varían de un mes a otro, tenga en cuenta los meses flojos.',
       opciones: [
-        { codigo: 'alta', texto: 'Bastante probable' },
-        { codigo: 'media', texto: 'Podría pasar' },
-        { codigo: 'baja', texto: 'Poco probable' },
-        { codigo: 'ninguna', texto: 'Ninguna, este dinero no se toca hasta el plazo' },
+        { codigo: 'alta', texto: 'Alta' },
+        { codigo: 'media', texto: 'Media' },
+        { codigo: 'baja', texto: 'Baja' },
+        { codigo: 'ninguna', texto: 'Ninguna hasta cumplir el plazo' },
       ],
     },
     {
       id: 'reaccion',
       dimension: 'tolerancia',
       texto: 'Si esta cantidad cayera un 30 % en pocos meses, ¿qué haría?',
-      ayuda: 'Una caída del 30 % no es un escenario extremo: en la guía de clases de activo, dos de las cinco clases perdieron casi la mitad desde su máximo.',
+      ayuda: 'Desde 2000, dos de las cinco clases de activo han perdido casi la mitad desde su máximo.',
       opciones: [
-        { codigo: 'vendertodo', texto: 'Vender todo para no perder más' },
-        { codigo: 'venderparte', texto: 'Vender una parte y bajar el riesgo' },
-        { codigo: 'esperar', texto: 'No tocar nada y esperar' },
+        { codigo: 'vendertodo', texto: 'Venderlo todo para evitar más pérdidas' },
+        { codigo: 'venderparte', texto: 'Vender una parte y reducir el riesgo' },
+        { codigo: 'esperar', texto: 'Mantener la inversión y esperar' },
         { codigo: 'aportar', texto: 'Aportar más a esos precios' },
       ],
     },
     {
       id: 'comportamiento',
       dimension: 'tolerancia',
-      texto: '¿Ha tenido dinero suyo invertido durante una caída de más del 20 %?',
-      ayuda: 'Esta pregunta va de lo que hizo, no de lo que haría. Si las dos respuestas se contradicen, el motor se queda con esta.',
+      texto: '¿Ha tenido capital invertido durante una caída de más del 20 %?',
+      ayuda: 'Pesa más lo que hizo que lo que prevé hacer.',
       opciones: [
-        { codigo: 'sinvivirlo', texto: 'No he pasado por una caída así con dinero mío' },
+        { codigo: 'sinvivirlo', texto: 'No, nunca con capital propio' },
         { codigo: 'vendi', texto: 'Sí, y vendí una parte o todo' },
-        { codigo: 'aguante', texto: 'Sí, y no toqué nada' },
-        { codigo: 'aporte', texto: 'Sí, y aproveché para aportar más' },
+        { codigo: 'aguante', texto: 'Sí, y mantuve la inversión' },
+        { codigo: 'aporte', texto: 'Sí, y aporté más' },
       ],
     },
     {
       id: 'experiencia',
       dimension: 'tolerancia',
-      texto: '¿Con qué ha ahorrado o invertido hasta ahora?',
+      texto: '¿En qué ha ahorrado o invertido hasta ahora?',
       opciones: [
-        { codigo: 'ninguna', texto: 'Con nada, esto sería lo primero' },
+        { codigo: 'ninguna', texto: 'En nada; sería la primera vez' },
         { codigo: 'depositos', texto: 'Depósitos y cuentas remuneradas' },
-        { codigo: 'fondosbanco', texto: 'Productos que me ofrecieron en mi banco' },
+        { codigo: 'fondosbanco', texto: 'Otros productos que me ofreció mi banco' },
         // Esta opción decía "Fondos indexados o ETF que elegí yo" y llevaba un
         // marcador de exclusión, con el argumento de que una pregunta sobre el
         // pasado del usuario no propone ningún vehículo. El argumento era
@@ -359,19 +360,19 @@
       id: 'sin-colchon',
       techo: 2,
       aplica: function (r) { return r.emergencia === 'ninguno'; },
-      motivo: 'No hay ningún colchón de gastos en efectivo. Mientras no lo haya, esta cantidad hace también de fondo de emergencia, y lo que puede hacer de fondo de emergencia es lo que no se mueve.',
+      motivo: 'No hay una reserva de gastos en efectivo. Mientras no exista, esta cantidad hace también de fondo de emergencia, y para eso solo sirve lo que apenas varía de precio.',
     },
     {
       id: 'liquidez-probable',
       techo: 2,
       aplica: function (r) { return r.liquidez === 'alta'; },
-      motivo: 'Es bastante probable que haya que sacar una parte importante antes de plazo. Una salida forzada convierte una caída temporal en una pérdida definitiva.',
+      motivo: 'La probabilidad de retirar una parte importante antes de plazo es alta. Una salida forzada convierte una caída temporal en una pérdida definitiva.',
     },
     {
       id: 'todo-el-patrimonio',
       techo: 4,
       aplica: function (r) { return r.proporcion === 'casitodo'; },
-      motivo: 'Esta cantidad es prácticamente todo el dinero financiero disponible. Cuando no hay nada fuera, el reparto más extremo deja a la persona sin ninguna parte que no dependa del mismo episodio de mercado.',
+      motivo: 'Esta cantidad es casi todo el patrimonio financiero. Cuando no hay nada fuera, el reparto más extremo le deja sin ninguna parte que no dependa del mismo episodio de mercado.',
     },
     {
       id: 'compra-comprometida',
@@ -379,7 +380,7 @@
       aplica: function (r) {
         return r.objetivo === 'compra' && (r.horizonte === 'menos2' || r.horizonte === 'de2a5');
       },
-      motivo: 'El dinero tiene destino y fecha. Una caída no cambia el importe que hará falta, así que la prioridad pasa a ser que la cantidad siga estando.',
+      motivo: 'El capital tiene destino y fecha. Una caída no cambia el importe necesario: por eso el reparto se orienta a conservarlo.',
     },
   ];
 
@@ -717,6 +718,10 @@
   };
 
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
-  else raiz.MotorPerfil = api;
+  else {
+    raiz.MotorPerfil = api;
+    /* Preguntas, opciones, nombres y notas en el idioma de la página (intel-textos.js; en español no hace nada). Las respuestas se guardan por código, no por texto. */
+    if (raiz.CTI) raiz.CTI.traducir(api);
+  }
 
 }(typeof globalThis !== 'undefined' ? globalThis : this));

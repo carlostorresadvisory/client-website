@@ -1,15 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.ctadvisory.es/</loc>
-    <lastmod>2026-09-02</lastmod>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ctadvisory.es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.ctadvisory.es/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ctadvisory.es/en/"/>
+  </url>
+  <url>
+    <loc>https://www.ctadvisory.es/fr/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ctadvisory.es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.ctadvisory.es/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ctadvisory.es/en/"/>
+  </url>
+  <url>
+    <loc>https://www.ctadvisory.es/en/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ctadvisory.es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.ctadvisory.es/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ctadvisory.es/en/"/>
+  </url>
+  <url>
+    <loc>https://www.ctadvisory.es/reservar/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ctadvisory.es/reservar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.ctadvisory.es/fr/reserver/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ctadvisory.es/en/book/"/>
+  </url>
+  <url>
+    <loc>https://www.ctadvisory.es/fr/reserver/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ctadvisory.es/reservar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.ctadvisory.es/fr/reserver/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ctadvisory.es/en/book/"/>
+  </url>
+  <url>
+    <loc>https://www.ctadvisory.es/en/book/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ctadvisory.es/reservar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.ctadvisory.es/fr/reserver/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ctadvisory.es/en/book/"/>
   </url>
   <url>
     <loc>https://www.ctadvisory.es/intelligence/</loc>
-    <lastmod>2026-09-02</lastmod>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ctadvisory.es/intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.ctadvisory.es/fr/intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ctadvisory.es/en/intelligence/"/>
+  </url>
+  <url>
+    <loc>https://www.ctadvisory.es/fr/intelligence/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ctadvisory.es/intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.ctadvisory.es/fr/intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ctadvisory.es/en/intelligence/"/>
+  </url>
+  <url>
+    <loc>https://www.ctadvisory.es/en/intelligence/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ctadvisory.es/intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.ctadvisory.es/fr/intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ctadvisory.es/en/intelligence/"/>
   </url>
   <url>
     <loc>https://www.ctadvisory.es/intelligence/clases-de-activo/</loc>
-    <lastmod>2026-09-02</lastmod>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ctadvisory.es/intelligence/clases-de-activo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.ctadvisory.es/fr/intelligence/classes-d-actifs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ctadvisory.es/en/intelligence/asset-classes/"/>
+  </url>
+  <url>
+    <loc>https://www.ctadvisory.es/fr/intelligence/classes-d-actifs/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ctadvisory.es/intelligence/clases-de-activo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.ctadvisory.es/fr/intelligence/classes-d-actifs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ctadvisory.es/en/intelligence/asset-classes/"/>
+  </url>
+  <url>
+    <loc>https://www.ctadvisory.es/en/intelligence/asset-classes/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.ctadvisory.es/intelligence/clases-de-activo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.ctadvisory.es/fr/intelligence/classes-d-actifs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ctadvisory.es/en/intelligence/asset-classes/"/>
   </url>
 </urlset>

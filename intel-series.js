@@ -38,4 +38,6 @@
     return p;
   }
   raiz.CT_SERIES = { CLASES: CLASES, TC0: TC0, TC: TC, INFL: INFL, ANOS: ANOS, serieEUR: serieEUR, retornosEUR: retornosEUR, serieInflacion: serieInflacion };
+  /* Nombres de las clases en el idioma de la página (intel-textos.js; en español no hace nada). */
+  if (raiz.CTI) raiz.CTI.traducir(CLASES);
 }(typeof globalThis !== 'undefined' ? globalThis : this));

@@ -472,4 +472,6 @@
     distanciaKm: distanciaKm,
     rumboInicial: rumboInicial
   };
+  /* Nombres de lugares y de frentes en el idioma de la página (intel-textos.js; en español no hace nada). */
+  if (global.CTI) global.CTI.traducir(global.CT_GEO);
 })(window);

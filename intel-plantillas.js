@@ -57,38 +57,38 @@
     // porque el lector se fía de la frase y no del gráfico. La variante se
     // elige por una condición aritmética, no por criterio.
     plazoCorto: {
-      titular: 'Con este plazo la pregunta ya no es cómo invertirlo, es dónde mantenerlo disponible.',
+      titular: 'Con este plazo, la prioridad es mantener el capital disponible.',
       queHace: 'Todo el peso queda en la clase que no se mueve. Por debajo de dos años no entra nada de crecimiento, diga lo que diga el resto del cuestionario: recuperarse de una caída lleva años, y aquí no hay años.',
       queEsperar: 'Algo parecido al tipo de interés a corto plazo del momento. Ni caídas ni subidas apreciables.',
-      queVigilar: 'La inflación. La cantidad sigue entera y compra menos, y eso no aparece en ningún extracto.',
+      queVigilar: 'La inflación. El importe se mantiene, pero pierde poder adquisitivo, y el extracto no lo refleja.',
     },
     defensivo: {
-      titular: 'Construido para que la cantidad siga estando cuando haga falta.',
+      titular: 'Orientado a conservar el capital hasta la fecha en que se necesita.',
       queHace: 'Casi todo el peso queda en las dos clases que menos se mueven. La parte de crecimiento es pequeña y está por una razón concreta: a plazos largos, un dinero que no crece nada pierde poder de compra todos los años.',
       queEsperar: 'Movimientos pequeños. Renuncia a buena parte de la subida a cambio de que la bajada sea corta.',
-      queVigilar: 'La inflación. Si los tipos a corto quedan por debajo de los precios, el saldo sube y lo que compra baja.',
+      queVigilar: 'La inflación. Cuando supera a los tipos a corto plazo, el saldo sube y su poder adquisitivo baja.',
     },
     conservador: {
-      titular: 'Se apoya en la parte estable y deja crecer a una minoría del dinero.',
+      titular: 'Se apoya en la parte estable y destina una minoría al crecimiento.',
       queHace: 'Dos tercios largos del peso están en renta fija y monetario. El resto se reparte entre las clases de crecimiento, con la renta variable global como núcleo.',
-      queEsperar: 'Años tranquilos con alguno claramente malo. En 2022 la renta fija cayó a la vez que la bolsa.',
+      queEsperar: 'Años estables, con alguno claramente negativo. En 2022 la renta fija cayó a la vez que la bolsa.',
       queVigilar: 'La tentación de modificarlo cuando la parte de crecimiento sube mucho un año. Solo funciona si se mantiene.',
     },
     equilibrado: {
-      titular: 'Partido en dos mitades: una que crece y otra que amortigua.',
+      titular: 'Dos mitades: una orientada al crecimiento y otra a la estabilidad.',
       queHace: 'La mitad del peso queda en clases de crecimiento y la otra mitad en clases estables. Es el punto donde ninguna de las dos partes manda sobre la otra.',
-      queEsperar: 'Una caída del orden de la que aparece arriba en algún momento. No es remota: ya ha ocurrido.',
+      queEsperar: 'En algún momento, una caída del orden de la que aparece arriba. No es remota: ya ha ocurrido.',
       queVigilar: 'Confundir la parte estable con un seguro. Amortigua, y cuando todo cae a la vez amortigua bastante menos.',
     },
     dinamico: {
-      titular: 'Orientado al crecimiento, con una parte estable que sigue haciendo su trabajo.',
+      titular: 'Orientado al crecimiento, con una parte estable de respaldo.',
       queHace: 'La mayoría del peso está en clases de crecimiento, con la renta variable global como núcleo y dos satélites limitados. La parte estable se queda pequeña y pasa a servir para cubrir un imprevisto sin vender lo que ha caído.',
       queEsperar: 'Recorridos largos hacia arriba interrumpidos por caídas fuertes que tardan años en recuperarse.',
-      queVigilar: 'El plazo. Esto solo tiene sentido mientras el dinero pueda quedarse quieto todo ese tiempo.',
+      queVigilar: 'El plazo. Solo tiene sentido mientras el capital pueda permanecer invertido todo ese tiempo.',
     },
     agresivo: {
       titular: 'El reparto con más crecimiento que produce esta herramienta, y con la mayor caída.',
-      queHace: 'Nueve de cada diez euros quedan en clases de crecimiento. La décima parte estable no está de adorno: es lo que permite cubrir un gasto imprevisto sin liquidar lo que en ese momento esté en pérdidas.',
+      queHace: 'Nueve de cada diez euros quedan en clases de crecimiento. La décima parte estable cumple una función concreta: es lo que permite cubrir un gasto imprevisto sin liquidar lo que en ese momento esté en pérdidas.',
       queEsperar: 'Caídas de más de la mitad del valor en los peores episodios registrados, y años enteros en pérdidas.',
       queVigilar: 'La distancia entre lo que uno cree que hará en una caída y lo que acaba haciendo cuando llega.',
     },
@@ -104,11 +104,11 @@
   // ==========================================================================
 
   var COMUNES = {
-    comoSeCalcula: 'El resultado sale de dos puntuaciones. La capacidad mide circunstancias objetivas: plazo, colchón de gastos, estabilidad de ingresos y qué parte del dinero total representa esta cantidad. La tolerancia mide comportamiento: lo que se hizo en una caída real y lo que se dice que se haría en la siguiente.',
+    comoSeCalcula: 'El resultado sale de dos puntuaciones. La capacidad mide circunstancias objetivas: plazo, reserva de gastos, estabilidad de ingresos y qué parte del patrimonio financiero representa esta cantidad. La tolerancia mide comportamiento: lo que se hizo en una caída real y lo que se dice que se haría en la siguiente.',
 
-    porQueElMinimo: 'De las dos manda la más baja, nunca la media. Son dos restricciones separadas y el reparto tiene que cumplir las dos. Quien tiene capacidad de sobra pero vende en cuanto cae ya ha mostrado cuál es su límite, y quien aguantaría cualquier cosa pero necesita el dinero el año que viene va a tener que venderlo caiga o no caiga.',
+    porQueElMinimo: 'De las dos manda la más baja, nunca la media. Son dos restricciones separadas y el reparto tiene que cumplir las dos. Quien tiene capacidad de sobra pero vende en la primera caída ya ha mostrado cuál es su límite, y quien toleraría cualquier caída pero necesita el capital el año próximo tendrá que venderlo en cualquier caso.',
 
-    contradiccion: 'En una caída real se vendió, y en la pregunta sobre la próxima se ha marcado aguantar o aportar. El motor se queda con lo que ocurrió: la puntuación de la respuesta declarada se ha limitado a la de vender una parte. Es la única forma de que la pregunta sobre el pasado sirva para algo.',
+    contradiccion: 'En una caída real se vendió, y en la pregunta sobre la próxima se ha marcado aguantar o aportar. El cálculo se queda con lo que ocurrió: la puntuación de la respuesta declarada se ha limitado a la de vender una parte. Es la única forma de que la pregunta sobre el pasado sirva para algo.',
 
     volatilidad: 'La volatilidad de una mezcla depende de cómo se muevan las clases entre sí, y ese dato no lo tenemos con una fuente que podamos citar. En vez de suponer una correlación y presentarla como si estuviera medida, se dan las dos cotas exactas: la de arriba supone que todas las clases se mueven a la vez, la de abajo que ninguna lo hace. La cifra real cae entre las dos siempre que las correlaciones no sean negativas.',
 
@@ -138,7 +138,6 @@
 
     queNoEs: 'Información de carácter general sobre asignación de activos. No es asesoramiento en materia de inversión, no es una recomendación personalizada y no propone ningún producto ni ninguna entidad. CT Advisory no está inscrita en el registro de empresas de servicios de inversión de la CNMV y no presta ese servicio. Toda inversión puede perder valor, incluido el capital aportado, y la rentabilidad pasada no garantiza la futura.',
 
-    sinDatos: 'Las respuestas no salen de este navegador. El cálculo ocurre en el propio dispositivo y no se envía nada a ningún servidor. Si decides guardar algo en el panel de Mis Finanzas, se queda solo aquí, nunca en un servidor de CT Advisory.',
 
     // --- Navegación hacia la educación pública -----------------------------
     //
@@ -157,15 +156,16 @@
     //     navegación en vez de en el paso siguiente de un embudo.
     tituloClases: 'Cinco clases de activo',
     pieClases: 'La misma página para todo el mundo, con las mismas clases en el mismo orden. Se abre sin pasar por este cuestionario y no cambia según lo que se haya respondido.',
-    ctaClases: 'Comparar las seis de un vistazo',
-    tituloCoste: 'Quién lo gestiona y cómo lo compras',
-    pieCoste: 'La misma página para todo el mundo: qué diferencia a la gestión activa de la pasiva, y los pasos para comprar por tu cuenta. Se abre sin pasar por este cuestionario.',
     ctaCoste: 'Ver cómo funciona',
   };
 
   var api = { PERFILES: PERFILES, COMUNES: COMUNES };
 
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
-  else raiz.PlantillasPerfil = api;
+  else {
+    raiz.PlantillasPerfil = api;
+    /* Los textos en el idioma de la página (intel-textos.js; en español no hace nada). */
+    if (raiz.CTI) raiz.CTI.traducir(api);
+  }
 
 }(typeof globalThis !== 'undefined' ? globalThis : this));

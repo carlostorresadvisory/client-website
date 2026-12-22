@@ -16,7 +16,9 @@
    de intel-geo.js. */
 (function () {
   'use strict';
-  var GEO = window.CT_GEO;
+  var GEO = window.CT_GEO, _ = window.CTI._;
+  /* «1 mención» / «3 menciones», en el idioma de la página. */
+  function menciones(n) { return n === 1 ? _('{n} mención', { n: n }) : _('{n} menciones', { n: n }); }
   var NS = 'http://www.w3.org/2000/svg';
   var reducirMovimiento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -51,7 +53,7 @@
      (ver informe de integración). La lista "Lugares de hoy" del panel
      ampliado, con todo el ancho de la página, sigue usando el nombre
      completo (GEO.frentePorId(id).nombre directamente, en pintarLista). */
-  var FRENTE_CORTO_FLOTANTE = { 'bancos-centrales': 'Bancos centrales' };
+  var FRENTE_CORTO_FLOTANTE = { 'bancos-centrales': _('Bancos centrales') };
   function nombreFrenteFlotante(idFrente) {
     var fr = GEO.frentePorId(idFrente);
     return FRENTE_CORTO_FLOTANTE[fr.id] || fr.nombre;
@@ -75,14 +77,14 @@
       var b = document.createElement('b');
       b.textContent = r.lugar.nombre;
       li.appendChild(b);
-      var resto = ' · ' + r.menciones + (r.menciones === 1 ? ' mención' : ' menciones');
+      var resto = ' · ' + menciones(r.menciones);
       if (!r.lugar.home) {
         resto += ' · ' + GEO.frentePorId(r.dominante).nombre;
         if (r.multiFrente) {
           var otros = Object.keys(r.porFrente)
             .filter(function (id) { return id !== r.dominante && id !== GEO.FRENTE_GENERAL.id && r.porFrente[id] > 0; })
             .map(function (id) { return GEO.frentePorId(id).nombre; });
-          if (otros.length) resto += ' (también ' + otros.join(', ') + ')';
+          if (otros.length) resto += ' ' + _('(también {otros})', { otros: otros.join(', ') });
         }
       }
       li.appendChild(document.createTextNode(resto));
@@ -265,7 +267,7 @@
     var radHome = radioPin(home ? home.menciones : 1);
     var itemHome = {
       x: CX, y: CY, radio: radHome, radioToque: radioToque(radHome),
-      texto: 'Madrid', detalle: home ? ('España · ' + home.menciones + (home.menciones === 1 ? ' mención' : ' menciones')) : 'Sede de CT Advisory',
+      texto: 'Madrid', detalle: home ? (_('España') + ' · ' + menciones(home.menciones)) : _('Sede de CT Advisory'),
       prioridad: Infinity, home: true, color: 'var(--ink)'
     };
     var itemsOtros = otros.map(function (r) {
@@ -277,8 +279,8 @@
       var frDom = GEO.frentePorId(r.dominante);
       // `detalle`: completo, para aria-label/title (sin límite de espacio,
       // el lector de pantalla no tiene lienzo que desbordar).
-      var detalle = r.menciones + (r.menciones === 1 ? ' mención · ' : ' menciones · ') + frDom.nombre;
-      if (r.multiFrente) detalle += ' y otros';
+      var detalle = menciones(r.menciones) + ' · ' + frDom.nombre;
+      if (r.multiFrente) detalle += ' ' + _('y otros');
       // `detalleFlot`: el frente solo, abreviado si hace falta -- lo que de
       // verdad cabe en la etiqueta flotante del lienzo pequeño. El número
       // de menciones ya lo dice el TAMAÑO del punto; no hace falta repetirlo
@@ -381,7 +383,7 @@
          en la home) es la vía sin ratón para verlos todos de una vez. */
       svg.setAttribute('role', 'group');
       var nombres = estado.resultados.map(function (r) { return r.lugar.nombre; }).join(', ');
-      svg.setAttribute('aria-label', nombres ? 'Radar de lugares del brief de hoy, centrado en Madrid' : 'Radar de lugares del brief, centrado en Madrid, sin lugares que mostrar hoy');
+      svg.setAttribute('aria-label', nombres ? _('Radar de lugares del brief de hoy, centrado en Madrid') : _('Radar de lugares del brief, centrado en Madrid, sin lugares que mostrar hoy'));
       var p = construirPines(estado.resultados);
       limitarRadiosToque(p.todos);
       trazarBase(svg);

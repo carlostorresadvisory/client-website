@@ -1,4 +1,4 @@
-/* intelligence.js: CT Intelligence. Generado por medianoche/intel-gen.js a partir del guion de la home; no editar a mano. */
+/* intelligence.js: comportamiento de CT Intelligence (menú, entrada de secciones, radar completo). Se edita aquí. */
 (function(){
   var toggle = document.querySelector('.nav-toggle');
   var nav    = document.getElementById('nav-menu');
@@ -193,17 +193,12 @@ window.CT_ICONOS = {"rv":"<svg class=\"ico\" viewBox=\"0 0 20 20\" aria-hidden=\
 (function(){
   var brf = document.querySelector('.intel-panel .brf');
   if (!brf || !window.fetch) return;
-  var DIAS  = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
-  var MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
-  function dos(n){ return (n < 10 ? '0' : '') + n; }
-  function hoy(){ var d = new Date(); return d.getFullYear() + '-' + dos(d.getMonth() + 1) + '-' + dos(d.getDate()); }
-  function fechaLarga(iso){
-    var p = iso.split('-').map(Number);
-    /* Por componentes, sin pasar por UTC: con new Date(iso) la fecha cae un
-       día antes en cualquier zona por detrás de Greenwich. */
-    var dt = new Date(p[0], p[1] - 1, p[2]);
-    return DIAS[dt.getDay()] + ' ' + p[2] + ' de ' + MESES[p[1] - 1] + ' de ' + p[0];
-  }
+  var CTI = window.CTI;
+  /* La lectura la escribe el motor en español: en francés o en inglés solo se enseña si existe su propio fichero
+     (CTI.lectura, intel-textos.js); si no, el bloque entero se retira (ver apagar). */
+  function hoy(){ return CTI.hoy(); }
+  /* Por componentes, sin pasar por UTC (CTI.fecha): con new Date(iso) la fecha cae un día antes en cualquier zona por detrás de Greenwich. */
+  function fechaLarga(iso){ return CTI.fecha(iso, true); }
   function texto(s, max){ return typeof s === 'string' && s.length > 0 && s.length <= max && !/<|https?:\/\//i.test(s); }
   function valido(b){
     if (!b || typeof b !== 'object') return false;
@@ -487,7 +482,7 @@ window.CT_ICONOS = {"rv":"<svg class=\"ico\" viewBox=\"0 0 20 20\" aria-hidden=\
     }
     b.cifras.forEach(function(c){ anotar(c.fuente); });
     if (Array.isArray(b.radar)) b.radar.forEach(function(op){ anotar(op.fuente); });
-    brf.querySelector('.brf-n').textContent = total + ' hallazgos de prensa económica, contrastados uno a uno. La lectura la prepara y la publica el agente, cada mañana.' + (fuentes.length ? ' Fuentes de hoy: ' + fuentes.join(', ') + '.' : '')
+    brf.querySelector('.brf-n').textContent = CTI._('{n} hallazgos de prensa económica, contrastados uno a uno. La lectura la prepara un agente de inteligencia artificial.', { n: total }) + (fuentes.length ? ' ' + CTI._('Fuentes: {fuentes}.', { fuentes: fuentes.join(', ') }) : '')
       /* Quién lo ha escrito, si el brief lo dice (Carlos, 3-sep-2026: «que indique el modelo»).
          Va aquí y no en un bloque aparte porque es de la misma naturaleza que las fuentes: de
          dónde sale lo que se lee. El texto lo compone el motor (brief-publico.js#elaboracionDesde),
@@ -534,13 +529,21 @@ window.CT_ICONOS = {"rv":"<svg class=\"ico\" viewBox=\"0 0 20 20\" aria-hidden=\
       cont.dataset.tiene = haySecciones ? '1' : '';
       mas.hidden = !(haySecciones || hayCifrasExtra || hayLugares);
       toggle.setAttribute('aria-expanded', 'false');
-      toggle.querySelector('span').textContent = 'Ver el brief completo';
+      toggle.querySelector('span').textContent = CTI._('Ver el brief completo');
       cont.hidden = true;
       if (lugaresWrap) lugaresWrap.hidden = true;
     }
     brf.hidden = false;
   }
-  function apagar(){ brf.hidden = true; }
+  /* Sin lectura que enseñar: la tarjeta se oculta. En francés e inglés, donde la lectura del día en español no se enseña, el bloque entero
+     del radar se retira de la página, junto con su entrada del mapa de la sección: sin panel vacío ni hueco. */
+  function apagar(){
+    brf.hidden = true;
+    if (CTI.lectura.propia) return;
+    var panel = brf.closest('.intel-panel'), enlace = document.querySelector('.it-mapa a[href="#lectura"]');
+    if (panel) panel.remove();
+    if (enlace && enlace.parentNode) enlace.parentNode.remove();
+  }
   /* Un único interruptor para todo lo que el desplegable revela: las
      secciones y las cifras 5ª/6ª que hoy se cortan por `.slice`-equivalente
      arriba. Delegado sobre `.brf` (no sobre `document`) porque este botón
@@ -561,9 +564,10 @@ window.CT_ICONOS = {"rv":"<svg class=\"ico\" viewBox=\"0 0 20 20\" aria-hidden=\
        pantalla (`sr-only`, igual que en la home), así que aquí no se toca. */
     var extra = brf.querySelectorAll('.brf-cx');
     for (var i = 0; i < extra.length; i++) extra[i].hidden = !abrir;
-    t.querySelector('span').textContent = abrir ? 'Mostrar menos' : 'Ver el brief completo';
+    t.querySelector('span').textContent = abrir ? CTI._('Mostrar menos') : CTI._('Ver el brief completo');
   });
-  fetch('/intel/brief.json', { cache: 'no-store' })
+  if (!CTI.lectura.url) { apagar(); return; }
+  fetch(CTI.lectura.url, { cache: 'no-store' })
     .then(function(r){ if (!r.ok) throw new Error(String(r.status)); return r.json(); })
     .then(function(b){ if (valido(b)) pintar(b); else apagar(); })
     .catch(apagar);
@@ -576,7 +580,7 @@ window.CT_ICONOS = {"rv":"<svg class=\"ico\" viewBox=\"0 0 20 20\" aria-hidden=\
 (function(){
   var cola = window.CT_IA_COLA = window.CT_IA_COLA || [];
   var ctx = {};
-  var bases = { chatgpt: 'https://chatgpt.com/?q=', claude: 'https://claude.ai/new?q=' };
+  var bases = { chatgpt: 'https://chatgpt.com/?q=', claude: 'https://claude.ai/new?q=', gemini: 'https://www.google.com/search?udm=50&hl=' + window.CTI.id + '&q=' };
   function pintar(){
     var bloques = document.querySelectorAll('.it-ia');
     for (var i = 0; i < bloques.length; i++){
@@ -595,9 +599,9 @@ window.CT_ICONOS = {"rv":"<svg class=\"ico\" viewBox=\"0 0 20 20\" aria-hidden=\
       var b = c.closest('.it-ia'), fn = ctx[b.getAttribute('data-ia')];
       if (!fn) return;
       var s = c.querySelector('span');
-      var vuelve = function(t){ s.textContent = t; setTimeout(function(){ s.textContent = 'Copiar la pregunta'; }, 2400); };
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(fn()).then(function(){ vuelve('Pregunta copiada'); }, function(){ vuelve('No se ha podido copiar'); });
-      else vuelve('No se ha podido copiar');
+      var vuelve = function(t){ s.textContent = t; setTimeout(function(){ s.textContent = window.CTI._('Copiar la pregunta'); }, 2400); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(fn()).then(function(){ vuelve(window.CTI._('Pregunta copiada')); }, function(){ vuelve(window.CTI._('No se ha podido copiar')); });
+      else vuelve(window.CTI._('No se ha podido copiar'));
       return;
     }
     var t = e.target.closest('.it-saber');
@@ -606,7 +610,7 @@ window.CT_ICONOS = {"rv":"<svg class=\"ico\" viewBox=\"0 0 20 20\" aria-hidden=\
       var abierto = t.getAttribute('aria-expanded') === 'true';
       t.setAttribute('aria-expanded', String(!abierto));
       if (m) m.hidden = abierto;
-      t.querySelector('span').textContent = abierto ? 'Saber más' : 'Mostrar menos';
+      t.querySelector('span').textContent = abierto ? window.CTI._('Saber más') : window.CTI._('Mostrar menos');
     }
   });
 })();

@@ -1,129 +1,46 @@
-/* contacto.js: formulario de contacto de la home (FormSubmit). Portado de
-   `script.js` (bloque 6, "Formulario de contacto") a la estructura de
-   campos del taller Medianoche: `<label class="campo">` en vez de
-   `<div class="field">`, `<label class="consent">` en vez de
-   `.field-consent`. Mismo comportamiento: validación con foco al primer
-   error, cerrojo anti doble envío, honeypot, mensajes en `data-msg-*`.
-   Sin dependencias. Respeta 'prefers-reduced-motion' (no anima nada aquí,
-   así que no hay nada que respetar salvo no romper si falta el motor). */
-'use strict';
-
+/* Formulario de contacto. Lo recibe un programa propio en el servidor de CT Advisory (servidor/contacto.js), sin terceros. Los avisos vienen en los data-msg-* del formulario, en el idioma de la página.
+   window.CT_ENVIAR(dirección, { origen, nombre, email, mensaje, mas_informacion }) lo usan también las herramientas. */
 (function () {
-  document.addEventListener('DOMContentLoaded', function () {
-    var form = document.getElementById('contact-form');
-    if (!form) return;
-    var statusEl = document.getElementById('form-status');
-    var submitBtn = document.getElementById('submit-btn');
-    var sending = false;
+  'use strict';
+  window.CT_ENVIAR = function (url, datos) {
+    var corte = window.AbortController ? new AbortController() : null, reloj = setTimeout(function () { if (corte) corte.abort(); }, 15000);
+    return fetch(url, { method: 'POST', body: new URLSearchParams(datos), signal: corte ? corte.signal : undefined })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || !j.ok) throw new Error('envío rechazado: ' + r.status + ' ' + (j.campo || '')); }); })
+      .finally(function () { clearTimeout(reloj); });
+  };
+  /* Permisiva a propósito: vale más dejar pasar una rareza válida que rechazar a un cliente. */
+  window.CT_CORREO = function (v) { return /^[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9]([A-Za-z0-9-]*[A-Za-z0-9])?(\.[A-Za-z0-9]([A-Za-z0-9-]*[A-Za-z0-9])?)*\.[A-Za-z]{2,}$/.test(v); };
 
-    var setError = function (name, message) {
-      var field = form.querySelector('#' + name);
-      if (!field) return;
-      // El taller envuelve el campo en <label class="campo"> o
-      // <label class="consent"> según el tipo — a diferencia de la web
-      // vieja, aquí no hay un <div class="field"> intermedio.
-      var wrap = field.closest('.campo, .consent');
-      var errorEl = form.querySelector('.field-error[data-for="' + name + '"]');
-      if (wrap) wrap.classList.toggle('has-error', Boolean(message));
-      if (errorEl) errorEl.textContent = message || '';
-      if (message) field.setAttribute('aria-invalid', 'true'); else field.removeAttribute('aria-invalid');
-    };
-
-    // Permisiva a propósito: en un formulario de contacto vale más dejar
-    // pasar una rareza válida que rechazar a un cliente por una dirección
-    // poco común.
-    var isEmail = function (v) {
-      return /^[^\s@]+@[A-Za-z0-9]([A-Za-z0-9-]*[A-Za-z0-9])?(\.[A-Za-z0-9]([A-Za-z0-9-]*[A-Za-z0-9])?)*\.[A-Za-z]{2,}$/.test(v);
-    };
-
-    var setStatus = function (msg, kind) {
-      if (!statusEl) return;
-      statusEl.textContent = msg || '';
-      statusEl.className = 'form-status' + (kind ? ' is-' + kind : '');
-    };
-
-    var setLoading = function (on) {
-      if (!submitBtn) return;
-      submitBtn.disabled = on;
-    };
-
-    var M = {
-      nombre: form.getAttribute('data-msg-nombre') || 'Escriba su nombre.',
-      email: form.getAttribute('data-msg-email') || 'Indique su correo electrónico.',
-      email2: form.getAttribute('data-msg-email2') || 'Compruebe el correo electrónico.',
-      msg: form.getAttribute('data-msg-msg') || 'Escriba unas líneas sobre su situación.',
-      consent: form.getAttribute('data-msg-consent') || 'Confirme que ha leído la política de privacidad.',
-      review: form.getAttribute('data-msg-review') || 'Revise los campos marcados.',
-      sending: form.getAttribute('data-msg-sending') || 'Enviando su mensaje…',
-      ok: form.getAttribute('data-msg-ok') || 'Gracias. He recibido su mensaje y le responderé personalmente.',
-      error: form.getAttribute('data-msg-error') || 'No se pudo enviar. Escríbame a carlostorres@ctadvisory.es y lo resolvemos.'
-    };
-
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      if (sending) return;
-
-      // Honeypot: si está relleno, es un bot. Fingimos éxito y no enviamos.
-      var honey = form.querySelector('input[name="_honey"]');
-      if (honey && honey.value) { setStatus(M.ok, 'ok'); form.reset(); return; }
-
-      var nombreEl = form.querySelector('#nombre');
-      var data = {
-        nombre: nombreEl ? nombreEl.value.trim() : '',
-        email: form.email.value.trim(),
-        mensaje: form.mensaje.value.trim()
-      };
-      ['nombre', 'email', 'mensaje', 'consent'].forEach(function (n) { setError(n, ''); });
-      setStatus('');
-
-      var firstInvalid = null;
-      if (nombreEl && !data.nombre) { setError('nombre', M.nombre); firstInvalid = firstInvalid || 'nombre'; }
-      if (!data.email) { setError('email', M.email); firstInvalid = firstInvalid || 'email'; }
-      else if (!isEmail(data.email)) { setError('email', M.email2); firstInvalid = firstInvalid || 'email'; }
-      if (!data.mensaje) { setError('mensaje', M.msg); firstInvalid = firstInvalid || 'mensaje'; }
-
-      // Casilla informativa del art. 13 RGPD. No es consentimiento: la base
-      // jurídica sigue siendo el art. 6.1.b (medidas precontractuales).
-      var consentEl = form.querySelector('#consent');
-      if (consentEl && !consentEl.checked) { setError('consent', M.consent); firstInvalid = firstInvalid || 'consent'; }
-
-      if (firstInvalid) {
-        var el = form.querySelector('#' + firstInvalid);
-        if (el) el.focus();
-        setStatus(M.review, 'error');
-        return;
-      }
-
-      sending = true;
-      setLoading(true);
-      setStatus(M.sending);
-
-      fetch(form.action, {
-        method: 'POST',
-        headers: { 'Accept': 'application/json' },
-        body: new FormData(form)
-      }).then(function (res) {
-        return res.json().catch(function () { return {}; }).then(function (json) { return { ok: res.ok, json: json }; });
-      }).then(function (r) {
-        sending = false;
-        setLoading(false);
-        if (r.ok) {
-          setStatus(M.ok, 'ok');
-          form.reset();
-          if (statusEl) { statusEl.setAttribute('tabindex', '-1'); statusEl.focus(); }
-        } else {
-          setStatus(M.error, 'error');
-        }
-      }).catch(function () {
-        sending = false;
-        setLoading(false);
-        setStatus(M.error, 'error');
-      });
-    });
-
-    ['nombre', 'email', 'mensaje', 'consent'].forEach(function (name) {
-      var field = form.querySelector('#' + name);
-      if (field) field.addEventListener('input', function () { setError(name, ''); });
-    });
+  var form = document.getElementById('contact-form');
+  if (!form) return;
+  var estado = document.getElementById('form-status'), boton = document.getElementById('submit-btn'), enviando = false;
+  var M = function (k) { return form.getAttribute('data-msg-' + k) || ''; };
+  var campo = function (id) { return form.querySelector('#' + id); };
+  function fallo(id, aviso) {
+    var c = campo(id), caja = c.closest('.campo, .consent');
+    caja.classList.toggle('has-error', !!aviso); form.querySelector('.field-error[data-for="' + id + '"]').textContent = aviso;
+    if (aviso) c.setAttribute('aria-invalid', 'true'); else c.removeAttribute('aria-invalid');
+  }
+  function decir(t, tipo) { estado.textContent = t; estado.classList.remove('is-ok', 'is-error'); if (tipo) estado.classList.add('is-' + tipo); }
+  var CAMPOS = {
+    nombre: function (c) { return c.value.trim() ? '' : M('nombre'); },
+    email: function (c) { var v = c.value.trim(); return !v ? M('email') : window.CT_CORREO(v) ? '' : M('email2'); },
+    mensaje: function (c) { return c.value.trim() ? '' : M('msg'); },
+    consent: function (c) { return c.checked ? '' : M('consent'); }
+  };
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (enviando) return;
+    /* Campo trampa relleno: es un robot. Se le da por enviado y no se envía. */
+    if (form.elements._honey.value) { decir(M('ok'), 'ok'); form.reset(); return; }
+    var primero = null;
+    Object.keys(CAMPOS).forEach(function (id) { var a = CAMPOS[id](campo(id)); fallo(id, a); if (a && !primero) primero = campo(id); });
+    if (primero) { primero.focus(); decir(M('review'), 'error'); return; }
+    enviando = true; boton.disabled = true; boton.setAttribute('aria-busy', 'true'); decir(M('sending'));
+    window.CT_ENVIAR(form.action, new FormData(form)).then(function () {
+      decir(M('ok'), 'ok'); form.reset(); estado.setAttribute('tabindex', '-1'); estado.focus();
+    }).catch(function (err) { console.warn('contacto', err); decir(M('error'), 'error'); })
+      .then(function () { enviando = false; boton.disabled = false; boton.removeAttribute('aria-busy'); });
   });
+  Object.keys(CAMPOS).forEach(function (id) { campo(id).addEventListener('input', function () { fallo(id, ''); }); });
 })();
