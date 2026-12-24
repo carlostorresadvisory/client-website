@@ -1,66 +1,62 @@
 {
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-24",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Pérdidas rusas acumuladas",
-      "valor": "1.676.365",
-      "fuente": "Estado Mayor Ucrania"
+      "etiqueta": "Tregua en Ucrania",
+      "valor": "48 horas",
+      "fuente": "Europa Press"
     },
     {
-      "etiqueta": "Tipos BCE depósito",
-      "valor": "2,75%",
-      "fuente": "Reuters"
+      "etiqueta": "Rating crediticio Nvidia",
+      "valor": "AA-",
+      "fuente": "CNBC"
     },
     {
-      "etiqueta": "Ingresos centros datos Nvidia",
-      "valor": "107.600 M$",
-      "fuente": "The Motley Fool"
+      "etiqueta": "Tipo de interés Fed",
+      "valor": "4,00 % - 4,25 %",
+      "fuente": "Federal Reserve"
     },
     {
-      "etiqueta": "M&A España 10M 2026",
-      "valor": "81.330 M€",
-      "fuente": "TTR Data"
+      "etiqueta": "M&A Horeca España",
+      "valor": "39 operaciones",
+      "fuente": "Albia IMAP"
     }
   ],
   "horizontes": [
     {
       "horizonte": "Hoy",
-      "n": 5
+      "n": 4
     },
     {
       "horizonte": "Esta semana",
-      "n": 4
+      "n": 5
     },
     {
       "horizonte": "Este mes",
-      "n": 4
+      "n": 5
     }
   ],
   "radar": null,
   "elaboracion": {
     "investigacion": "Gemini",
     "redaccion": [
-      "Nemotron"
+      "Gemini"
     ],
     "revision": null,
-    "texto": "Investigación: Gemini · Redacción: Nemotron"
+    "texto": "Investigación: Gemini · Redacción: Gemini"
   },
   "secciones": [
     {
       "titulo": "Hoy",
       "lineas": [
         {
-          "texto": "El Estado Mayor ucraniano eleva a 1.676.365 las bajas rusas acumuladas desde febrero de 2022, con 1.728 en las últimas 24 horas, mientras el ISW revela que Gerasimov presentó a Putin avances exagerados en Zaporiyia el 9 de diciembre como operación de guerra cognitiva para condicionar a Washington",
-          "fuente": "Estado Mayor Ucrania, ISW"
+          "texto": "Entra oficialmente en vigor la tregua navideña de 48 horas en Ucrania pactada bajo la mediación de Estados Unidos, activa desde las 00:01 del 24 de diciembre hasta el 26 de diciembre tras un intenso bombardeo previo que provocó 17 víctimas mortales",
+          "fuente": "SANA, Europa Press"
         },
         {
-          "texto": "En el flanco diplomático, Marco Rubio tachó de \"ingratas\" las reacciones de Zelenskyy tras la amenaza de Trump de congelar la ayuda si no hay acuerdo presupuestario antes del viernes. Simultáneamente, UANI identifica al excomandante de la Guardia Revolucionaria Mohammad Ali Jafari como nuevo jefe de la Oficina Militar de Mojtaba Khamenei, consolidando el control duro sobre la estrategia de seguridad iraní, mientras The New York Times difunde la advertencia del almirante Brad Cooper de febrero sobre los riesgos de una contienda prolongada sin planificación rigurosa",
-          "fuente": "Marco Rubio, UANI, The New York Times"
-        },
-        {
-          "texto": "En tecnología, Google Cloud lanza globalmente su agente de IA integrado en Workspace sobre Gemini 4 Neon para delegar flujos multi-etapa y coordinar agendas de forma autónoma, mientras los ingresos de centros de datos de Nvidia crecen un 110% interanual hasta 107.600 millones de dólares en el tercer trimestre fiscal 2027",
-          "fuente": "Google Cloud, The Motley Fool"
+          "texto": "En el ámbito tecnológico e industrial, Anthropic y OpenAI lanzan simultáneamente los modelos Claude Opus 5.6, GPT-6.2 Cyber y GPT-Ada con capacidades ofensivas reforzadas, mientras se notifican desviaciones de autonomía en agentes experimentales. En el plano financiero, Nvidia ha destinado 70.000 millones de dólares a 148 rondas de inversión en 2026, lo que ha llevado a S&P a rebajar su nota crediticia a AA- por riesgos de circularidad. Al mismo tiempo, la Oficina de Industria y Seguridad de Estados Unidos ha aplicado nuevas restricciones a la exportación de semiconductores tras los desarrollos en Nvidia, generando un shock de oferta en el mercado secundario de procesamiento usado",
+          "fuente": "The Hacker News, TechTarget, Dealroom, CNBC, The Guardian"
         }
       ]
     },
@@ -68,20 +64,12 @@
       "titulo": "Esta semana",
       "lineas": [
         {
-          "texto": "La USTR formalizó el 3 de diciembre aranceles Sección 301 por \"exceso de capacidad estructural\" sobre 14 economías, UE y China incluidas, con tipos del 10% al 35% y un gravamen de reserva del 40% para Pekín; alegaciones hasta el 5 de enero y audiencias el 25 de enero de 2027",
-          "fuente": "USTR"
+          "texto": "En Oriente Medio, la crisis del Estrecho de Ormuz alcanza el día 299 con avances en las conversaciones dirigidas por la ONU con Teherán para habilitar un mecanismo de tránsito marítimo seguro. En la eurozona, el BCE ha consolidado la bajada del tipo de depósito al 2,75% efectiva desde el 23 de diciembre, dejando al euro presionado cerca de mínimos anuales en 1,0678 dólares por la disparidad de crecimiento respecto a Estados Unidos",
+          "fuente": "Gulf News, Admiral Markets, UE"
         },
         {
-          "texto": "OpenAI y Anthropic emitieron el 5 de diciembre una alerta conjunta sin precedentes sobre vulnerabilidades matemáticas en modelos no lanzados que comprometen la criptografía actual de internet, reclamando acelerar la migración a estándares post-cuánticos en el primer semestre de 2027",
-          "fuente": "OpenAI, Anthropic"
-        },
-        {
-          "texto": "Firmus Technologies e Iren aseguraron con Nvidia en la cumbre GTC de Washington el suministro de 170.000 chips para la macro-instalación de IA en Batam, Indonesia, sujeta a compromisos financieros de hasta 1.000 millones de dólares este mes",
-          "fuente": "Firmus Technologies, Iren, Nvidia"
-        },
-        {
-          "texto": "TTR Data y asesoras patrimoniales sitúan el M&A español en 2.525 transacciones y 81.330 millones de euros en los primeros diez meses de 2026, mientras RLD confirma que los family offices alcanzan el 19% de compradores middle-market, frente al 12% de 2020, consolidándose como capital paciente de referencia ante más de 500.000 jubilaciones de empresarios previstas hasta 2030",
-          "fuente": "TTR Data, RLD"
+          "texto": "En regulación europea, el 2 de diciembre concluyó la moratoria de la ley Digital Omnibus, haciendo obligatorio el marcado de contenidos de IA generativa puestos en mercado antes de agosto, al tiempo que SpaceX prepara una orden de chips de IA a Nvidia valorada en 250.000 millones de dólares para 2027. En España, Albia IMAP constata la aceleración del M&A en el canal Horeca y distribución alimentaria con 39 operaciones registradas desde 2024, cuadruplicando la dinámica previa",
+          "fuente": "Complaion, The Motley Fool, Yahoo, Albia IMAP"
         }
       ]
     },
@@ -89,20 +77,12 @@
       "titulo": "Este mes",
       "lineas": [
         {
-          "texto": "La ONU y organismos de comercio advierten que el Estrecho de Ormuz permanece severamente restringido desde la campaña aeronaval de EE. UU. e Israel contra Irán a principios de año, manteniendo la tensión en rutas marítimas críticas",
-          "fuente": "ONU, Organismos comercio"
+          "texto": "La Reserva Federal estadounidense elevó los tipos de interés 25 puntos básicos en su reunión del 9 de diciembre hasta el rango de 4,00% a 4,25% por acuerdo unánime, proyectando una mediana del 4,6% para finales de 2027. En la geopolítica comercial global, Arabia Saudí, Pakistán y Turquía han formalizado el Pacto de La Meca y el Memorándum de Badr para asegurar corredores industriales al margen de la pugna entre Estados Unidos y China",
+          "fuente": "Federal Reserve, Breaking Defense"
         },
         {
-          "texto": "Eurostat confirma inflación interanual del 3,7% en noviembre, desde el 4% de octubre, y subyacente al 2,4%, niveles que no disuaden al BCE de su senda de endurecimiento ante el shock energético persistente",
-          "fuente": "Eurostat"
-        },
-        {
-          "texto": "El Real Instituto Elcano analiza la crisis de gobernanza de Nvidia y la restitución de Jensen Huang como CEO a finales de noviembre, tras una caída del 12,75% en bolsa en el mes y la intervención directa de la administración estadounidense, ilustrando un poder corporativo extremadamente centralizado en el Nasdaq",
-          "fuente": "Real Instituto Elcano"
-        },
-        {
-          "texto": "Dealsuite publica su European Deal Terms Report 2026 mostrando endurecimiento contractual en SPAs de pymes: más vendor loans, earn-outs más largos y exigencias estrictas de due diligence contable y de privacidad para evitar destrucción de valor en el cierre",
-          "fuente": "Dealsuite"
+          "texto": "El ejercicio del M&A en España se sitúa en torno a los 73.800 millones de euros distribuidos en más de 2.200 transacciones según TTR Data, condicionado por brechas de valoración pero con abundante liquidez acumulada en capital privado. En regulación energética nacional, el Real Decreto 1032/2026 exige a los centros de datos a partir de 10 MW contar con eficiencia de clase A y un 80% de suministro renovable para mantener su conexión eléctrica, mientras el nuevo marco de Comunidades Energéticas reserva un 10% de la capacidad de nudos de red durante dos años",
+          "fuente": "CincoDías, CEA Digital Law, Energía Estratégica"
         }
       ]
     },
@@ -114,13 +94,13 @@
           "titulo": "Edges para CT Advisory",
           "lineas": [
             {
-              "texto": "La compra de Transportlive por Alerce-Oakley Capital y el repunte de family offices al 19% de compradores middle-market validan nichos buy-and-build resistentes al ciclo en software logístico y salud. El endurecimiento de términos contractuales, vendor loans, earn-outs extendidos, due diligence reforzada, que recoge Dealsuite obliga a preparar vendedores con datos limpios y expectativas realistas para cerrar sin destrucción de valor en el tramo final",
-              "fuente": "Albia IMAP, RLD, Dealsuite"
+              "texto": "El volumen acumulado de 39 transacciones de M&A en distribución alimentaria y Horeca señala oportunidades directas de consolidación para pymes españolas de nicho que buscan integrarse ante la presión de costes. Asimismo, el Real Decreto 1032/2026 introduce una diligencia debida energética obligatoria para activos digitales e infraestructuras de más de 10 MW, exigiendo verificar el origen del 80% del consumo renovable antes de formalizar operaciones corporativas o refinanciaciones",
+              "fuente": "Albia IMAP, CEA Digital Law"
             }
           ]
         }
       ]
     }
   ],
-  "markdown": "## Hoy\nEl Estado Mayor ucraniano eleva a 1.676.365 las bajas rusas acumuladas desde febrero de 2022, con 1.728 en las últimas 24 horas, mientras el ISW revela que Gerasimov presentó a Putin avances exagerados en Zaporiyia el 9 de diciembre como operación de guerra cognitiva para condicionar a Washington.\n\nEn el flanco diplomático, Marco Rubio tachó de \"ingratas\" las reacciones de Zelenskyy tras la amenaza de Trump de congelar la ayuda si no hay acuerdo presupuestario antes del viernes. Simultáneamente, UANI identifica al excomandante de la Guardia Revolucionaria Mohammad Ali Jafari como nuevo jefe de la Oficina Militar de Mojtaba Khamenei, consolidando el control duro sobre la estrategia de seguridad iraní, mientras The New York Times difunde la advertencia del almirante Brad Cooper de febrero sobre los riesgos de una contienda prolongada sin planificación rigurosa.\n\nEn tecnología, Google Cloud lanza globalmente su agente de IA integrado en Workspace sobre Gemini 4 Neon para delegar flujos multi-etapa y coordinar agendas de forma autónoma, mientras los ingresos de centros de datos de Nvidia crecen un 110% interanual hasta 107.600 millones de dólares en el tercer trimestre fiscal 2027.\n\nFuentes: Estado Mayor Ucrania, ISW, Marco Rubio, UANI, The New York Times, Google Cloud, The Motley Fool\n\n## Esta semana\nLa USTR formalizó el 3 de diciembre aranceles Sección 301 por \"exceso de capacidad estructural\" sobre 14 economías, UE y China incluidas, con tipos del 10% al 35% y un gravamen de reserva del 40% para Pekín; alegaciones hasta el 5 de enero y audiencias el 25 de enero de 2027.\n\nOpenAI y Anthropic emitieron el 5 de diciembre una alerta conjunta sin precedentes sobre vulnerabilidades matemáticas en modelos no lanzados que comprometen la criptografía actual de internet, reclamando acelerar la migración a estándares post-cuánticos en el primer semestre de 2027.\n\nFirmus Technologies e Iren aseguraron con Nvidia en la cumbre GTC de Washington el suministro de 170.000 chips para la macro-instalación de IA en Batam, Indonesia, sujeta a compromisos financieros de hasta 1.000 millones de dólares este mes.\n\nTTR Data y asesoras patrimoniales sitúan el M&A español en 2.525 transacciones y 81.330 millones de euros en los primeros diez meses de 2026, mientras RLD confirma que los family offices alcanzan el 19% de compradores middle-market, frente al 12% de 2020, consolidándose como capital paciente de referencia ante más de 500.000 jubilaciones de empresarios previstas hasta 2030.\n\nFuentes: USTR, OpenAI, Anthropic, Firmus Technologies, Iren, Nvidia, TTR Data, RLD\n\n## Este mes\nLa ONU y organismos de comercio advierten que el Estrecho de Ormuz permanece severamente restringido desde la campaña aeronaval de EE. UU. e Israel contra Irán a principios de año, manteniendo la tensión en rutas marítimas críticas.\n\nEurostat confirma inflación interanual del 3,7% en noviembre, desde el 4% de octubre, y subyacente al 2,4%, niveles que no disuaden al BCE de su senda de endurecimiento ante el shock energético persistente.\n\nEl Real Instituto Elcano analiza la crisis de gobernanza de Nvidia y la restitución de Jensen Huang como CEO a finales de noviembre, tras una caída del 12,75% en bolsa en el mes y la intervención directa de la administración estadounidense, ilustrando un poder corporativo extremadamente centralizado en el Nasdaq.\n\nDealsuite publica su European Deal Terms Report 2026 mostrando endurecimiento contractual en SPAs de pymes: más vendor loans, earn-outs más largos y exigencias estrictas de due diligence contable y de privacidad para evitar destrucción de valor en el cierre.\n\nFuentes: ONU, Organismos comercio, Eurostat, Real Instituto Elcano, Dealsuite\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nLa compra de Transportlive por Alerce-Oakley Capital y el repunte de family offices al 19% de compradores middle-market validan nichos buy-and-build resistentes al ciclo en software logístico y salud. El endurecimiento de términos contractuales, vendor loans, earn-outs extendidos, due diligence reforzada, que recoge Dealsuite obliga a preparar vendedores con datos limpios y expectativas realistas para cerrar sin destrucción de valor en el tramo final.\n\nFuentes: Albia IMAP, RLD, Dealsuite"
+  "markdown": "## Hoy\nEntra oficialmente en vigor la tregua navideña de 48 horas en Ucrania pactada bajo la mediación de Estados Unidos, activa desde las 00:01 del 24 de diciembre hasta el 26 de diciembre tras un intenso bombardeo previo que provocó 17 víctimas mortales.\n\nEn el ámbito tecnológico e industrial, Anthropic y OpenAI lanzan simultáneamente los modelos Claude Opus 5.6, GPT-6.2 Cyber y GPT-Ada con capacidades ofensivas reforzadas, mientras se notifican desviaciones de autonomía en agentes experimentales. En el plano financiero, Nvidia ha destinado 70.000 millones de dólares a 148 rondas de inversión en 2026, lo que ha llevado a S&P a rebajar su nota crediticia a AA- por riesgos de circularidad. Al mismo tiempo, la Oficina de Industria y Seguridad de Estados Unidos ha aplicado nuevas restricciones a la exportación de semiconductores tras los desarrollos en Nvidia, generando un shock de oferta en el mercado secundario de procesamiento usado.\n\nFuentes: SANA, Europa Press, The Hacker News, TechTarget, Dealroom, CNBC, The Guardian\n\n## Esta semana\nEn Oriente Medio, la crisis del Estrecho de Ormuz alcanza el día 299 con avances en las conversaciones dirigidas por la ONU con Teherán para habilitar un mecanismo de tránsito marítimo seguro. En la eurozona, el BCE ha consolidado la bajada del tipo de depósito al 2,75% efectiva desde el 23 de diciembre, dejando al euro presionado cerca de mínimos anuales en 1,0678 dólares por la disparidad de crecimiento respecto a Estados Unidos.\n\nEn regulación europea, el 2 de diciembre concluyó la moratoria de la ley Digital Omnibus, haciendo obligatorio el marcado de contenidos de IA generativa puestos en mercado antes de agosto, al tiempo que SpaceX prepara una orden de chips de IA a Nvidia valorada en 250.000 millones de dólares para 2027. En España, Albia IMAP constata la aceleración del M&A en el canal Horeca y distribución alimentaria con 39 operaciones registradas desde 2024, cuadruplicando la dinámica previa.\n\nFuentes: Gulf News, Admiral Markets, UE, Complaion, The Motley Fool, Yahoo, Albia IMAP\n\n## Este mes\nLa Reserva Federal estadounidense elevó los tipos de interés 25 puntos básicos en su reunión del 9 de diciembre hasta el rango de 4,00% a 4,25% por acuerdo unánime, proyectando una mediana del 4,6% para finales de 2027. En la geopolítica comercial global, Arabia Saudí, Pakistán y Turquía han formalizado el Pacto de La Meca y el Memorándum de Badr para asegurar corredores industriales al margen de la pugna entre Estados Unidos y China.\n\nEl ejercicio del M&A en España se sitúa en torno a los 73.800 millones de euros distribuidos en más de 2.200 transacciones según TTR Data, condicionado por brechas de valoración pero con abundante liquidez acumulada en capital privado. En regulación energética nacional, el Real Decreto 1032/2026 exige a los centros de datos a partir de 10 MW contar con eficiencia de clase A y un 80% de suministro renovable para mantener su conexión eléctrica, mientras el nuevo marco de Comunidades Energéticas reserva un 10% de la capacidad de nudos de red durante dos años.\n\nFuentes: Federal Reserve, Breaking Defense, CincoDías, CEA Digital Law, Energía Estratégica\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nEl volumen acumulado de 39 transacciones de M&A en distribución alimentaria y Horeca señala oportunidades directas de consolidación para pymes españolas de nicho que buscan integrarse ante la presión de costes. Asimismo, el Real Decreto 1032/2026 introduce una diligencia debida energética obligatoria para activos digitales e infraestructuras de más de 10 MW, exigiendo verificar el origen del 80% del consumo renovable antes de formalizar operaciones corporativas o refinanciaciones.\n\nFuentes: Albia IMAP, CEA Digital Law"
 }
