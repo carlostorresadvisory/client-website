@@ -73,7 +73,7 @@
   var CLASES = [
     {
       id: 'rentaVariableGlobal',
-      nombre: 'Renta variable global',
+      nombre: 'Renta variable (S&P 500)',
       volatilidad: 15.0,
       caidaMaxima: 58,
       notaCaida: 'MSCI World entre octubre de 2007 y marzo de 2009. La guía documenta un rango entre el 54% y el 58%, y aquí se toma el extremo alto.',
@@ -346,6 +346,19 @@
     return indice;
   }
 
+  // El nombre del reparto sale del reparto que se enseña, no de la puntuación
+  // previa: el tope por plazo puede dejar el crecimiento por debajo del que
+  // corresponde al perfil (con menos de 2 años es 0%), y un reparto sin
+  // crecimiento no puede llamarse «equilibrado». Es el perfil de mayor
+  // crecimiento que no pasa del peso final; los tramos de cada perfil
+  // (10, 30, 50, 70 y 90%) son los de siempre, y por debajo del primero queda
+  // el defensivo.
+  function perfilDeReparto(crecimiento) {
+    var perfil = PERFILES[0];
+    PERFILES.forEach(function (p) { if (p.crecimiento <= crecimiento) perfil = p; });
+    return perfil;
+  }
+
   // Ningún perfil llega a 0% ni a 100% de crecimiento. Ni siquiera el más
   // defensivo renuncia del todo a crecer, porque la inflación también es una
   // forma de perder. Ni siquiera el más agresivo se queda sin nada estable,
@@ -413,7 +426,7 @@
   // duplicidad es intencionada.
   var SUELO_MONETARIO_SIN_COLCHON = 0.50;
 
-  // Los satélites, en puntos de la cartera total. La renta variable global es el
+  // Los satélites, en puntos de la cartera total. La renta variable del S&P 500 es el
   // núcleo de la parte de crecimiento porque es la más repartida de las tres:
   // miles de empresas en muchos países. El inmobiliario cotizado y las materias primas son
   // más estrechos y más concentrados, así que entran limitados y nunca pueden
@@ -679,6 +692,7 @@
       contradiccion: contradiccion,
       perfilSinLimites: PERFILES[indiceBase - 1],
       perfil: PERFILES[indice - 1],
+      perfilFinal: perfilDeReparto(exactos._crecimiento),
       limitesAplicados: aplicados.map(function (g) {
         return { id: g.id, techo: g.techo, motivo: g.motivo };
       }),

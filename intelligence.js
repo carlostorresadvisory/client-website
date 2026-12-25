@@ -194,8 +194,16 @@ window.CT_ICONOS = {"rv":"<svg class=\"ico\" viewBox=\"0 0 20 20\" aria-hidden=\
   var brf = document.querySelector('.intel-panel .brf');
   if (!brf || !window.fetch) return;
   var CTI = window.CTI;
-  /* La lectura la escribe el motor en español: en francés o en inglés solo se enseña si existe su propio fichero
-     (CTI.lectura, intel-textos.js); si no, el bloque entero se retira (ver apagar). */
+  /* La lectura la escribe el motor: cada idioma pide la suya (CTI.lectura, intel-textos.js). Mientras no llega, y si no llega
+     (404 o fichero no válido), el bloque entero y su entrada del mapa de la sección no se enseñan (ver apagar). El español
+     siempre tiene la suya: su bloque se queda como está. */
+  var panelBrf = brf.closest('.intel-panel'), mapaSec = document.querySelector('.it-mapa'), enlaceBrf = mapaSec && mapaSec.querySelector('a[href="#lectura"]');
+  if (!CTI.lectura.propia) {
+    if (panelBrf) panelBrf.hidden = true;
+    if (enlaceBrf && enlaceBrf.parentNode) enlaceBrf.parentNode.hidden = true;
+    if (mapaSec) mapaSec.classList.add('it-mapa-dos');
+    Array.prototype.forEach.call(document.querySelectorAll('.live'), function(p){ p.hidden = true; });
+  }
   function hoy(){ return CTI.hoy(); }
   /* Por componentes, sin pasar por UTC (CTI.fecha): con new Date(iso) la fecha cae un día antes en cualquier zona por detrás de Greenwich. */
   function fechaLarga(iso){ return CTI.fecha(iso, true); }
@@ -534,15 +542,19 @@ window.CT_ICONOS = {"rv":"<svg class=\"ico\" viewBox=\"0 0 20 20\" aria-hidden=\
       if (lugaresWrap) lugaresWrap.hidden = true;
     }
     brf.hidden = false;
+    if (panelBrf) panelBrf.hidden = false;
+    if (enlaceBrf && enlaceBrf.parentNode) enlaceBrf.parentNode.hidden = false;
+    if (mapaSec) mapaSec.classList.remove('it-mapa-dos');
   }
-  /* Sin lectura que enseñar: la tarjeta se oculta. En francés e inglés, donde la lectura del día en español no se enseña, el bloque entero
-     del radar se retira de la página, junto con su entrada del mapa de la sección: sin panel vacío ni hueco. */
+  /* Sin lectura que enseñar: la tarjeta se oculta. En francés e inglés, donde no hay lectura publicada, el bloque entero del radar se
+     retira de la página, junto con su entrada del mapa de la sección: sin panel vacío, sin hueco en el mapa y sin punto de directo. */
   function apagar(){
     brf.hidden = true;
     if (CTI.lectura.propia) return;
-    var panel = brf.closest('.intel-panel'), enlace = document.querySelector('.it-mapa a[href="#lectura"]');
-    if (panel) panel.remove();
-    if (enlace && enlace.parentNode) enlace.parentNode.remove();
+    if (panelBrf) panelBrf.remove();
+    if (enlaceBrf && enlaceBrf.parentNode) enlaceBrf.parentNode.remove();
+    if (mapaSec) mapaSec.classList.add('it-mapa-dos');
+    Array.prototype.forEach.call(document.querySelectorAll('.live'), function(p){ p.hidden = true; });
   }
   /* Un único interruptor para todo lo que el desplegable revela: las
      secciones y las cifras 5ª/6ª que hoy se cortan por `.slice`-equivalente
@@ -566,7 +578,6 @@ window.CT_ICONOS = {"rv":"<svg class=\"ico\" viewBox=\"0 0 20 20\" aria-hidden=\
     for (var i = 0; i < extra.length; i++) extra[i].hidden = !abrir;
     t.querySelector('span').textContent = abrir ? CTI._('Mostrar menos') : CTI._('Ver el brief completo');
   });
-  if (!CTI.lectura.url) { apagar(); return; }
   fetch(CTI.lectura.url, { cache: 'no-store' })
     .then(function(r){ if (!r.ok) throw new Error(String(r.status)); return r.json(); })
     .then(function(b){ if (valido(b)) pintar(b); else apagar(); })

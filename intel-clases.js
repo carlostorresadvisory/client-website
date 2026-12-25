@@ -8,7 +8,7 @@
 const svg=document.getElementById('graf');if(!svg||!window.CT_SERIES)return;
 /* Los datos viven en intel-series.js (compartidos con la herramienta). */
 const {CLASES,TC0,TC,INFL}=window.CT_SERIES, CTI=window.CTI, _=CTI._;
-/* En esta guía la renta variable es el índice de EE. UU.: la etiqueta se dice como es en el título, la leyenda, la tabla y las notas (el reparto de Planificación mantiene «Renta variable global»). */
+/* En esta guía la renta variable es el índice de EE. UU.: la etiqueta se dice como es en el título, la leyenda, la tabla y las notas (el reparto de Planificación la llama «Renta variable (S&P 500)»). */
 const RV=CLASES.find(c=>c.id==='rv');if(RV)RV.nombre=_('Renta variable (índice de EE.\u00a0UU.)');
 const AÑOS=Object.keys(INFL).map(Number);
 const CAPITAL=100000; /* Carlos, 2-sep-2026: 100.000 € de partida, que vale para el grande añadiendo un cero y para el pequeño quitándolo */

@@ -27,9 +27,9 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preload" href="/newsreader.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/librefranklin-400.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/home.css?v=72" />
-  <link rel="stylesheet" href="/intelligence.css?v=72" />
-  <link rel="stylesheet" href="/necesita.css?v=72" />
+  <link rel="stylesheet" href="/home.css?v=82" />
+  <link rel="stylesheet" href="/intelligence.css?v=82" />
+  <link rel="stylesheet" href="/necesita.css?v=82" />
   <script data-goatcounter="https://ctadvisory.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body class="it">
@@ -135,11 +135,11 @@
       <div class="bib-area" id="biblioteca-inversion" data-area="inversion" hidden>
         <div class="intel-panel it-panel bib-visual">
           <h3 class="nec-h">Le coût d’une commission</h3>
-          <p class="bib-cifra" aria-live="polite"><b data-sale="cifra"></b><span data-sale="que"></span></p>
+          <p class="bib-cifra" aria-live="polite"><b data-sale="cifra"></b><span data-sale="que"></span><small class="bib-sig" data-sale="sig"></small></p>
           <p class="bib-ley" aria-hidden="true"><span>Sans commission</span><span>Avec commission</span></p><svg class="bib-lineas" viewBox="0 0 560 220" preserveAspectRatio="none" aria-hidden="true"><path class="bib-hueco"/><path class="bib-sin"/><path class="bib-con"/></svg><div class="bib-eje"><span>Aujourd’hui</span><span data-sale="fin"></span></div>
-          <div class="bib-ctrl"><div class="bar"><label class="bar-l" for="bib-com">Commission annuelle</label><div class="bar-n"><output id="bib-com-v" for="bib-com"></output></div><input type="range" id="bib-com" min="0" max="30" value="20"></div><div class="bar"><label class="bar-l" for="bib-anos">Années</label><div class="bar-n"><output id="bib-anos-v" for="bib-anos"></output></div><input type="range" id="bib-anos" min="5" max="40" value="30"></div></div>
+          <div class="bib-ctrl"><div class="bar"><label class="bar-l" for="bib-com">Commission annuelle sur le capital</label><div class="bar-n"><output id="bib-com-v" for="bib-com"></output></div><input type="range" id="bib-com" min="0" max="30" value="20"></div><div class="bar"><label class="bar-l" for="bib-anos">Années</label><div class="bar-n"><output id="bib-anos-v" for="bib-anos"></output></div><input type="range" id="bib-anos" min="5" max="40" value="30"></div></div>
           
-          <p class="ci-aviso">Exemple avec 100&nbsp;000&nbsp;€ et un rendement constant de 6&nbsp;% par an avant commissions. C’est une hypothèse, pas une prévision.</p>
+          <p class="ci-aviso">Hypothèse de calcul : 100&nbsp;000&nbsp;€ qui rapportent 6 % chaque année, sans à-coups, avant commissions. Ce n’est ni une prévision ni un rendement attendu.</p>
         </div>
         <div class="bib-lado">
           <p class="bib-idea">Une commission annuelle se calcule sur tout le capital, rendement accumulé compris. Son effet grandit donc avec les années.</p>
@@ -152,14 +152,14 @@
       <div class="bib-area" id="biblioteca-corporate" data-area="corporate" hidden>
         <div class="intel-panel it-panel bib-visual">
           <h3 class="nec-h">La valeur temps de l’argent</h3>
-          <p class="bib-cifra" aria-live="polite"><b data-sale="cifra"></b><span data-sale="que"></span></p>
-          <div class="bib-barras" aria-hidden="true"><div><i><b></b></i><span>1</span></div><div><i><b></b></i><span>2</span></div><div><i><b></b></i><span>3</span></div><div><i><b></b></i><span>4</span></div><div><i><b></b></i><span>5</span></div><div><i><b></b></i><span>6</span></div><div><i><b></b></i><span>7</span></div><div><i><b></b></i><span>8</span></div><div><i><b></b></i><span>9</span></div><div><i><b></b></i><span>10</span></div></div><div class="bib-eje"><span>Années</span><span>Part remplie : valeur actuelle</span></div>
-          <div class="bib-ctrl"><div class="bar"><label class="bar-l" for="bib-tasa">Taux d’actualisation annuel selon la durée et le risque</label><div class="bar-n"><output id="bib-tasa-v" for="bib-tasa"></output></div><input type="range" id="bib-tasa" min="4" max="20" value="10"></div></div>
+          <p class="bib-cifra" aria-live="polite"><b data-sale="cifra"></b><span data-sale="que"></span><small class="bib-sig" data-sale="sig"></small></p>
+          <div class="bib-barras" aria-hidden="true"><div><i><b></b></i><span>1</span></div><div><i><b></b></i><span>2</span></div><div><i><b></b></i><span>3</span></div><div><i><b></b></i><span>4</span></div><div><i><b></b></i><span>5</span></div><div><i><b></b></i><span>6</span></div><div><i><b></b></i><span>7</span></div><div><i><b></b></i><span>8</span></div><div><i><b></b></i><span>9</span></div><div><i><b></b></i><span>10</span></div></div><div class="bib-eje"><span>Années</span><span>Partie remplie : valeur actuelle · partie vide : ce que l’on perd en attendant et à cause du risque</span></div>
+          <div class="bib-ctrl"><div class="bar"><label class="bar-l" for="bib-tasa">Taux d’actualisation annuel (attente et risque)</label><div class="bar-n"><output id="bib-tasa-v" for="bib-tasa"></output></div><input type="range" id="bib-tasa" min="4" max="20" value="10"></div></div>
           
-          <p class="ci-aviso">Exemple avec 100&nbsp;000&nbsp;€ à la fin de chaque année, pendant dix ans. La valeur de l’entreprise au-delà de la dixième année n’est pas incluse.</p>
+          <p class="ci-aviso">Exemple avec 100&nbsp;000&nbsp;€ à la fin de chaque année, pendant dix ans. La valeur de l’entreprise au-delà de la dixième année n’est pas incluse. Le taux d’actualisation est ce que l’on retranche chaque année pour l’attente et pour le risque de ne pas être payé.</p>
         </div>
         <div class="bib-lado">
-          <p class="bib-idea">Celui qui achète une entreprise ne paie pas la somme de ses bénéfices futurs : il paie ce qu’ils valent aujourd’hui. Plus il voit de risque, plus il actualise.</p>
+          <p class="bib-idea">Celui qui achète une entreprise ne paie pas la somme de ses bénéfices futurs : il paie ce qu’ils valent aujourd’hui. Plus il voit de risque, plus il actualise.</p>
           
           <p class="svc-eb bib-mas-eb">Pour approfondir</p>
           <ul class="bib-mas"><li><a href="https://pages.stern.nyu.edu/~adamodar/" target="_blank" rel="noopener">Damodaran Online<small>Université de New York, en anglais</small></a></li><li><a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/vebitda.html" target="_blank" rel="noopener">Multiples par secteur<small>Damodaran, données des États-Unis, en anglais</small></a></li></ul>
@@ -168,11 +168,11 @@
       <div class="bib-area" id="biblioteca-ia" data-area="ia" hidden>
         <div class="intel-panel it-panel bib-visual">
           <h3 class="nec-h">Pourquoi un système a besoin de contrôle</h3>
-          <p class="bib-cifra" aria-live="polite"><b data-sale="cifra"></b><span data-sale="que"></span></p>
+          <p class="bib-cifra" aria-live="polite"><b data-sale="cifra"></b><span data-sale="que"></span><small class="bib-sig" data-sale="sig"></small></p>
           <div class="bib-cien" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <div class="bib-ctrl"><div class="bar"><label class="bar-l" for="bib-pasos">Étapes du processus</label><div class="bar-n"><output id="bib-pasos-v" for="bib-pasos"></output></div><input type="range" id="bib-pasos" min="1" max="20" value="10"></div><div class="bar"><label class="bar-l" for="bib-acierto">Taux de réussite à chaque étape</label><div class="bar-n"><output id="bib-acierto-v" for="bib-acierto"></output></div><input type="range" id="bib-acierto" min="90" max="99" value="95"></div></div>
-          <div class="seg" role="group" aria-label="Contrôle"><button type="button" class="seg-b" data-control="0" aria-pressed="true">Sans contrôle</button><button type="button" class="seg-b" data-control="1" aria-pressed="false">Contrôle à chaque étape</button></div>
-          <p class="ci-aviso">Chaque case est un dossier ; il y en a cent au total. On suppose que les erreurs sont indépendantes et que le contrôle en détecte neuf sur dix.</p>
+          <div class="bib-ctrl"><div class="bar"><label class="bar-l" for="bib-pasos">Étapes du processus</label><div class="bar-n"><output id="bib-pasos-v" for="bib-pasos"></output></div><input type="range" id="bib-pasos" min="1" max="20" value="10"></div><div class="bar"><label class="bar-l" for="bib-acierto">Taux de réussite de chaque étape, prise isolément</label><div class="bar-n"><output id="bib-acierto-v" for="bib-acierto"></output></div><input type="range" id="bib-acierto" min="90" max="99" value="95"></div></div>
+          <div class="seg" role="group" aria-label="Contrôle"><button type="button" class="seg-b" data-control="0" aria-pressed="true">Sans contrôle</button><button type="button" class="seg-b" data-control="1" aria-pressed="false">Avec contrôle à chaque étape (détecte 9 erreurs sur 10)</button></div>
+          <p class="ci-aviso">Chaque case est un dossier ; il y en a cent au total. On suppose que les erreurs sont indépendantes et que le contrôle en détecte neuf sur dix.</p>
         </div>
         <div class="bib-lado">
           <p class="bib-idea">Une petite erreur s’accumule. Chaque étape part du résultat de la précédente, et une erreur initiale se propage jusqu’à la fin.</p>
@@ -204,11 +204,11 @@
 </footer>
 
 <canvas class="trama-global" aria-hidden="true"></canvas>
-<script src="/trama.js?v=72" defer></script>
-<script src="/intel-textos-fr.js?v=72" defer></script>
-<script src="/intel-geo.js?v=72" defer></script>
-<script src="/intel-radar.js?v=72" defer></script>
-<script src="/intelligence.js?v=72" defer></script>
-<script src="/biblioteca.js?v=72" defer></script>
+<script src="/trama.js?v=82" defer></script>
+<script src="/intel-textos-fr.js?v=82" defer></script>
+<script src="/intel-geo.js?v=82" defer></script>
+<script src="/intel-radar.js?v=82" defer></script>
+<script src="/intelligence.js?v=82" defer></script>
+<script src="/biblioteca.js?v=82" defer></script>
 </body>
 </html>

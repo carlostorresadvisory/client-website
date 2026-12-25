@@ -6,6 +6,18 @@
   var todos = function (s, z) { return Array.prototype.slice.call((z || document).querySelectorAll(s)); };
   var QUIETO = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* ── Reserva: el calendario de Google se inserta al pulsar, nunca al abrir la página (Google pone cookies en cuanto se le pide algo) ── */
+  (function () {
+    var marco = document.querySelector('[data-reserva]');
+    if (!marco) return;
+    var boton = marco.querySelector('[data-reserva-ver]');
+    boton.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.className = 'reserva-iframe'; f.src = marco.getAttribute('data-src'); f.title = marco.getAttribute('data-titulo');
+      marco.textContent = ''; marco.appendChild(f); f.focus();
+    });
+  })();
+
   /* ── Menú compacto (hasta 1000 px) ── */
   (function () {
     var boton = document.querySelector('.nav-toggle'), menu = document.getElementById('nav-menu'), reloj;

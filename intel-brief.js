@@ -1,7 +1,7 @@
 /* Tarjeta «Radar de mercado» de la portada. Lee /intel/brief.json, que escribe el motor, y enseña la última lectura publicada
    con su fecha. Si el fichero falta o no es válido, la tarjeta no aparece. El punto de directo solo se ve si la lectura es de hoy.
    Todo se pinta con textContent: el texto viene de un modelo.
-   La lectura la escribe el motor en español: en francés o en inglés solo se enseña si existe su propio fichero (intel/brief.fr.json, brief.en.json; ver CTI.lectura en intel-textos.js); si no, la tarjeta no aparece. */
+   Cada idioma pide su fichero (intel/brief.json, brief.fr.json, brief.en.json; ver CTI.lectura en intel-textos.js); si no está publicado, la tarjeta no aparece. */
 (function () {
   'use strict';
   var brf = document.querySelector('.intel-panel .brf');
@@ -35,7 +35,6 @@
     Array.prototype.forEach.call(document.querySelectorAll('.live'), function (p) { p.hidden = !directo; });
     brf.hidden = false;
   }
-  if (!CTI.lectura.url) return; /* francés o inglés sin brief propio: la tarjeta no se enseña */
   fetch(CTI.lectura.url, { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error('brief ' + r.status); return r.json(); })
     .then(function (b) { if (valido(b)) pintar(b); })

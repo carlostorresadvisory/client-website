@@ -23,8 +23,8 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preload" href="/newsreader.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/librefranklin-400.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/home.css?v=72" />
-  <link rel="stylesheet" href="/necesita.css?v=72" />
+  <link rel="stylesheet" href="/home.css?v=82" />
+  <link rel="stylesheet" href="/necesita.css?v=82" />
   <script data-goatcounter="https://ctadvisory.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -95,7 +95,7 @@
               document.querySelectorAll('header a[href], footer a[href]').forEach(function (a) {
                 var h = a.getAttribute('href');
                 if (a.closest('.idiomas')) { if (a.getAttribute('hreflang') === l) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); return; }
-                if (h === '/intelligence/') { (a.closest('li') || a).hidden = true; return; } /* CT Intelligence solo existe en español */
+                if (h === '/intelligence/') { a.setAttribute('href', '/' + l + '/intelligence/'); return; }
                 if (ir[h]) a.setAttribute('href', ir[h]); else if (h.indexOf('/#') === 0) a.setAttribute('href', '/' + l + h);
               });
               document.querySelectorAll('header a, header .nav-toggle-label, footer a, footer .pie-marca p, footer .pie-legal > span:first-child').forEach(function (e) {
@@ -129,6 +129,6 @@
 </footer>
 
 <canvas class="trama-global" aria-hidden="true"></canvas>
-<script src="/home.js?v=72" defer></script>
+<script src="/home.js?v=82" defer></script>
 </body>
 </html>

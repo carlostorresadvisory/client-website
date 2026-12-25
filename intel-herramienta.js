@@ -15,7 +15,7 @@
   /* Del id del motor al id de las series y a los nombres que ve el lector */
   const MAPA = { rentaVariableGlobal: 'rv', inmobiliarioCotizado: 'inm', materiasPrimas: 'mat', rentaFija: 'rf', monetario: 'mon' };
   const ORDEN = ['rentaVariableGlobal', 'inmobiliarioCotizado', 'materiasPrimas', 'rentaFija', 'monetario'];
-  const NOMBRE = { rv: _('Renta variable global'), inm: _('Inmobiliario'), mat: _('Materias primas'), rf: _('Renta fija'), mon: _('Monetario') };
+  const NOMBRE = { rv: _('Renta variable (S&P 500)'), inm: _('Inmobiliario'), mat: _('Materias primas'), rf: _('Renta fija'), mon: _('Monetario') };
   const ICONOS = window.CT_ICONOS || {};
   const PLAZO = { menos2: _('menos de 2 años'), de2a5: _('de 2 a 5 años'), de5a10: _('de 5 a 10 años'), de10a20: _('de 10 a 20 años'), mas20: _('más de 20 años') };
   /* Para «un plazo de …»: con «de» delante en los cinco tramos («de menos de 2 años», «de 2 a 5 años»). */
@@ -73,7 +73,7 @@
     const vol = Math.sqrt(rets.reduce((s, x) => s + (x - media) * (x - media), 0) / (n - 1));
     const anual = (Math.pow(v / CAPITAL, 1 / n) - 1) * 100;
     const escala = vol < 0.5 ? 1 : vol < 2 ? 2 : vol < 5 ? 3 : vol < 10 ? 4 : vol < 15 ? 5 : vol < 25 ? 6 : 7;
-    return { peor: peor, dd: dd, fin: v, anual: anual, vol: vol, escala: escala };
+    return { peor: peor, dd: dd, fin: v, anual: anual, vol: vol, escala: escala, perdidas: rets.filter((x) => x < 0).length, total: n };
   }
 
   /* ── Estado ───────────────────────────────────────────────────────────── */
@@ -252,6 +252,24 @@
     refrescarResultado(pesosEditados);
   }
 
+  /* Inflación media anual del mismo periodo que las series (compuesta), para compararla con lo que rindió el reparto. */
+  const inflacionMedia = () => (Math.pow(S.ANOS.reduce((z, a) => z * (1 + S.INFL[a] / 100), 1), 1 / S.ANOS.length) - 1) * 100;
+  /* «Qué esperar» y «Qué vigilar» de un reparto: la frase de su perfil (sin ninguna magnitud) y las cifras que la pantalla ya calcula con sus pesos: años en pérdidas, peor año y mayor caída, con su periodo.
+     Se elige por el peso de crecimiento que se ve, no por el del cuestionario: si se edita un peso, la frase y las cifras siguen diciendo lo mismo que la lista. */
+  function notasDeCifras(pesos, rh) {
+    const c = crecimientoDe(pesos), perfil = M.PERFILES.filter((p) => p.crecimiento <= c).pop();
+    const tx = T.PERFILES[c === 0 ? 'plazoCorto' : perfil ? perfil.clave : 'defensivo'];
+    const v = { desde: S.ANOS[0], hasta: S.ANOS[S.ANOS.length - 1], anual: pct(rh.anual, 1), infl: pct(inflacionMedia(), 1), n: rh.perdidas, total: rh.total, peor: pct(rh.peor.r, Math.abs(rh.peor.r) < 5 ? 1 : 0), anio: rh.peor.a, dd: pct(rh.dd.r, Math.abs(rh.dd.r) < 5 ? 1 : 0) };
+    const cifras = rh.perdidas
+      ? _('Entre {desde} y {hasta}: rentabilidad media del {anual} al año; años en pérdidas: {n} de {total}; el peor, {peor} ({anio}), y la mayor caída desde un máximo, {dd}.', v)
+      : _('Entre {desde} y {hasta}: rentabilidad media del {anual} al año; no hubo ningún año en pérdidas.', v);
+    return { esperar: tx.queEsperar + ' ' + cifras, vigilar: _(c === 0 && rh.anual >= inflacionMedia() ? tx.queVigilarSube : tx.queVigilar, v) };
+  }
+  function pintarNotasDeCifras(pesos, rh) {
+    const n = notasDeCifras(pesos, rh);
+    [['esperar', n.esperar], ['vigilar', n.vigilar]].forEach((x) => { const el = $('res-notas').querySelector('[data-nota="' + x[0] + '"]'); if (el) el.textContent = x[1]; });
+  }
+
   /* Repinta todo lo que depende solo de los pesos (rosca, lista editable y las cuatro cifras de riesgo
      histórico): se llama al mostrar el resultado y de nuevo cada vez que se edita un peso a mano. Lo que
      depende del cuestionario en sí —el nombre del perfil, el titular, las notas, el desglose— no se toca
@@ -259,11 +277,10 @@
   function refrescarResultado(pesos) {
     pesosVista = pesos;
     window.CT_VISTA = { pesos: pesos, horizonte: respuestas.horizonte };
-    document.dispatchEvent(new Event('ct-reparto'));
     pintarDonut($('donut2'), pesos);
     pintarRepartoEditable($('reparto2'), pesos, pesosVigentes, aplicarCambioReparto);
     const crecimiento = crecimientoDe(pesos);
-    $('res-texto').textContent = _('{c} % en clases de crecimiento (renta variable global, inmobiliario y materias primas) y {e} % en clases estables (renta fija y monetario).', { c: crecimiento, e: 100 - crecimiento });
+    $('res-texto').textContent = _('{c} % en clases de crecimiento (renta variable del S&P 500, inmobiliario y materias primas) y {e} % en clases estables (renta fija y monetario).', { c: crecimiento, e: 100 - crecimiento });
     const rh = riesgoHistorico(pesos);
     $('kpi-anual').textContent = pct(rh.anual, 1);
     $('kpi-peor').textContent = pct(rh.peor.r, Math.abs(rh.peor.r) < 5 ? 1 : 0);
@@ -272,43 +289,47 @@
     $('kpi-dd-l').textContent = rh.dd.r < 0
       ? _('Mayor caída desde un máximo, con cierres anuales ({de} a {a})', { de: an(rh.dd.de), a: an(rh.dd.a) })
       : _('Sin caída entre cierres anuales en el periodo');
-    $('kpi-riesgo').innerHTML = `${rh.escala}<small>${_('de 7')}</small>`;
+    $('kpi-riesgo').innerHTML = `${rh.escala} <small>${_('de 7')}</small>`;
     $('riesgo-escala').innerHTML = [1, 2, 3, 4, 5, 6, 7].map((k) => `<i${k <= rh.escala ? ' class="on"' : ''}></i>`).join('');
     $('kpi-riesgo-l').textContent = _('Escala de riesgo 1 a 7 por volatilidad histórica ({vol} anual), comparable con la de los fondos. Orientativa: no es el indicador de ningún producto', { vol: pct(rh.vol, 1) });
+    pintarNotasDeCifras(pesos, rh);
+    /* Al final, no al principio: la frase bajo la proyección cita la rentabilidad media que acaba de pintarse arriba. */
+    document.dispatchEvent(new Event('ct-reparto'));
     return rh;
   }
 
   function pintarResultado() {
     const res = M.perfilar(respuestas);
     pesosEditados = null;
-    const crecimientoBase = crecimientoDe(res.pesos);
-    const clave = crecimientoBase === 0 ? 'plazoCorto' : res.perfil.clave;
-    const tx = T.PERFILES[clave];
+    const tx = T.PERFILES[crecimientoDe(res.pesos) === 0 ? 'plazoCorto' : res.perfilFinal.clave];
     const plazo = PLAZO[respuestas.horizonte];
 
-    $('res-perfil').textContent = _('Reparto {perfil} · plazo {plazo}', { perfil: res.perfil.nombre.toLowerCase(), plazo: plazo });
+    $('res-perfil').textContent = _('Reparto {perfil} · plazo {plazo}', { perfil: res.perfilFinal.nombre.toLowerCase(), plazo: plazo });
     $('res-titular').textContent = tx.titular;
     $('kpi-anual-l').textContent = _('Rentabilidad anual media de este reparto, del año 2000 a 2025, en euros y sin comisiones');
-    refrescarResultado(res.pesos);
     const com = res.comisiones;
 
     /* Cuatro notas, siempre las mismas cuatro para que el bloque quede alineado: qué esperar, qué vigilar,
        qué ha limitado el reparto (plazo, límites duros, contradicción) y una advertencia. */
     const limites = [];
-    if (res.limitadoPorPlazo) limites.push(_('Con un plazo {plazo}, el peso de crecimiento no pasa del {techo} % por alta que sea la tolerancia a una caída: el dinero que se necesita pronto no tiene tiempo de recuperarse.', { plazo: PLAZO_DE[respuestas.horizonte], techo: res.techoPorPlazo }));
+    /* Con menos de 2 años el plazo fija el reparto (todo a monetario): ni la tolerancia ni los demás límites lo mueven, y se dice. */
+    const fijaElPlazo = res.limitadoPorPlazo && res.techoPorPlazo === 0;
+    if (fijaElPlazo) limites.push(_('El plazo fija el reparto: con menos de 2 años todo el dinero va a monetario, por alta que sea la tolerancia a una caída, porque un dinero que se necesita pronto no tiene tiempo de recuperarse.'));
+    else if (res.limitadoPorPlazo) limites.push(_('Con un plazo {plazo}, el peso de crecimiento no pasa del {techo} % por alta que sea la tolerancia a una caída: el dinero que se necesita pronto no tiene tiempo de recuperarse.', { plazo: PLAZO_DE[respuestas.horizonte], techo: res.techoPorPlazo }));
     /* Solo cuentan los límites que bajaron de verdad el reparto: los que quedan por encima del perfil sin límites no limitan nada. */
-    res.limitesAplicados.filter((g) => g.techo < res.perfilSinLimites.indice).forEach((g) => limites.push(g.motivo));
-    if (res.contradiccion) limites.push(T.COMUNES.contradiccion);
+    if (!fijaElPlazo) res.limitesAplicados.filter((g) => g.techo < res.perfilSinLimites.indice).forEach((g) => limites.push(g.motivo));
+    if (res.contradiccion && !fijaElPlazo) limites.push(T.COMUNES.contradiccion);
     /* Quien diría que vendería tras una caída ya ha bajado su tolerancia; si esa puntuación es la que manda (la más baja de las dos), el reparto lo refleja. */
-    const venderia = (respuestas.reaccion === 'vendertodo' || respuestas.reaccion === 'venderparte') && res.tolerancia <= res.capacidad ? ' ' + _('Ha indicado que vendería tras una caída: el reparto ya lo tiene en cuenta.') : '';
+    const venderia = !fijaElPlazo && (respuestas.reaccion === 'vendertodo' || respuestas.reaccion === 'venderparte') && res.tolerancia <= res.capacidad ? ' ' + _('Ha indicado que vendería tras una caída: el reparto ya lo tiene en cuenta.') : '';
     const notas = [
-      [_('Qué esperar'), tx.queEsperar],
-      [_('Qué vigilar'), tx.queVigilar],
+      [_('Qué esperar'), ''],
+      [_('Qué vigilar'), ''],
       [_('Qué ha limitado el reparto'), (limites.length ? limites.join(' ') : _('Ninguna respuesta ha puesto techo al reparto: el peso de crecimiento es el que corresponde a la puntuación y a un plazo {plazo}.', { plazo: PLAZO_DE[respuestas.horizonte] })) + venderia],
       [_('Una advertencia'), _('Las caídas de arriba son cifras históricas, no un límite. El futuro puede ser peor.')],
     ];
-    $('res-notas').innerHTML = notas.map(() => '<div class="nota"><b></b><span></span></div>').join('');
+    $('res-notas').innerHTML = notas.map((n, i) => '<div class="nota"><b></b><span' + (i < 2 ? ' data-nota="' + ['esperar', 'vigilar'][i] + '"' : '') + '></span></div>').join('');
     $('res-notas').querySelectorAll('.nota').forEach((el, i) => { el.querySelector('b').textContent = notas[i][0]; el.querySelector('span').textContent = notas[i][1]; });
+    refrescarResultado(res.pesos); // pinta además las cifras de «Qué esperar» y «Qué vigilar» (las notas ya existen)
 
     /* Desglose: las dos puntuaciones, pregunta a pregunta */
     const fila = (d) => `<li><span>${ETIQUETA[d.pregunta] || d.pregunta}</span><b>${d.puntos}/${d.maximo}</b></li>`;

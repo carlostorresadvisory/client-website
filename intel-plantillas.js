@@ -59,37 +59,38 @@
     plazoCorto: {
       titular: 'Con este plazo, la prioridad es mantener el capital disponible.',
       queHace: 'Todo el peso queda en la clase que no se mueve. Por debajo de dos años no entra nada de crecimiento, diga lo que diga el resto del cuestionario: recuperarse de una caída lleva años, y aquí no hay años.',
-      queEsperar: 'Algo parecido al tipo de interés a corto plazo del momento. Ni caídas ni subidas apreciables.',
-      queVigilar: 'La inflación. El importe se mantiene, pero pierde poder adquisitivo, y el extracto no lo refleja.',
+      queEsperar: 'Sirve para conservar el capital, no para hacerlo crecer.',
+      queVigilar: 'Conserva el capital y lo tiene disponible cuando lo necesite. A cambio, entre {desde} y {hasta} rindió un {anual} al año, por debajo de la inflación ({infl}).',
+      queVigilarSube: 'Conserva el capital y lo tiene disponible cuando lo necesite. Entre {desde} y {hasta} rindió un {anual} al año, por encima de la inflación ({infl}).',
     },
     defensivo: {
       titular: 'Orientado a conservar el capital hasta la fecha en que se necesita.',
       queHace: 'Casi todo el peso queda en las dos clases que menos se mueven. La parte de crecimiento es pequeña y está por una razón concreta: a plazos largos, un dinero que no crece nada pierde poder de compra todos los años.',
-      queEsperar: 'Movimientos pequeños. Renuncia a buena parte de la subida a cambio de que la bajada sea corta.',
+      queEsperar: 'Da prioridad a la estabilidad: las subidas y las bajadas se notan menos que en los demás repartos, a cambio de crecer menos.',
       queVigilar: 'La inflación. Cuando supera a los tipos a corto plazo, el saldo sube y su poder adquisitivo baja.',
     },
     conservador: {
       titular: 'Se apoya en la parte estable y destina una minoría al crecimiento.',
-      queHace: 'Dos tercios largos del peso están en renta fija y monetario. El resto se reparte entre las clases de crecimiento, con la renta variable global como núcleo.',
-      queEsperar: 'Años estables, con alguno claramente negativo. En 2022 la renta fija cayó a la vez que la bolsa.',
+      queHace: 'Dos tercios largos del peso están en renta fija y monetario. El resto se reparte entre las clases de crecimiento, con la renta variable del S&P 500 como núcleo.',
+      queEsperar: 'Añade algo de crecimiento a una base estable, que amortigua las caídas.',
       queVigilar: 'La tentación de modificarlo cuando la parte de crecimiento sube mucho un año. Solo funciona si se mantiene.',
     },
     equilibrado: {
       titular: 'Dos mitades: una orientada al crecimiento y otra a la estabilidad.',
       queHace: 'La mitad del peso queda en clases de crecimiento y la otra mitad en clases estables. Es el punto donde ninguna de las dos partes manda sobre la otra.',
-      queEsperar: 'En algún momento, una caída del orden de la que aparece arriba. No es remota: ya ha ocurrido.',
+      queEsperar: 'Reparte el peso entre crecer y proteger: aprovecha los años buenos, y la parte estable amortigua en parte los malos.',
       queVigilar: 'Confundir la parte estable con un seguro. Amortigua, y cuando todo cae a la vez amortigua bastante menos.',
     },
     dinamico: {
       titular: 'Orientado al crecimiento, con una parte estable de respaldo.',
-      queHace: 'La mayoría del peso está en clases de crecimiento, con la renta variable global como núcleo y dos satélites limitados. La parte estable se queda pequeña y pasa a servir para cubrir un imprevisto sin vender lo que ha caído.',
-      queEsperar: 'Recorridos largos hacia arriba interrumpidos por caídas fuertes que tardan años en recuperarse.',
+      queHace: 'La mayoría del peso está en clases de crecimiento, con la renta variable del S&P 500 como núcleo y dos satélites limitados. La parte estable se queda pequeña y pasa a servir para cubrir un imprevisto sin vender lo que ha caído.',
+      queEsperar: 'Da más peso al crecimiento: en los años buenos se nota más, y en los malos también.',
       queVigilar: 'El plazo. Solo tiene sentido mientras el capital pueda permanecer invertido todo ese tiempo.',
     },
     agresivo: {
       titular: 'El reparto con más crecimiento que produce esta herramienta, y con la mayor caída.',
       queHace: 'Nueve de cada diez euros quedan en clases de crecimiento. La décima parte estable cumple una función concreta: es lo que permite cubrir un gasto imprevisto sin liquidar lo que en ese momento esté en pérdidas.',
-      queEsperar: 'Caídas de más de la mitad del valor en los peores episodios registrados, y años enteros en pérdidas.',
+      queEsperar: 'Busca el mayor crecimiento a largo plazo: es el que más se mueve con la bolsa, hacia arriba y hacia abajo.',
       queVigilar: 'La distancia entre lo que uno cree que hará en una caída y lo que acaba haciendo cuando llega.',
     },
   };
@@ -106,7 +107,7 @@
   var COMUNES = {
     comoSeCalcula: 'El resultado sale de dos puntuaciones. La capacidad mide circunstancias objetivas: plazo, reserva de gastos, estabilidad de ingresos y qué parte del patrimonio financiero representa esta cantidad. La tolerancia mide comportamiento: lo que se hizo en una caída real y lo que se dice que se haría en la siguiente.',
 
-    porQueElMinimo: 'De las dos manda la más baja, nunca la media. Son dos restricciones separadas y el reparto tiene que cumplir las dos. Quien tiene capacidad de sobra pero vende en la primera caída ya ha mostrado cuál es su límite, y quien toleraría cualquier caída pero necesita el capital el año próximo tendrá que venderlo en cualquier caso.',
+    porQueElMinimo: 'De las dos manda la más baja, nunca la media. Son dos restricciones separadas y el reparto tiene que cumplir las dos. Quien tiene capacidad de sobra pero vende en la primera caída ya ha mostrado cuál es su límite, y quien toleraría cualquier caída pero necesita el capital el año próximo tendrá que venderlo en cualquier caso. Después se aplican los techos de plazo y de situación: por eso el reparto final puede ser más prudente que la puntuación más baja.',
 
     contradiccion: 'En una caída real se vendió, y en la pregunta sobre la próxima se ha marcado aguantar o aportar. El cálculo se queda con lo que ocurrió: la puntuación de la respuesta declarada se ha limitado a la de vender una parte. Es la única forma de que la pregunta sobre el pasado sirva para algo.',
 

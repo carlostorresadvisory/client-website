@@ -27,9 +27,9 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preload" href="/newsreader.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/librefranklin-400.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/home.css?v=72" />
-  <link rel="stylesheet" href="/intelligence.css?v=72" />
-  <link rel="stylesheet" href="/necesita.css?v=72" />
+  <link rel="stylesheet" href="/home.css?v=82" />
+  <link rel="stylesheet" href="/intelligence.css?v=82" />
+  <link rel="stylesheet" href="/necesita.css?v=82" />
   <script data-goatcounter="https://ctadvisory.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body class="it">
@@ -135,11 +135,11 @@
       <div class="bib-area" id="biblioteca-inversion" data-area="inversion" hidden>
         <div class="intel-panel it-panel bib-visual">
           <h3 class="nec-h">El coste de una comisión</h3>
-          <p class="bib-cifra" aria-live="polite"><b data-sale="cifra"></b><span data-sale="que"></span></p>
+          <p class="bib-cifra" aria-live="polite"><b data-sale="cifra"></b><span data-sale="que"></span><small class="bib-sig" data-sale="sig"></small></p>
           <p class="bib-ley" aria-hidden="true"><span>Sin comisión</span><span>Con comisión</span></p><svg class="bib-lineas" viewBox="0 0 560 220" preserveAspectRatio="none" aria-hidden="true"><path class="bib-hueco"/><path class="bib-sin"/><path class="bib-con"/></svg><div class="bib-eje"><span>Hoy</span><span data-sale="fin"></span></div>
-          <div class="bib-ctrl"><div class="bar"><label class="bar-l" for="bib-com">Comisión anual</label><div class="bar-n"><output id="bib-com-v" for="bib-com"></output></div><input type="range" id="bib-com" min="0" max="30" value="20"></div><div class="bar"><label class="bar-l" for="bib-anos">Años</label><div class="bar-n"><output id="bib-anos-v" for="bib-anos"></output></div><input type="range" id="bib-anos" min="5" max="40" value="30"></div></div>
+          <div class="bib-ctrl"><div class="bar"><label class="bar-l" for="bib-com">Comisión anual sobre el capital</label><div class="bar-n"><output id="bib-com-v" for="bib-com"></output></div><input type="range" id="bib-com" min="0" max="30" value="20"></div><div class="bar"><label class="bar-l" for="bib-anos">Años</label><div class="bar-n"><output id="bib-anos-v" for="bib-anos"></output></div><input type="range" id="bib-anos" min="5" max="40" value="30"></div></div>
           
-          <p class="ci-aviso">Ejemplo con 100.000 € y una rentabilidad constante del 6 % anual antes de comisiones. Es un supuesto, no una previsión.</p>
+          <p class="ci-aviso">Supuesto de cálculo: 100.000 € que rinden un 6 % cada año, sin altibajos, antes de comisiones. No es una previsión ni una rentabilidad esperada.</p>
         </div>
         <div class="bib-lado">
           <p class="bib-idea">Una comisión anual se calcula sobre todo el capital, incluida la rentabilidad acumulada. Por eso su efecto crece con los años.</p>
@@ -152,11 +152,11 @@
       <div class="bib-area" id="biblioteca-corporate" data-area="corporate" hidden>
         <div class="intel-panel it-panel bib-visual">
           <h3 class="nec-h">El valor del dinero en el tiempo</h3>
-          <p class="bib-cifra" aria-live="polite"><b data-sale="cifra"></b><span data-sale="que"></span></p>
-          <div class="bib-barras" aria-hidden="true"><div><i><b></b></i><span>1</span></div><div><i><b></b></i><span>2</span></div><div><i><b></b></i><span>3</span></div><div><i><b></b></i><span>4</span></div><div><i><b></b></i><span>5</span></div><div><i><b></b></i><span>6</span></div><div><i><b></b></i><span>7</span></div><div><i><b></b></i><span>8</span></div><div><i><b></b></i><span>9</span></div><div><i><b></b></i><span>10</span></div></div><div class="bib-eje"><span>Años</span><span>Parte rellena: valor actual</span></div>
-          <div class="bib-ctrl"><div class="bar"><label class="bar-l" for="bib-tasa">Descuento anual por plazo y riesgo</label><div class="bar-n"><output id="bib-tasa-v" for="bib-tasa"></output></div><input type="range" id="bib-tasa" min="4" max="20" value="10"></div></div>
+          <p class="bib-cifra" aria-live="polite"><b data-sale="cifra"></b><span data-sale="que"></span><small class="bib-sig" data-sale="sig"></small></p>
+          <div class="bib-barras" aria-hidden="true"><div><i><b></b></i><span>1</span></div><div><i><b></b></i><span>2</span></div><div><i><b></b></i><span>3</span></div><div><i><b></b></i><span>4</span></div><div><i><b></b></i><span>5</span></div><div><i><b></b></i><span>6</span></div><div><i><b></b></i><span>7</span></div><div><i><b></b></i><span>8</span></div><div><i><b></b></i><span>9</span></div><div><i><b></b></i><span>10</span></div></div><div class="bib-eje"><span>Años</span><span>Parte rellena: valor actual · parte vacía: lo que se pierde por esperar y por el riesgo</span></div>
+          <div class="bib-ctrl"><div class="bar"><label class="bar-l" for="bib-tasa">Descuento anual (espera y riesgo)</label><div class="bar-n"><output id="bib-tasa-v" for="bib-tasa"></output></div><input type="range" id="bib-tasa" min="4" max="20" value="10"></div></div>
           
-          <p class="ci-aviso">Ejemplo con 100.000 € al final de cada año, durante diez años. No incluye el valor de la empresa a partir del décimo.</p>
+          <p class="ci-aviso">Ejemplo con 100.000 € al final de cada año, durante diez años. No incluye el valor de la empresa a partir del décimo. El descuento es lo que se resta cada año por esperar y por el riesgo de no cobrar.</p>
         </div>
         <div class="bib-lado">
           <p class="bib-idea">Quien compra una empresa no paga la suma de sus beneficios futuros: paga lo que valen hoy. Cuanto más riesgo ve, más descuenta.</p>
@@ -168,10 +168,10 @@
       <div class="bib-area" id="biblioteca-ia" data-area="ia" hidden>
         <div class="intel-panel it-panel bib-visual">
           <h3 class="nec-h">Por qué un sistema necesita control</h3>
-          <p class="bib-cifra" aria-live="polite"><b data-sale="cifra"></b><span data-sale="que"></span></p>
+          <p class="bib-cifra" aria-live="polite"><b data-sale="cifra"></b><span data-sale="que"></span><small class="bib-sig" data-sale="sig"></small></p>
           <div class="bib-cien" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <div class="bib-ctrl"><div class="bar"><label class="bar-l" for="bib-pasos">Pasos del proceso</label><div class="bar-n"><output id="bib-pasos-v" for="bib-pasos"></output></div><input type="range" id="bib-pasos" min="1" max="20" value="10"></div><div class="bar"><label class="bar-l" for="bib-acierto">Acierto en cada paso</label><div class="bar-n"><output id="bib-acierto-v" for="bib-acierto"></output></div><input type="range" id="bib-acierto" min="90" max="99" value="95"></div></div>
-          <div class="seg" role="group" aria-label="Control"><button type="button" class="seg-b" data-control="0" aria-pressed="true">Sin control</button><button type="button" class="seg-b" data-control="1" aria-pressed="false">Control en cada paso</button></div>
+          <div class="bib-ctrl"><div class="bar"><label class="bar-l" for="bib-pasos">Pasos del proceso</label><div class="bar-n"><output id="bib-pasos-v" for="bib-pasos"></output></div><input type="range" id="bib-pasos" min="1" max="20" value="10"></div><div class="bar"><label class="bar-l" for="bib-acierto">Acierto de cada paso por separado</label><div class="bar-n"><output id="bib-acierto-v" for="bib-acierto"></output></div><input type="range" id="bib-acierto" min="90" max="99" value="95"></div></div>
+          <div class="seg" role="group" aria-label="Control"><button type="button" class="seg-b" data-control="0" aria-pressed="true">Sin control</button><button type="button" class="seg-b" data-control="1" aria-pressed="false">Con control en cada paso (detecta 9 de cada 10 errores)</button></div>
           <p class="ci-aviso">Cada cuadro es un expediente; son cien en total. Supone que los errores son independientes y que el control detecta nueve de cada diez.</p>
         </div>
         <div class="bib-lado">
@@ -204,11 +204,11 @@
 </footer>
 
 <canvas class="trama-global" aria-hidden="true"></canvas>
-<script src="/trama.js?v=72" defer></script>
-<script src="/intel-textos.js?v=72" defer></script>
-<script src="/intel-geo.js?v=72" defer></script>
-<script src="/intel-radar.js?v=72" defer></script>
-<script src="/intelligence.js?v=72" defer></script>
-<script src="/biblioteca.js?v=72" defer></script>
+<script src="/trama.js?v=82" defer></script>
+<script src="/intel-textos.js?v=82" defer></script>
+<script src="/intel-geo.js?v=82" defer></script>
+<script src="/intel-radar.js?v=82" defer></script>
+<script src="/intelligence.js?v=82" defer></script>
+<script src="/biblioteca.js?v=82" defer></script>
 </body>
 </html>
