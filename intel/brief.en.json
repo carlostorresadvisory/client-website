@@ -1,0 +1,126 @@
+{
+  "fecha": "2026-12-25",
+  "lectura": "",
+  "cifras": [
+    {
+      "etiqueta": "ECB deposit facility",
+      "valor": "2.75%",
+      "fuente": "BCE"
+    },
+    {
+      "etiqueta": "U.S. tariff refunds",
+      "valor": "$30,000M",
+      "fuente": "Al Jazeera"
+    },
+    {
+      "etiqueta": "M&A Spain (11 months)",
+      "valor": "€83,979M",
+      "fuente": "Business Magazine"
+    },
+    {
+      "etiqueta": "Accumulated Russian losses",
+      "valor": "1,704,626 people",
+      "fuente": "ArmyInform"
+    }
+  ],
+  "horizontes": [
+    {
+      "horizonte": "Today",
+      "n": 5
+    },
+    {
+      "horizonte": "This week",
+      "n": 6
+    },
+    {
+      "horizonte": "This month",
+      "n": 4
+    }
+  ],
+  "radar": null,
+  "elaboracion": {
+    "investigacion": "Gemini",
+    "redaccion": [
+      "Gemini"
+    ],
+    "revision": null,
+    "texto": "Research: Gemini · Writing: Gemini"
+  },
+  "secciones": [
+    {
+      "titulo": "Today",
+      "lineas": [
+        {
+          "texto": "On the Ukrainian front, President Volodymyr Zelensky denounced a massive Russian drone and missile offensive that caused severe blackouts on the left bank of Kyiv and at substations connected to the Rivne nuclear plant, hours before the start of the two-day Christmas truce promoted by the United States. Regional instability extends to the Horn of Africa, where the Sudanese army engaged in direct combat in Gadarif state against Rapid Support Forces paramilitaries after crossing the border from Ethiopia",
+          "fuente": "Al Jazeera, ISW"
+        },
+        {
+          "texto": "In trade and regulatory matters, the U.S. administration ratifies the implementation schedule for new tariffs derived from the review of excess capacity among its partners, setting critical deadlines expiring in early January 2027. For its part, the European Union consolidates operational assimilation of the Digital Omnibus on AI framework, making effective the prohibitions on intimate manipulation AI systems and the obligation to label synthetic content",
+          "fuente": "Dimerco, Complaion"
+        },
+        {
+          "texto": "In the Spanish macroeconomy, BBVA Research year-end reports place the 2026 GDP growth projection at 2.6%, supported by export and employment dynamism, although corporate investment is held back by interest rate levels",
+          "fuente": "BBVA Research"
+        }
+      ]
+    },
+    {
+      "titulo": "This week",
+      "lineas": [
+        {
+          "texto": "The ECB Governing Council raised the three key interest rates by 25 basis points, setting the deposit rate at 2.75%, the main refinancing rate at 2.90%, and the marginal lending facility at 3.15%. This decision responds to the persistence of the energy shock, which has led the institution to raise its inflation forecast to 3.1% for 2026 and 2027",
+          "fuente": "BCE"
+        },
+        {
+          "texto": "On the naval front, U.S. CENTCOM forces neutralized in the Gulf of Oman the cargo ship Ken G, Panamanian flag, after it attempted to violate the naval blockade imposed on Iran, raising to more than 32 the attacks and interceptions recorded in the area during December. On the land military front, Ukraine's General Staff estimated accumulated Russian army losses at 1,704,626 people and 12,614 tanks destroyed",
+          "fuente": "Lloyd's List, ArmyInform"
+        },
+        {
+          "texto": "Regarding North American trade policy, the U.S. administration reached an agreement in a Manhattan court to update within 60 days its electronic tariff refund platform. The process provides for returning up to 30,000 million dollars irregularly charged to small importers under the IEEPA law following the Supreme Court ruling",
+          "fuente": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "titulo": "This month",
+      "lineas": [
+        {
+          "texto": "Spain's M&A market closed the first eleven months of 2026 with 2,780 transactions totaling an aggregate amount of 83,979 million euros according to TTR Data, representing a 12% decline in both invested volume and number of operations versus the previous year",
+          "fuente": "Business Magazine"
+        },
+        {
+          "texto": "On the global regulatory scale, U.S. customs confirmed that the Foreign Importers of Record regulation will take effect on January 5, 2027 with a grace period until May, while Microsoft formally requested the U.S. Congress draft a federal security law to oversee frontier models in 2027",
+          "fuente": "Dimerco, Microsoft Blog"
+        },
+        {
+          "texto": "On the Ukrainian military front, Council on Foreign Relations analysis indicates Russian territorial advance fell 75% in 2026, gaining 1,050 km² versus 3,900 km² in 2025",
+          "fuente": "Council on Foreign Relations"
+        }
+      ]
+    },
+    {
+      "titulo": "Strategic radar",
+      "lineas": [],
+      "subsecciones": [
+        {
+          "titulo": "Edges for CT Advisory",
+          "lineas": [
+            {
+              "texto": "The 12% contraction in the amount and number of M&A operations in Spain during 2026 places the market at 83,979 million euros, evidencing a lower presence of large corporate transactions due to interest rate restrictions",
+              "fuente": "BBVA Research, Business Magazine"
+            },
+            {
+              "texto": "However, buying appetite remains active in the industrial automation SME segment, technical consulting, and mid-sized renewable assets, as shown by Aurica Capital's entry into Axon for 35 million euros or Abac Capital's acquisitions of Ansotec and Bigmon Energía",
+              "fuente": "Albia IMAP"
+            },
+            {
+              "texto": "There is a direct opportunity for niche acquisition advisory mandates and customs preparation for Spanish exporting companies before the application of CBP rules in May 2027",
+              "fuente": "Dimerco"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "markdown": "## Today\nOn the Ukrainian front, President Volodymyr Zelensky denounced a massive Russian drone and missile offensive that caused severe blackouts on the left bank of Kyiv and at substations connected to the Rivne nuclear plant, hours before the start of the two-day Christmas truce promoted by the United States. Regional instability extends to the Horn of Africa, where the Sudanese army engaged in direct combat in Gadarif state against Rapid Support Forces paramilitaries after crossing the border from Ethiopia.\n\nIn trade and regulatory matters, the U.S. administration ratifies the implementation schedule for new tariffs derived from the review of excess capacity among its partners, setting critical deadlines expiring in early January 2027. For its part, the European Union consolidates operational assimilation of the Digital Omnibus on AI framework, making effective the prohibitions on intimate manipulation AI systems and the obligation to label synthetic content.\n\nIn the Spanish macroeconomy, BBVA Research year-end reports place the 2026 GDP growth projection at 2.6%, supported by export and employment dynamism, although corporate investment is held back by interest rate levels.\n\nSources: Al Jazeera, ISW, Dimerco, Complaion, BBVA Research\n\n## This week\nThe ECB Governing Council raised the three key interest rates by 25 basis points, setting the deposit rate at 2.75%, the main refinancing rate at 2.90%, and the marginal lending facility at 3.15%. This decision responds to the persistence of the energy shock, which has led the institution to raise its inflation forecast to 3.1% for 2026 and 2027.\n\nOn the naval front, U.S. CENTCOM forces neutralized in the Gulf of Oman the cargo ship Ken G, Panamanian flag, after it attempted to violate the naval blockade imposed on Iran, raising to more than 32 the attacks and interceptions recorded in the area during December. On the land military front, Ukraine's General Staff estimated accumulated Russian army losses at 1,704,626 people and 12,614 tanks destroyed.\n\nRegarding North American trade policy, the U.S. administration reached an agreement in a Manhattan court to update within 60 days its electronic tariff refund platform. The process provides for returning up to 30,000 million dollars irregularly charged to small importers under the IEEPA law following the Supreme Court ruling.\n\nSources: BCE, Lloyd's List, ArmyInform, Al Jazeera\n\n## This month\nSpain's M&A market closed the first eleven months of 2026 with 2,780 transactions totaling an aggregate amount of 83,979 million euros according to TTR Data, representing a 12% decline in both invested volume and number of operations versus the previous year.\n\nOn the global regulatory scale, U.S. customs confirmed that the Foreign Importers of Record regulation will take effect on January 5, 2027 with a grace period until May, while Microsoft formally requested the U.S. Congress draft a federal security law to oversee frontier models in 2027.\n\nOn the Ukrainian military front, Council on Foreign Relations analysis indicates Russian territorial advance fell 75% in 2026, gaining 1,050 km² versus 3,900 km² in 2025.\n\nSources: Business Magazine, Dimerco, Microsoft Blog, Council on Foreign Relations\n\n## Strategic radar\n### Company operations and market\nThe 12% contraction in the amount and number of M&A operations in Spain during 2026 places the market at 83,979 million euros, evidencing a lower presence of large corporate transactions due to interest rate restrictions.\n\nHowever, buying appetite remains active in the industrial automation SME segment, technical consulting, and mid-sized renewable assets, as shown by Aurica Capital's entry into Axon for 35 million euros or Abac Capital's acquisitions of Ansotec and Bigmon Energía.\n\nThere is a direct opportunity for niche acquisition advisory mandates and customs preparation for Spanish exporting companies before the application of CBP rules in May 2027.\n\nSources: BBVA Research, Business Magazine, Albia IMAP, Dimerco"
+}

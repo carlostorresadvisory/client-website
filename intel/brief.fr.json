@@ -1,0 +1,126 @@
+{
+  "fecha": "2026-12-25",
+  "lectura": "",
+  "cifras": [
+    {
+      "etiqueta": "Taux de dépôt BCE",
+      "valor": "2,75 %",
+      "fuente": "BCE"
+    },
+    {
+      "etiqueta": "Remboursements douaniers (États-Unis)",
+      "valor": "30 000 M$",
+      "fuente": "Al Jazeera"
+    },
+    {
+      "etiqueta": "M&A Espagne (11 mois)",
+      "valor": "83 979 M€",
+      "fuente": "Business Magazine"
+    },
+    {
+      "etiqueta": "Pertes russes cumulées",
+      "valor": "1 704 626 personnes",
+      "fuente": "ArmyInform"
+    }
+  ],
+  "horizontes": [
+    {
+      "horizonte": "Aujourd’hui",
+      "n": 5
+    },
+    {
+      "horizonte": "Cette semaine",
+      "n": 6
+    },
+    {
+      "horizonte": "Ce mois-ci",
+      "n": 4
+    }
+  ],
+  "radar": null,
+  "elaboracion": {
+    "investigacion": "Gemini",
+    "redaccion": [
+      "Gemini"
+    ],
+    "revision": null,
+    "texto": "Recherche : Gemini · Rédaction : Gemini"
+  },
+  "secciones": [
+    {
+      "titulo": "Aujourd’hui",
+      "lineas": [
+        {
+          "texto": "Sur le front ukrainien, le président Volodimir Zelenski a dénoncé une offensive russe massive de drones et de missiles qui a provoqué de graves coupures d’électricité sur la rive gauche de Kiev et dans des sous-stations reliées à la centrale nucléaire de Rivne, quelques heures avant le début de la trêve de Noël de deux jours promue par les États-Unis. L’instabilité régionale s’étend à la Corne de l’Afrique, où l’armée soudanaise a engagé des combats directs dans l’État de Gadarif contre les paramilitaires des Forces de soutien rapide après avoir franchi la frontière depuis l’Éthiopie",
+          "fuente": "Al Jazeera, ISW"
+        },
+        {
+          "texto": "En matière commerciale et réglementaire, l’administration américaine confirme le calendrier de mise en œuvre des nouveaux tarifs douaniers découlant de l’examen des capacités excédentaires de ses partenaires, fixant des échéances critiques qui expirent au début janvier 2027. De son côté, l’Union européenne consolide l’assimilation opérationnelle du cadre Digital Omnibus on AI, rendant effectives les interdictions sur les systèmes d’IA de manipulation intime et l’obligation de marquer les contenus synthétiques",
+          "fuente": "Dimerco, Complaion"
+        },
+        {
+          "texto": "En macroéconomie espagnole, les rapports de clôture d’exercice de BBVA Research placent la prévision de croissance du PIB à 2,6 % pour l’ensemble de 2026, soutenue par le dynamisme des exportations et de l’emploi, bien que l’investissement d’entreprise reste freiné par le niveau des taux d’intérêt",
+          "fuente": "BBVA Research"
+        }
+      ]
+    },
+    {
+      "titulo": "Cette semaine",
+      "lineas": [
+        {
+          "texto": "Le Conseil des gouverneurs de la BCE a relevé les trois taux directeurs de référence de 25 points de base, fixant le taux de dépôt à 2,75 %, le taux de refinancement principal à 2,90 % et le taux de facilité marginale à 3,15 %. Cette décision fait suite à la persistance du choc énergétique, qui a conduit l’institution à réviser à la hausse sa prévision d’inflation à 3,1 % pour 2026 et 2027",
+          "fuente": "BCE"
+        },
+        {
+          "texto": "Sur le front naval, les forces du CENTCOM des États-Unis ont neutralisé dans le golfe d’Oman le cargo Ken G, battant pavillon panaméen, après qu’il ait tenté de violer le blocus naval imposé à l’Iran, portant à plus de 32 le nombre d’attaques et d’interceptions enregistrées dans la zone durant le mois de décembre. Sur le plan militaire terrestre, l’état-major de l’Ukraine a chiffré les pertes cumulées de l’armée russe à 1 704 626 personnes et 12 614 chars détruits",
+          "fuente": "Lloyd's List, ArmyInform"
+        },
+        {
+          "texto": "Concernant la politique commerciale américaine, l’administration américaine est parvenue à un accord devant un tribunal de Manhattan pour mettre à jour sous 60 jours sa plateforme électronique de remboursements tarifaires. Le processus prévoit le remboursement de 30 000 millions de dollars perçus indûment auprès de petits importateurs en vertu de la loi IEEPA, suite à la décision de la Cour suprême",
+          "fuente": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "titulo": "Ce mois-ci",
+      "lineas": [
+        {
+          "texto": "Le marché des fusions-acquisitions en Espagne a clôturé les onze premiers mois de 2026 avec 2 780 transactions pour un montant agrégé de 83 979 millions d’euros, selon TTR Data, soit une baisse de 12 % tant du volume investi que du nombre d’opérations par rapport à l’exercice précédent",
+          "fuente": "Business Magazine"
+        },
+        {
+          "texto": "À l’échelle réglementaire mondiale, la douane américaine a confirmé que la réglementation pour les Foreign Importers of Record entrera en vigueur le 5 janvier 2027 avec une période de grâce jusqu’en mai, tandis que Microsoft a demandé officiellement au Congrès des États-Unis de rédiger une loi fédérale de sécurité pour superviser les modèles de pointe en 2027",
+          "fuente": "Dimerco, Microsoft Blog"
+        },
+        {
+          "texto": "Sur le front militaire ukrainien, des analyses du Council on Foreign Relations indiquent que l’avancée territoriale russe a reculé de 75 % en 2026, gagnant 1 050 km² contre 3 900 km² en 2025",
+          "fuente": "Council on Foreign Relations"
+        }
+      ]
+    },
+    {
+      "titulo": "Veille stratégique",
+      "lineas": [],
+      "subsecciones": [
+        {
+          "titulo": "Edges pour CT Advisory",
+          "lineas": [
+            {
+              "texto": "Le recul de 12 % du montant et du nombre d’opérations des fusions-acquisitions en Espagne durant 2026 place le marché à 83 979 millions d’euros, témoignant d’une moindre présence des grandes transactions corporatives en raison de la restriction des taux d’intérêt",
+              "fuente": "BBVA Research, Business Magazine"
+            },
+            {
+              "texto": "Cependant, l’appétit d’achat reste actif dans le segment des PME d’automatisation industrielle, de conseil technique et d’actifs renouvelables de taille moyenne, comme l’illustrent l’entrée d’Aurica Capital chez Axon pour 35 millions d’euros ou les acquisitions d’Abac Capital chez Ansotec et Bigmon Énergie",
+              "fuente": "Albia IMAP"
+            },
+            {
+              "texto": "Une opportunité directe existe pour des mandats de conseil en achats de niche et dans la préparation douanière des entreprises espagnoles exportatrices avant l’application des règles CBP en mai 2027",
+              "fuente": "Dimerco"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "markdown": "## Aujourd’hui\nSur le front ukrainien, le président Volodimir Zelenski a dénoncé une offensive russe massive de drones et de missiles qui a provoqué de graves coupures d’électricité sur la rive gauche de Kiev et dans des sous-stations reliées à la centrale nucléaire de Rivne, quelques heures avant le début de la trêve de Noël de deux jours promue par les États-Unis. L’instabilité régionale s’étend à la Corne de l’Afrique, où l’armée soudanaise a engagé des combats directs dans l’État de Gadarif contre les paramilitaires des Forces de soutien rapide après avoir franchi la frontière depuis l’Éthiopie.\n\nEn matière commerciale et réglementaire, l’administration américaine confirme le calendrier de mise en œuvre des nouveaux tarifs douaniers découlant de l’examen des capacités excédentaires de ses partenaires, fixant des échéances critiques qui expirent au début janvier 2027. De son côté, l’Union européenne consolide l’assimilation opérationnelle du cadre Digital Omnibus on AI, rendant effectives les interdictions sur les systèmes d’IA de manipulation intime et l’obligation de marquer les contenus synthétiques.\n\nEn macroéconomie espagnole, les rapports de clôture d’exercice de BBVA Research placent la prévision de croissance du PIB à 2,6 % pour l’ensemble de 2026, soutenue par le dynamisme des exportations et de l’emploi, bien que l’investissement d’entreprise reste freiné par le niveau des taux d’intérêt.\n\nSources : Al Jazeera, ISW, Dimerco, Complaion, BBVA Research\n\n## Cette semaine\nLe Conseil des gouverneurs de la BCE a relevé les trois taux directeurs de référence de 25 points de base, fixant le taux de dépôt à 2,75 %, le taux de refinancement principal à 2,90 % et le taux de facilité marginale à 3,15 %. Cette décision fait suite à la persistance du choc énergétique, qui a conduit l’institution à réviser à la hausse sa prévision d’inflation à 3,1 % pour 2026 et 2027.\n\nSur le front naval, les forces du CENTCOM des États-Unis ont neutralisé dans le golfe d’Oman le cargo Ken G, battant pavillon panaméen, après qu’il ait tenté de violer le blocus naval imposé à l’Iran, portant à plus de 32 le nombre d’attaques et d’interceptions enregistrées dans la zone durant le mois de décembre. Sur le plan militaire terrestre, l’état-major de l’Ukraine a chiffré les pertes cumulées de l’armée russe à 1 704 626 personnes et 12 614 chars détruits.\n\nConcernant la politique commerciale américaine, l’administration américaine est parvenue à un accord devant un tribunal de Manhattan pour mettre à jour sous 60 jours sa plateforme électronique de remboursements tarifaires. Le processus prévoit le remboursement de 30 000 millions de dollars perçus indûment auprès de petits importateurs en vertu de la loi IEEPA, suite à la décision de la Cour suprême.\n\nSources : BCE, Lloyd's List, ArmyInform, Al Jazeera\n\n## Ce mois-ci\nLe marché des fusions-acquisitions en Espagne a clôturé les onze premiers mois de 2026 avec 2 780 transactions pour un montant agrégé de 83 979 millions d’euros, selon TTR Data, soit une baisse de 12 % tant du volume investi que du nombre d’opérations par rapport à l’exercice précédent.\n\nÀ l’échelle réglementaire mondiale, la douane américaine a confirmé que la réglementation pour les Foreign Importers of Record entrera en vigueur le 5 janvier 2027 avec une période de grâce jusqu’en mai, tandis que Microsoft a demandé officiellement au Congrès des États-Unis de rédiger une loi fédérale de sécurité pour superviser les modèles de pointe en 2027.\n\nSur le front militaire ukrainien, des analyses du Council on Foreign Relations indiquent que l’avancée territoriale russe a reculé de 75 % en 2026, gagnant 1 050 km² contre 3 900 km² en 2025.\n\nSources : Business Magazine, Dimerco, Microsoft Blog, Council on Foreign Relations\n\n## Veille stratégique\n### Opérations et marché de entreprises\nLe recul de 12 % du montant et du nombre d’opérations des fusions-acquisitions en Espagne durant 2026 place le marché à 83 979 millions d’euros, témoignant d’une moindre présence des grandes transactions corporatives en raison de la restriction des taux d’intérêt.\n\nCependant, l’appétit d’achat reste actif dans le segment des PME d’automatisation industrielle, de conseil technique et d’actifs renouvelables de taille moyenne, comme l’illustrent l’entrée d’Aurica Capital chez Axon pour 35 millions d’euros ou les acquisitions d’Abac Capital chez Ansotec et Bigmon Énergie.\n\nUne opportunité directe existe pour des mandats de conseil en achats de niche et dans la préparation douanière des entreprises espagnoles exportatrices avant l’application des règles CBP en mai 2027.\n\nSources : BBVA Research, Business Magazine, Albia IMAP, Dimerco"
+}
