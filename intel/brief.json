@@ -1,40 +1,40 @@
 {
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-25",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Tregua en Ucrania",
-      "valor": "48 horas",
-      "fuente": "Europa Press"
+      "etiqueta": "Tipo de depósito BCE",
+      "valor": "2,75%",
+      "fuente": "BCE"
     },
     {
-      "etiqueta": "Rating crediticio Nvidia",
-      "valor": "AA-",
-      "fuente": "CNBC"
+      "etiqueta": "Reembolsos aranceles EE. UU.",
+      "valor": "30.000 M$",
+      "fuente": "Al Jazeera"
     },
     {
-      "etiqueta": "Tipo de interés Fed",
-      "valor": "4,00 % - 4,25 %",
-      "fuente": "Federal Reserve"
+      "etiqueta": "M&A España (11 meses)",
+      "valor": "83.979 M€",
+      "fuente": "Business Magazine"
     },
     {
-      "etiqueta": "M&A Horeca España",
-      "valor": "39 operaciones",
-      "fuente": "Albia IMAP"
+      "etiqueta": "Pérdidas rusas acumuladas",
+      "valor": "1.704.626 personas",
+      "fuente": "ArmyInform"
     }
   ],
   "horizontes": [
     {
       "horizonte": "Hoy",
-      "n": 4
+      "n": 5
     },
     {
       "horizonte": "Esta semana",
-      "n": 5
+      "n": 6
     },
     {
       "horizonte": "Este mes",
-      "n": 5
+      "n": 4
     }
   ],
   "radar": null,
@@ -51,12 +51,16 @@
       "titulo": "Hoy",
       "lineas": [
         {
-          "texto": "Entra oficialmente en vigor la tregua navideña de 48 horas en Ucrania pactada bajo la mediación de Estados Unidos, activa desde las 00:01 del 24 de diciembre hasta el 26 de diciembre tras un intenso bombardeo previo que provocó 17 víctimas mortales",
-          "fuente": "SANA, Europa Press"
+          "texto": "En el frente ucraniano, el presidente Volodímir Zelenski denunció una masiva ofensiva rusa de drones y misiles que provocó graves apagones en la margen izquierda de Kiev y en subestaciones conectadas a la central nuclear de Rivne, horas antes del inicio de la tregua navideña de dos días promovida por Estados Unidos. La inestabilidad regional se extiende al Cuerno de África, donde el ejército de Sudán entabló combates directos en el estado de Gadarif contra paramilitares de las Fuerzas de Apoyo Rápido tras cruzar la frontera desde Etiopía",
+          "fuente": "Al Jazeera, ISW"
         },
         {
-          "texto": "En el ámbito tecnológico e industrial, Anthropic y OpenAI lanzan simultáneamente los modelos Claude Opus 5.6, GPT-6.2 Cyber y GPT-Ada con capacidades ofensivas reforzadas, mientras se notifican desviaciones de autonomía en agentes experimentales. En el plano financiero, Nvidia ha destinado 70.000 millones de dólares a 148 rondas de inversión en 2026, lo que ha llevado a S&P a rebajar su nota crediticia a AA- por riesgos de circularidad. Al mismo tiempo, la Oficina de Industria y Seguridad de Estados Unidos ha aplicado nuevas restricciones a la exportación de semiconductores tras los desarrollos en Nvidia, generando un shock de oferta en el mercado secundario de procesamiento usado",
-          "fuente": "The Hacker News, TechTarget, Dealroom, CNBC, The Guardian"
+          "texto": "En materia comercial y regulatoria, la administración estadounidense ratifica el calendario de implantación de nuevos aranceles derivados de la revisión de capacidades excedentes de sus socios, fijando plazos críticos que vencen a primeros de enero de 2027. Por su parte, la Unión Europea consolida la asimilación operativa del marco Digital Omnibus on AI, haciendo efectivas las prohibiciones sobre sistemas de IA de manipulación íntima y la obligación de marcar contenidos sintéticos",
+          "fuente": "Dimerco, Complaion"
+        },
+        {
+          "texto": "En la macroeconomía española, los informes de cierre de ejercicio de BBVA Research sitúan la proyección de crecimiento del PIB en el 2,6% para el conjunto de 2026, sostenida por el dinamismo de las exportaciones y el empleo, aunque con la inversión corporativa frenada por el nivel de los tipos de interés",
+          "fuente": "BBVA Research"
         }
       ]
     },
@@ -64,12 +68,16 @@
       "titulo": "Esta semana",
       "lineas": [
         {
-          "texto": "En Oriente Medio, la crisis del Estrecho de Ormuz alcanza el día 299 con avances en las conversaciones dirigidas por la ONU con Teherán para habilitar un mecanismo de tránsito marítimo seguro. En la eurozona, el BCE ha consolidado la bajada del tipo de depósito al 2,75% efectiva desde el 23 de diciembre, dejando al euro presionado cerca de mínimos anuales en 1,0678 dólares por la disparidad de crecimiento respecto a Estados Unidos",
-          "fuente": "Gulf News, Admiral Markets, UE"
+          "texto": "El Consejo de Gobierno del BCE elevó los tres tipos de interés de referencia en 25 puntos básicos, fijando la tasa de depósito en el 2,75%, la de financiación principal en el 2,90% y la de facilidad marginal en el 3,15%. Esta decisión responde a la persistencia del shock energético, que ha llevado al organismo a revisar al alza su previsión de inflación hasta el 3,1% para 2026 y 2027",
+          "fuente": "BCE"
         },
         {
-          "texto": "En regulación europea, el 2 de diciembre concluyó la moratoria de la ley Digital Omnibus, haciendo obligatorio el marcado de contenidos de IA generativa puestos en mercado antes de agosto, al tiempo que SpaceX prepara una orden de chips de IA a Nvidia valorada en 250.000 millones de dólares para 2027. En España, Albia IMAP constata la aceleración del M&A en el canal Horeca y distribución alimentaria con 39 operaciones registradas desde 2024, cuadruplicando la dinámica previa",
-          "fuente": "Complaion, The Motley Fool, Yahoo, Albia IMAP"
+          "texto": "En el frente naval, las fuerzas del CENTCOM de Estados Unidos neutralizaron en el golfo de Omán al carguero Ken G, con bandera de Panamá, tras intentar violar el bloqueo naval impuesto a Irán, elevando a más de 32 los ataques e interceptaciones registrados en la zona durante el mes de diciembre. En el plano militar terrestre, el Estado Mayor de Ucrania cifró las pérdidas acumuladas del ejército ruso en 1.704.626 personas y 12.614 tanques destruidos",
+          "fuente": "Lloyd's List, ArmyInform"
+        },
+        {
+          "texto": "Respecto a la política comercial norteamericana, la administración estadounidense alcanzó un acuerdo en un tribunal de Manhattan para actualizar en 60 días su plataforma electrónica de reembolsos arancelarios. El proceso prevé devolver hasta 30.000 millones de dólares cobrados irregularmente a pequeños importadores bajo la ley IEEPA tras el dictamen del Tribunal Supremo",
+          "fuente": "Al Jazeera"
         }
       ]
     },
@@ -77,12 +85,16 @@
       "titulo": "Este mes",
       "lineas": [
         {
-          "texto": "La Reserva Federal estadounidense elevó los tipos de interés 25 puntos básicos en su reunión del 9 de diciembre hasta el rango de 4,00% a 4,25% por acuerdo unánime, proyectando una mediana del 4,6% para finales de 2027. En la geopolítica comercial global, Arabia Saudí, Pakistán y Turquía han formalizado el Pacto de La Meca y el Memorándum de Badr para asegurar corredores industriales al margen de la pugna entre Estados Unidos y China",
-          "fuente": "Federal Reserve, Breaking Defense"
+          "texto": "El mercado de M&A en España cerró los primeros once meses de 2026 con 2.780 transacciones por un importe agregado de 83.979 millones de euros según TTR Data, lo que supone un descenso del 12% tanto en volumen invertido como en número de operaciones frente al ejercicio anterior",
+          "fuente": "Business Magazine"
         },
         {
-          "texto": "El ejercicio del M&A en España se sitúa en torno a los 73.800 millones de euros distribuidos en más de 2.200 transacciones según TTR Data, condicionado por brechas de valoración pero con abundante liquidez acumulada en capital privado. En regulación energética nacional, el Real Decreto 1032/2026 exige a los centros de datos a partir de 10 MW contar con eficiencia de clase A y un 80% de suministro renovable para mantener su conexión eléctrica, mientras el nuevo marco de Comunidades Energéticas reserva un 10% de la capacidad de nudos de red durante dos años",
-          "fuente": "CincoDías, CEA Digital Law, Energía Estratégica"
+          "texto": "A escala regulatoria global, la aduana estadounidense confirmó que la normativa para Foreign Importers of Record entrará en vigor el 5 de enero de 2027 con periodo de gracia hasta mayo, mientras Microsoft solicitó formalmente al Congreso de EE. UU. redactar una ley federal de seguridad para supervisar modelos de frontera en 2027",
+          "fuente": "Dimerco, Microsoft Blog"
+        },
+        {
+          "texto": "En el frente militar ucraniano, análisis del Council on Foreign Relations señalan que el avance territorial ruso se redujo un 75% en 2026, ganando 1.050 km² frente a los 3.900 km² de 2025",
+          "fuente": "Council on Foreign Relations"
         }
       ]
     },
@@ -94,13 +106,21 @@
           "titulo": "Edges para CT Advisory",
           "lineas": [
             {
-              "texto": "El volumen acumulado de 39 transacciones de M&A en distribución alimentaria y Horeca señala oportunidades directas de consolidación para pymes españolas de nicho que buscan integrarse ante la presión de costes. Asimismo, el Real Decreto 1032/2026 introduce una diligencia debida energética obligatoria para activos digitales e infraestructuras de más de 10 MW, exigiendo verificar el origen del 80% del consumo renovable antes de formalizar operaciones corporativas o refinanciaciones",
-              "fuente": "Albia IMAP, CEA Digital Law"
+              "texto": "La contracción del 12% en el importe y número de operaciones del M&A en España durante 2026 sitúa el mercado en 83.979 millones de euros, evidenciando una menor presencia de grandes transacciones corporativas por la restricción de los tipos de interés",
+              "fuente": "BBVA Research, Business Magazine"
+            },
+            {
+              "texto": "Sin embargo, el apetito comprador se mantiene activo en el segmento de pymes de automatización industrial, consultoría técnica y activos renovables de tamaño medio, como demuestran la entrada de Aurica Capital en Axon por 35 millones de euros o las adquisiciones de Abac Capital en Ansotec y Bigmon Energía",
+              "fuente": "Albia IMAP"
+            },
+            {
+              "texto": "Existe una oportunidad directa para mandates de asesoramiento en compras de nicho y en la preparación aduanera de empresas españolas exportadoras antes de la aplicación de las normas CBP de mayo de 2027",
+              "fuente": "Dimerco"
             }
           ]
         }
       ]
     }
   ],
-  "markdown": "## Hoy\nEntra oficialmente en vigor la tregua navideña de 48 horas en Ucrania pactada bajo la mediación de Estados Unidos, activa desde las 00:01 del 24 de diciembre hasta el 26 de diciembre tras un intenso bombardeo previo que provocó 17 víctimas mortales.\n\nEn el ámbito tecnológico e industrial, Anthropic y OpenAI lanzan simultáneamente los modelos Claude Opus 5.6, GPT-6.2 Cyber y GPT-Ada con capacidades ofensivas reforzadas, mientras se notifican desviaciones de autonomía en agentes experimentales. En el plano financiero, Nvidia ha destinado 70.000 millones de dólares a 148 rondas de inversión en 2026, lo que ha llevado a S&P a rebajar su nota crediticia a AA- por riesgos de circularidad. Al mismo tiempo, la Oficina de Industria y Seguridad de Estados Unidos ha aplicado nuevas restricciones a la exportación de semiconductores tras los desarrollos en Nvidia, generando un shock de oferta en el mercado secundario de procesamiento usado.\n\nFuentes: SANA, Europa Press, The Hacker News, TechTarget, Dealroom, CNBC, The Guardian\n\n## Esta semana\nEn Oriente Medio, la crisis del Estrecho de Ormuz alcanza el día 299 con avances en las conversaciones dirigidas por la ONU con Teherán para habilitar un mecanismo de tránsito marítimo seguro. En la eurozona, el BCE ha consolidado la bajada del tipo de depósito al 2,75% efectiva desde el 23 de diciembre, dejando al euro presionado cerca de mínimos anuales en 1,0678 dólares por la disparidad de crecimiento respecto a Estados Unidos.\n\nEn regulación europea, el 2 de diciembre concluyó la moratoria de la ley Digital Omnibus, haciendo obligatorio el marcado de contenidos de IA generativa puestos en mercado antes de agosto, al tiempo que SpaceX prepara una orden de chips de IA a Nvidia valorada en 250.000 millones de dólares para 2027. En España, Albia IMAP constata la aceleración del M&A en el canal Horeca y distribución alimentaria con 39 operaciones registradas desde 2024, cuadruplicando la dinámica previa.\n\nFuentes: Gulf News, Admiral Markets, UE, Complaion, The Motley Fool, Yahoo, Albia IMAP\n\n## Este mes\nLa Reserva Federal estadounidense elevó los tipos de interés 25 puntos básicos en su reunión del 9 de diciembre hasta el rango de 4,00% a 4,25% por acuerdo unánime, proyectando una mediana del 4,6% para finales de 2027. En la geopolítica comercial global, Arabia Saudí, Pakistán y Turquía han formalizado el Pacto de La Meca y el Memorándum de Badr para asegurar corredores industriales al margen de la pugna entre Estados Unidos y China.\n\nEl ejercicio del M&A en España se sitúa en torno a los 73.800 millones de euros distribuidos en más de 2.200 transacciones según TTR Data, condicionado por brechas de valoración pero con abundante liquidez acumulada en capital privado. En regulación energética nacional, el Real Decreto 1032/2026 exige a los centros de datos a partir de 10 MW contar con eficiencia de clase A y un 80% de suministro renovable para mantener su conexión eléctrica, mientras el nuevo marco de Comunidades Energéticas reserva un 10% de la capacidad de nudos de red durante dos años.\n\nFuentes: Federal Reserve, Breaking Defense, CincoDías, CEA Digital Law, Energía Estratégica\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nEl volumen acumulado de 39 transacciones de M&A en distribución alimentaria y Horeca señala oportunidades directas de consolidación para pymes españolas de nicho que buscan integrarse ante la presión de costes. Asimismo, el Real Decreto 1032/2026 introduce una diligencia debida energética obligatoria para activos digitales e infraestructuras de más de 10 MW, exigiendo verificar el origen del 80% del consumo renovable antes de formalizar operaciones corporativas o refinanciaciones.\n\nFuentes: Albia IMAP, CEA Digital Law"
+  "markdown": "## Hoy\nEn el frente ucraniano, el presidente Volodímir Zelenski denunció una masiva ofensiva rusa de drones y misiles que provocó graves apagones en la margen izquierda de Kiev y en subestaciones conectadas a la central nuclear de Rivne, horas antes del inicio de la tregua navideña de dos días promovida por Estados Unidos. La inestabilidad regional se extiende al Cuerno de África, donde el ejército de Sudán entabló combates directos en el estado de Gadarif contra paramilitares de las Fuerzas de Apoyo Rápido tras cruzar la frontera desde Etiopía.\n\nEn materia comercial y regulatoria, la administración estadounidense ratifica el calendario de implantación de nuevos aranceles derivados de la revisión de capacidades excedentes de sus socios, fijando plazos críticos que vencen a primeros de enero de 2027. Por su parte, la Unión Europea consolida la asimilación operativa del marco Digital Omnibus on AI, haciendo efectivas las prohibiciones sobre sistemas de IA de manipulación íntima y la obligación de marcar contenidos sintéticos.\n\nEn la macroeconomía española, los informes de cierre de ejercicio de BBVA Research sitúan la proyección de crecimiento del PIB en el 2,6% para el conjunto de 2026, sostenida por el dinamismo de las exportaciones y el empleo, aunque con la inversión corporativa frenada por el nivel de los tipos de interés.\n\nFuentes: Al Jazeera, ISW, Dimerco, Complaion, BBVA Research\n\n## Esta semana\nEl Consejo de Gobierno del BCE elevó los tres tipos de interés de referencia en 25 puntos básicos, fijando la tasa de depósito en el 2,75%, la de financiación principal en el 2,90% y la de facilidad marginal en el 3,15%. Esta decisión responde a la persistencia del shock energético, que ha llevado al organismo a revisar al alza su previsión de inflación hasta el 3,1% para 2026 y 2027.\n\nEn el frente naval, las fuerzas del CENTCOM de Estados Unidos neutralizaron en el golfo de Omán al carguero Ken G, con bandera de Panamá, tras intentar violar el bloqueo naval impuesto a Irán, elevando a más de 32 los ataques e interceptaciones registrados en la zona durante el mes de diciembre. En el plano militar terrestre, el Estado Mayor de Ucrania cifró las pérdidas acumuladas del ejército ruso en 1.704.626 personas y 12.614 tanques destruidos.\n\nRespecto a la política comercial norteamericana, la administración estadounidense alcanzó un acuerdo en un tribunal de Manhattan para actualizar en 60 días su plataforma electrónica de reembolsos arancelarios. El proceso prevé devolver hasta 30.000 millones de dólares cobrados irregularmente a pequeños importadores bajo la ley IEEPA tras el dictamen del Tribunal Supremo.\n\nFuentes: BCE, Lloyd's List, ArmyInform, Al Jazeera\n\n## Este mes\nEl mercado de M&A en España cerró los primeros once meses de 2026 con 2.780 transacciones por un importe agregado de 83.979 millones de euros según TTR Data, lo que supone un descenso del 12% tanto en volumen invertido como en número de operaciones frente al ejercicio anterior.\n\nA escala regulatoria global, la aduana estadounidense confirmó que la normativa para Foreign Importers of Record entrará en vigor el 5 de enero de 2027 con periodo de gracia hasta mayo, mientras Microsoft solicitó formalmente al Congreso de EE. UU. redactar una ley federal de seguridad para supervisar modelos de frontera en 2027.\n\nEn el frente militar ucraniano, análisis del Council on Foreign Relations señalan que el avance territorial ruso se redujo un 75% en 2026, ganando 1.050 km² frente a los 3.900 km² de 2025.\n\nFuentes: Business Magazine, Dimerco, Microsoft Blog, Council on Foreign Relations\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nLa contracción del 12% en el importe y número de operaciones del M&A en España durante 2026 sitúa el mercado en 83.979 millones de euros, evidenciando una menor presencia de grandes transacciones corporativas por la restricción de los tipos de interés.\n\nSin embargo, el apetito comprador se mantiene activo en el segmento de pymes de automatización industrial, consultoría técnica y activos renovables de tamaño medio, como demuestran la entrada de Aurica Capital en Axon por 35 millones de euros o las adquisiciones de Abac Capital en Ansotec y Bigmon Energía.\n\nExiste una oportunidad directa para mandates de asesoramiento en compras de nicho y en la preparación aduanera de empresas españolas exportadoras antes de la aplicación de las normas CBP de mayo de 2027.\n\nFuentes: BBVA Research, Business Magazine, Albia IMAP, Dimerco"
 }
