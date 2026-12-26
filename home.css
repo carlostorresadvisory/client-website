@@ -1225,7 +1225,9 @@ p,li,summary,dd,label,.pp-x,.pp-pie,.puente-n{text-wrap:pretty}
   .faq-sign::after{left:5px;top:0;width:1px;height:11px}
   .faq-item[open] .faq-sign::after{transform:scaleY(0)}
   .faq-a{padding:0 0 var(--e-4);max-width:none}
-  .faq-a p{max-width:62ch}
+  /* Sin tope de ancho (Carlos, 25-dic-2026: «el texto se ajusta mal al ancho»): con 62ch la respuesta
+     justificada ocupaba media pantalla con huecos entre palabras; ahora llega hasta donde llega la pregunta. */
+  .faq-a p{max-width:none}
   .faq-lead{font-family:var(--serif);font-size:var(--t-3);color:var(--ink);margin:0 0 var(--e-1)}
   .faq-a p:last-child{margin:0;font-size:var(--t-3);line-height:1.68;color:var(--ink-3)}
 
