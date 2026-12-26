@@ -1,32 +1,32 @@
 {
-  "fecha": "2026-12-25",
+  "fecha": "2026-12-26",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Tipo de depósito BCE",
-      "valor": "2,75%",
-      "fuente": "BCE"
-    },
-    {
-      "etiqueta": "Reembolsos aranceles EE. UU.",
-      "valor": "30.000 M$",
-      "fuente": "Al Jazeera"
-    },
-    {
-      "etiqueta": "M&A España (11 meses)",
-      "valor": "83.979 M€",
-      "fuente": "Business Magazine"
-    },
-    {
-      "etiqueta": "Pérdidas rusas acumuladas",
-      "valor": "1.704.626 personas",
+      "etiqueta": "Bajas rusas acumuladas",
+      "valor": "1.704.626",
       "fuente": "ArmyInform"
+    },
+    {
+      "etiqueta": "Tipo de depósito BCE",
+      "valor": "2,75 %",
+      "fuente": "Deutsche Bundesbank"
+    },
+    {
+      "etiqueta": "Inversión VC en España",
+      "valor": "7.437 M€",
+      "fuente": "Confilegal"
+    },
+    {
+      "etiqueta": "Tipo fondos Fed",
+      "valor": "4,00 % - 4,25 %",
+      "fuente": "Federal Reserve"
     }
   ],
   "horizontes": [
     {
       "horizonte": "Hoy",
-      "n": 5
+      "n": 2
     },
     {
       "horizonte": "Esta semana",
@@ -51,16 +51,12 @@
       "titulo": "Hoy",
       "lineas": [
         {
-          "texto": "En el frente ucraniano, el presidente Volodímir Zelenski denunció una masiva ofensiva rusa de drones y misiles que provocó graves apagones en la margen izquierda de Kiev y en subestaciones conectadas a la central nuclear de Rivne, horas antes del inicio de la tregua navideña de dos días promovida por Estados Unidos. La inestabilidad regional se extiende al Cuerno de África, donde el ejército de Sudán entabló combates directos en el estado de Gadarif contra paramilitares de las Fuerzas de Apoyo Rápido tras cruzar la frontera desde Etiopía",
-          "fuente": "Al Jazeera, ISW"
+          "texto": "La frágil pausa bélica en Ucrania se ha roto de forma inmediata tras expirarse el margen festivo. Rusia reanudó su ofensiva de misiles contra Kiev justo después de la medianoche del 26 de diciembre, impactando un edificio residencial e infraestructura crítica, lo que dejó al menos 11 heridos pocas horas después de finalizar el alto el fuego navideño de 48 horas denunciado previamente en el frente",
+          "fuente": "Kyiv Independent"
         },
         {
-          "texto": "En materia comercial y regulatoria, la administración estadounidense ratifica el calendario de implantación de nuevos aranceles derivados de la revisión de capacidades excedentes de sus socios, fijando plazos críticos que vencen a primeros de enero de 2027. Por su parte, la Unión Europea consolida la asimilación operativa del marco Digital Omnibus on AI, haciendo efectivas las prohibiciones sobre sistemas de IA de manipulación íntima y la obligación de marcar contenidos sintéticos",
-          "fuente": "Dimerco, Complaion"
-        },
-        {
-          "texto": "En la macroeconomía española, los informes de cierre de ejercicio de BBVA Research sitúan la proyección de crecimiento del PIB en el 2,6% para el conjunto de 2026, sostenida por el dinamismo de las exportaciones y el empleo, aunque con la inversión corporativa frenada por el nivel de los tipos de interés",
-          "fuente": "BBVA Research"
+          "texto": "En el frente del Báltico, la tensión militar entre Moscú y la Alianza Atlántica continúa escalando. Finlandia detectó el viernes 25 de diciembre una nueva violación de su espacio aéreo por un avión militar ruso sobre el golfo de Finlandia cerca de Porvoo, horas después de que Helsinki derribara un misil de crucero ruso, un evento que el secretario general de la OTAN, Mark Rutte, ha calificado formalmente como una provocación temeraria",
+          "fuente": "The Guardian"
         }
       ]
     },
@@ -68,16 +64,16 @@
       "titulo": "Esta semana",
       "lineas": [
         {
-          "texto": "El Consejo de Gobierno del BCE elevó los tres tipos de interés de referencia en 25 puntos básicos, fijando la tasa de depósito en el 2,75%, la de financiación principal en el 2,90% y la de facilidad marginal en el 3,15%. Esta decisión responde a la persistencia del shock energético, que ha llevado al organismo a revisar al alza su previsión de inflación hasta el 3,1% para 2026 y 2027",
-          "fuente": "BCE"
+          "texto": "En el plano del comercio internacional, Estados Unidos y China acordaron el 23 de diciembre prorrogar su tregua comercial por seis meses adicionales mediante el Acuerdo de Busan, anunciado por el secretario del Tesoro Scott Bessent y el Representante Comercial Jamieson Greer, congelando las tarifas reducidas con aranceles estadounidenses en el 30% y chinos en el 10% hasta el 10 de julio de 2027. En paralelo, el Congreso de EE. UU. aprobó el 21 de diciembre por unanimidad (331-0 en la Cámara de Representantes) la ley Export Controls Modernization Act of 2026, que endurece los controles a la exportación de chips avanzados de IA e incrementa las sanciones y plazos de prescripción de fraude de 5 a 10 años",
+          "fuente": "The Guardian, Manufacturing Dive"
         },
         {
-          "texto": "En el frente naval, las fuerzas del CENTCOM de Estados Unidos neutralizaron en el golfo de Omán al carguero Ken G, con bandera de Panamá, tras intentar violar el bloqueo naval impuesto a Irán, elevando a más de 32 los ataques e interceptaciones registrados en la zona durante el mes de diciembre. En el plano militar terrestre, el Estado Mayor de Ucrania cifró las pérdidas acumuladas del ejército ruso en 1.704.626 personas y 12.614 tanques destruidos",
-          "fuente": "Lloyd's List, ArmyInform"
+          "texto": "El sector de la inteligencia artificial acelera sus lanzamientos de frontera antes del cierre de ejercicio. OpenAI presentó el 11 de diciembre su modelo insignia GPT-6.3 Astra, enfocado en programación y tareas profesionales complejas con un contexto de 1,05 millones de tokens a un coste API de 8 dólares por millón de entrada y 40 dólares por millón de salida. Por su parte, Anthropic lanzó el 21 de diciembre las variantes Claude Opus 5.6 y Sonnet 5.6, diseñadas con capacidades avanzadas de ciberseguridad defensiva y ofensiva controlada",
+          "fuente": "MNB Research, LLM Stats"
         },
         {
-          "texto": "Respecto a la política comercial norteamericana, la administración estadounidense alcanzó un acuerdo en un tribunal de Manhattan para actualizar en 60 días su plataforma electrónica de reembolsos arancelarios. El proceso prevé devolver hasta 30.000 millones de dólares cobrados irregularmente a pequeños importadores bajo la ley IEEPA tras el dictamen del Tribunal Supremo",
-          "fuente": "Al Jazeera"
+          "texto": "En el ámbito monetario y militar, el Banco Central Europeo hizo efectiva el 23 de diciembre la subida de 25 puntos básicos acordada el 17 de diciembre, situando la tasa de depósito en el 2,75%, la de refinanciación en el 2,90% y la facilidad marginal en el 3,15% ante la persistencia del shock energético. Mientras tanto, el Estado Mayor de Ucrania actualizó el 25 de diciembre las pérdidas acumuladas del ejército ruso, elevando la cifra de bajas a aproximadamente 1.704.626 efectivos desde el inicio de la invasión",
+          "fuente": "Deutsche Bundesbank, ArmyInform"
         }
       ]
     },
@@ -85,16 +81,12 @@
       "titulo": "Este mes",
       "lineas": [
         {
-          "texto": "El mercado de M&A en España cerró los primeros once meses de 2026 con 2.780 transacciones por un importe agregado de 83.979 millones de euros según TTR Data, lo que supone un descenso del 12% tanto en volumen invertido como en número de operaciones frente al ejercicio anterior",
-          "fuente": "Business Magazine"
+          "texto": "En la macroeconomía estadounidense, el FOMC de la Reserva Federal aprobó el 9 de diciembre por unanimidad de 12-0 elevar el tipo de los fondos federales en 25 puntos básicos hasta el rango del 4,00% - 4,25%, motivado por la resistencia del gasto y las presiones inflacionarias. En los mercados de materias primas, análisis de cierre anual de MEES destacan la resiliencia del mercado petrolero tras el shock de suministro global iniciado a finales de febrero de 2026, consolidando el impacto del cierre de facto e interrupciones causadas por Irán en el estrecho de Ormuz durante todo el año",
+          "fuente": "Federal Reserve, MEES"
         },
         {
-          "texto": "A escala regulatoria global, la aduana estadounidense confirmó que la normativa para Foreign Importers of Record entrará en vigor el 5 de enero de 2027 con periodo de gracia hasta mayo, mientras Microsoft solicitó formalmente al Congreso de EE. UU. redactar una ley federal de seguridad para supervisar modelos de frontera en 2027",
-          "fuente": "Dimerco, Microsoft Blog"
-        },
-        {
-          "texto": "En el frente militar ucraniano, análisis del Council on Foreign Relations señalan que el avance territorial ruso se redujo un 75% en 2026, ganando 1.050 km² frente a los 3.900 km² de 2025",
-          "fuente": "Council on Foreign Relations"
+          "texto": "Respecto al mercado español, TTR Data situó el acumulado de M&A a octubre de 2026 en 2.525 operaciones por 81.328 millones de euros, liderado por el sector inmobiliario con 547 transacciones y el segmento IT con 225. En esta misma línea, la inversión en Venture Capital alcanzó 7.437 millones de euros en los primeros diez meses, lo que supone un crecimiento del 51% interanual pese a reducirse un 21% el número de operaciones hasta 443, evidenciando un aumento en el tamaño medio de los tickets",
+          "fuente": "TTR Data, Confilegal"
         }
       ]
     },
@@ -106,21 +98,13 @@
           "titulo": "Edges para CT Advisory",
           "lineas": [
             {
-              "texto": "La contracción del 12% en el importe y número de operaciones del M&A en España durante 2026 sitúa el mercado en 83.979 millones de euros, evidenciando una menor presencia de grandes transacciones corporativas por la restricción de los tipos de interés",
-              "fuente": "BBVA Research, Business Magazine"
-            },
-            {
-              "texto": "Sin embargo, el apetito comprador se mantiene activo en el segmento de pymes de automatización industrial, consultoría técnica y activos renovables de tamaño medio, como demuestran la entrada de Aurica Capital en Axon por 35 millones de euros o las adquisiciones de Abac Capital en Ansotec y Bigmon Energía",
-              "fuente": "Albia IMAP"
-            },
-            {
-              "texto": "Existe una oportunidad directa para mandates de asesoramiento en compras de nicho y en la preparación aduanera de empresas españolas exportadoras antes de la aplicación de las normas CBP de mayo de 2027",
-              "fuente": "Dimerco"
+              "texto": "Aunque el número total de transacciones de Venture Capital en España se ha reducido un 21% hasta las 443 operaciones, el volumen invertido ha aumentado un 51% superando los 7.437 millones de euros a octubre de 2026, lo que señala una concentración de capital en rondas más avanzadas y valoraciones más altas. Paralelamente, el flujo constante en el segmento transaccional de IT e inmobiliario, con 225 y 547 operaciones respectivamente sobre un total de 2.525 acuerdos corporativos, abre espacio claro de asesoramiento para boutiques financieras en la originación y estructuración de operaciones de tamaño medio en estos sectores específicos",
+              "fuente": "Confilegal, TTR Data"
             }
           ]
         }
       ]
     }
   ],
-  "markdown": "## Hoy\nEn el frente ucraniano, el presidente Volodímir Zelenski denunció una masiva ofensiva rusa de drones y misiles que provocó graves apagones en la margen izquierda de Kiev y en subestaciones conectadas a la central nuclear de Rivne, horas antes del inicio de la tregua navideña de dos días promovida por Estados Unidos. La inestabilidad regional se extiende al Cuerno de África, donde el ejército de Sudán entabló combates directos en el estado de Gadarif contra paramilitares de las Fuerzas de Apoyo Rápido tras cruzar la frontera desde Etiopía.\n\nEn materia comercial y regulatoria, la administración estadounidense ratifica el calendario de implantación de nuevos aranceles derivados de la revisión de capacidades excedentes de sus socios, fijando plazos críticos que vencen a primeros de enero de 2027. Por su parte, la Unión Europea consolida la asimilación operativa del marco Digital Omnibus on AI, haciendo efectivas las prohibiciones sobre sistemas de IA de manipulación íntima y la obligación de marcar contenidos sintéticos.\n\nEn la macroeconomía española, los informes de cierre de ejercicio de BBVA Research sitúan la proyección de crecimiento del PIB en el 2,6% para el conjunto de 2026, sostenida por el dinamismo de las exportaciones y el empleo, aunque con la inversión corporativa frenada por el nivel de los tipos de interés.\n\nFuentes: Al Jazeera, ISW, Dimerco, Complaion, BBVA Research\n\n## Esta semana\nEl Consejo de Gobierno del BCE elevó los tres tipos de interés de referencia en 25 puntos básicos, fijando la tasa de depósito en el 2,75%, la de financiación principal en el 2,90% y la de facilidad marginal en el 3,15%. Esta decisión responde a la persistencia del shock energético, que ha llevado al organismo a revisar al alza su previsión de inflación hasta el 3,1% para 2026 y 2027.\n\nEn el frente naval, las fuerzas del CENTCOM de Estados Unidos neutralizaron en el golfo de Omán al carguero Ken G, con bandera de Panamá, tras intentar violar el bloqueo naval impuesto a Irán, elevando a más de 32 los ataques e interceptaciones registrados en la zona durante el mes de diciembre. En el plano militar terrestre, el Estado Mayor de Ucrania cifró las pérdidas acumuladas del ejército ruso en 1.704.626 personas y 12.614 tanques destruidos.\n\nRespecto a la política comercial norteamericana, la administración estadounidense alcanzó un acuerdo en un tribunal de Manhattan para actualizar en 60 días su plataforma electrónica de reembolsos arancelarios. El proceso prevé devolver hasta 30.000 millones de dólares cobrados irregularmente a pequeños importadores bajo la ley IEEPA tras el dictamen del Tribunal Supremo.\n\nFuentes: BCE, Lloyd's List, ArmyInform, Al Jazeera\n\n## Este mes\nEl mercado de M&A en España cerró los primeros once meses de 2026 con 2.780 transacciones por un importe agregado de 83.979 millones de euros según TTR Data, lo que supone un descenso del 12% tanto en volumen invertido como en número de operaciones frente al ejercicio anterior.\n\nA escala regulatoria global, la aduana estadounidense confirmó que la normativa para Foreign Importers of Record entrará en vigor el 5 de enero de 2027 con periodo de gracia hasta mayo, mientras Microsoft solicitó formalmente al Congreso de EE. UU. redactar una ley federal de seguridad para supervisar modelos de frontera en 2027.\n\nEn el frente militar ucraniano, análisis del Council on Foreign Relations señalan que el avance territorial ruso se redujo un 75% en 2026, ganando 1.050 km² frente a los 3.900 km² de 2025.\n\nFuentes: Business Magazine, Dimerco, Microsoft Blog, Council on Foreign Relations\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nLa contracción del 12% en el importe y número de operaciones del M&A en España durante 2026 sitúa el mercado en 83.979 millones de euros, evidenciando una menor presencia de grandes transacciones corporativas por la restricción de los tipos de interés.\n\nSin embargo, el apetito comprador se mantiene activo en el segmento de pymes de automatización industrial, consultoría técnica y activos renovables de tamaño medio, como demuestran la entrada de Aurica Capital en Axon por 35 millones de euros o las adquisiciones de Abac Capital en Ansotec y Bigmon Energía.\n\nExiste una oportunidad directa para mandates de asesoramiento en compras de nicho y en la preparación aduanera de empresas españolas exportadoras antes de la aplicación de las normas CBP de mayo de 2027.\n\nFuentes: BBVA Research, Business Magazine, Albia IMAP, Dimerco"
+  "markdown": "## Hoy\nLa frágil pausa bélica en Ucrania se ha roto de forma inmediata tras expirarse el margen festivo. Rusia reanudó su ofensiva de misiles contra Kiev justo después de la medianoche del 26 de diciembre, impactando un edificio residencial e infraestructura crítica, lo que dejó al menos 11 heridos pocas horas después de finalizar el alto el fuego navideño de 48 horas denunciado previamente en el frente.\n\nEn el frente del Báltico, la tensión militar entre Moscú y la Alianza Atlántica continúa escalando. Finlandia detectó el viernes 25 de diciembre una nueva violación de su espacio aéreo por un avión militar ruso sobre el golfo de Finlandia cerca de Porvoo, horas después de que Helsinki derribara un misil de crucero ruso, un evento que el secretario general de la OTAN, Mark Rutte, ha calificado formalmente como una provocación temeraria.\n\nFuentes: Kyiv Independent, The Guardian\n\n## Esta semana\nEn el plano del comercio internacional, Estados Unidos y China acordaron el 23 de diciembre prorrogar su tregua comercial por seis meses adicionales mediante el Acuerdo de Busan, anunciado por el secretario del Tesoro Scott Bessent y el Representante Comercial Jamieson Greer, congelando las tarifas reducidas con aranceles estadounidenses en el 30% y chinos en el 10% hasta el 10 de julio de 2027. En paralelo, el Congreso de EE. UU. aprobó el 21 de diciembre por unanimidad (331-0 en la Cámara de Representantes) la ley Export Controls Modernization Act of 2026, que endurece los controles a la exportación de chips avanzados de IA e incrementa las sanciones y plazos de prescripción de fraude de 5 a 10 años.\n\nEl sector de la inteligencia artificial acelera sus lanzamientos de frontera antes del cierre de ejercicio. OpenAI presentó el 11 de diciembre su modelo insignia GPT-6.3 Astra, enfocado en programación y tareas profesionales complejas con un contexto de 1,05 millones de tokens a un coste API de 8 dólares por millón de entrada y 40 dólares por millón de salida. Por su parte, Anthropic lanzó el 21 de diciembre las variantes Claude Opus 5.6 y Sonnet 5.6, diseñadas con capacidades avanzadas de ciberseguridad defensiva y ofensiva controlada.\n\nEn el ámbito monetario y militar, el Banco Central Europeo hizo efectiva el 23 de diciembre la subida de 25 puntos básicos acordada el 17 de diciembre, situando la tasa de depósito en el 2,75%, la de refinanciación en el 2,90% y la facilidad marginal en el 3,15% ante la persistencia del shock energético. Mientras tanto, el Estado Mayor de Ucrania actualizó el 25 de diciembre las pérdidas acumuladas del ejército ruso, elevando la cifra de bajas a aproximadamente 1.704.626 efectivos desde el inicio de la invasión.\n\nFuentes: The Guardian, Manufacturing Dive, MNB Research, LLM Stats, Deutsche Bundesbank, ArmyInform\n\n## Este mes\nEn la macroeconomía estadounidense, el FOMC de la Reserva Federal aprobó el 9 de diciembre por unanimidad de 12-0 elevar el tipo de los fondos federales en 25 puntos básicos hasta el rango del 4,00% - 4,25%, motivado por la resistencia del gasto y las presiones inflacionarias. En los mercados de materias primas, análisis de cierre anual de MEES destacan la resiliencia del mercado petrolero tras el shock de suministro global iniciado a finales de febrero de 2026, consolidando el impacto del cierre de facto e interrupciones causadas por Irán en el estrecho de Ormuz durante todo el año.\n\nRespecto al mercado español, TTR Data situó el acumulado de M&A a octubre de 2026 en 2.525 operaciones por 81.328 millones de euros, liderado por el sector inmobiliario con 547 transacciones y el segmento IT con 225. En esta misma línea, la inversión en Venture Capital alcanzó 7.437 millones de euros en los primeros diez meses, lo que supone un crecimiento del 51% interanual pese a reducirse un 21% el número de operaciones hasta 443, evidenciando un aumento en el tamaño medio de los tickets.\n\nFuentes: Federal Reserve, MEES, TTR Data, Confilegal\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nAunque el número total de transacciones de Venture Capital en España se ha reducido un 21% hasta las 443 operaciones, el volumen invertido ha aumentado un 51% superando los 7.437 millones de euros a octubre de 2026, lo que señala una concentración de capital en rondas más avanzadas y valoraciones más altas. Paralelamente, el flujo constante en el segmento transaccional de IT e inmobiliario, con 225 y 547 operaciones respectivamente sobre un total de 2.525 acuerdos corporativos, abre espacio claro de asesoramiento para boutiques financieras en la originación y estructuración de operaciones de tamaño medio en estos sectores específicos.\n\nFuentes: Confilegal, TTR Data"
 }
