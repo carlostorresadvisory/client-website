@@ -1,62 +1,62 @@
 {
-  "fecha": "2026-12-26",
+  "fecha": "2026-12-27",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Russian accumulated losses",
-      "valor": "1,704,626",
+      "etiqueta": "Cumulative Russian losses",
+      "valor": "1,705,641",
       "fuente": "ArmyInform"
     },
     {
-      "etiqueta": "ECB deposit rate",
-      "valor": "2.75%",
-      "fuente": "Deutsche Bundesbank"
-    },
-    {
-      "etiqueta": "VC investment in Spain",
-      "valor": "€7,437M",
-      "fuente": "Confilegal"
-    },
-    {
-      "etiqueta": "Fed funds rate",
-      "valor": "4.00% - 4.25%",
+      "etiqueta": "Fed interest rate",
+      "valor": "4.00%-4.25%",
       "fuente": "Federal Reserve"
+    },
+    {
+      "etiqueta": "Spain GDP growth 2026",
+      "valor": "2.6%",
+      "fuente": "BBVA Research"
+    },
+    {
+      "etiqueta": "Axon consulting valuation",
+      "valor": "€35M",
+      "fuente": "Albia IMAP"
     }
   ],
   "horizontes": [
     {
       "horizonte": "Today",
-      "n": 2
+      "n": 3
     },
     {
       "horizonte": "This week",
-      "n": 6
+      "n": 8
     },
     {
       "horizonte": "This month",
-      "n": 4
+      "n": 7
     }
   ],
   "radar": null,
   "elaboracion": {
     "investigacion": "Gemini",
     "redaccion": [
-      "Gemini"
+      "GLM"
     ],
     "revision": null,
-    "texto": "Research: Gemini · Writing: Gemini"
+    "texto": "Research: Gemini · Writing: GLM"
   },
   "secciones": [
     {
       "titulo": "Today",
       "lineas": [
         {
-          "texto": "The fragile truce in Ukraine broke immediately after the holiday window expired. Russia resumed its missile offensive on Kyiv just after midnight on December 26, hitting a residential building and critical infrastructure, leaving at least 11 wounded hours after the previously reported 48-hour Christmas truce ended on the front line",
-          "fuente": "Kyiv Independent"
+          "texto": "Military tension in the Middle East again paralyzed critical infrastructure in Lebanon. Civil aviation authorities suspended operations at Beirut Rafic Hariri International Airport for six hours on December 27 due to road blockades and protests by Hezbollah supporters. The measure coincides with the announcement by the Israel Defense Forces of the elimination of Hezbollah chief of staff Bilal Abu Issa in a selective airstrike near the Lebanese capital",
+          "fuente": "Gulf News"
         },
         {
-          "texto": "In the Baltic front, military tension between Moscow and the Atlantic Alliance keeps escalating. Finland detected on Friday, December 25, a new violation of its airspace by a Russian military plane over the Gulf of Finland near Porvoo, hours after Helsinki shot down a Russian cruise missile, an event that NATO Secretary General Mark Rutte has formally labeled as a reckless provocation",
-          "fuente": "The Guardian"
+          "texto": "In financial markets, the impact of regulatory tightening on technology continues to hit share prices. Sector analysts say the accumulated decline of nearly 30% in the PHLX Semiconductor index during the last half reflects pressure on the sector after approval in the U.S. of new export restrictions on advanced chips to China",
+          "fuente": "Nasdaq"
         }
       ]
     },
@@ -64,16 +64,16 @@
       "titulo": "This week",
       "lineas": [
         {
-          "texto": "In international trade, the United States and China agreed on December 23 to extend their trade truce for six additional months under the Busan Agreement, announced by Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer, freezing reduced rates with U.S. tariffs at 30% and Chinese tariffs at 10% until July 10, 2027. In parallel, the U.S. Congress approved on December 21 unanimously (331-0 in the House of Representatives) the Export Controls Modernization Act of 2026, which tightens export controls on advanced AI chips and increases fraud sanctions and statute of limitations from 5 to 10 years",
-          "fuente": "The Guardian, Manufacturing Dive"
+          "texto": "On the Ukrainian front, the attrition of the Russian army maintains its escalation pace. The General Staff of the Ukrainian Armed Forces raised the total of accumulated Russian military casualties to 1,705,641 after registering a daily increase of 1,015 personnel. In parallel, violence in Yemen left at least 7 dead and 60 injured from a drone attack attributed to the Houthis against a displaced persons school in the city of Taiz",
+          "fuente": "ArmyInform, The Guardian"
         },
         {
-          "texto": "The artificial intelligence sector accelerates its frontier launches before the fiscal year close. OpenAI presented on December 11 its flagship model GPT-6.3 Astra, focused on programming and complex professional tasks with a context of 1.05 million tokens at an API cost of $8 per million input tokens and $40 per million output tokens. In turn, Anthropic launched on December 21 the Claude Opus 5.6 and Sonnet 5.6 variants, designed with advanced offensive and controlled defensive cybersecurity capabilities",
-          "fuente": "MNB Research, LLM Stats"
+          "texto": "In U.S. regulatory and monetary matters, the legal and banking framework hardens its stance. The U.S. Congress approved on December 21 the Export Controls Modernization Act, which requires traceability and mandatory physical location of exported advanced chips. For its part, EY-Parthenon projects two additional rate hikes of 25 basis points each by the Federal Reserve in January and March 2027, which would put the federal funds rate between 4.50% and 4.75%",
+          "fuente": "DatacentersX, ANI News"
         },
         {
-          "texto": "In monetary and military matters, the European Central Bank made effective on December 23 the 25-basis-point increase agreed on December 17, setting the deposit rate at 2.75%, the refinancing rate at 2.90%, and the marginal lending facility at 3.15% amid the persistence of the energy shock. Meanwhile, the General Staff of Ukraine updated on December 25 the accumulated losses of the Russian army, raising casualty figures to approximately 1,704,626 troops since the start of the invasion",
-          "fuente": "Deutsche Bundesbank, ArmyInform"
+          "texto": "The M&A and private equity market in Spain closed the third week of December with significant transaction volume in industrial services and consulting. Abac Capital acquired majority stakes in ANSOTEC and BIGMON ENERGÍA to create an integrated industrial services platform, while Trilantic Europe took a 60% stake in Nordés Ancín. Also, Aurica Capital closed the purchase of 70% of the consulting division of Axon Partners Group at a valuation of €35 million plus €5 million in conditional earn-out, and Rovensa agreed to sell its crop protection business in southern Europe to JT Crop Limited",
+          "fuente": "Albia IMAP"
         }
       ]
     },
@@ -81,12 +81,16 @@
       "titulo": "This month",
       "lineas": [
         {
-          "texto": "In U.S. macroeconomics, the FOMC of the Federal Reserve approved on December 9 unanimously 12-0 to raise the federal funds rate by 25 basis points to the range of 4.00% - 4.25%, driven by spending resilience and inflationary pressures. In commodity markets, MEES year-end analysis highlights oil market resilience after the global supply shock that began in late February 2026, consolidating the impact of the de facto closure and interruptions caused by Iran in the Strait of Hormuz throughout the year",
-          "fuente": "Federal Reserve, MEES"
+          "texto": "The Federal Reserve of the U.S. ratified its restrictive bias with the hike approved by the FOMC on December 9, setting rates in the 4.00%-4.25% range and projecting the median of the dot plot at 4.6% for year-end 2027. In parallel, the European Central Bank agreed to remove the requirement to link collateral eligibility with the CSRD sustainability directive following the European simplification package, while presenting the design of its new \"Rivers and Birds\" banknote series planned for the next decade",
+          "fuente": "Federal Reserve, European Central Bank"
         },
         {
-          "texto": "Regarding the Spanish market, TTR Data placed the M&A cumulative through October 2026 at 2,525 transactions for €81,328 million, led by the real estate sector with 547 transactions and the IT segment with 225. Along the same lines, Venture Capital investment reached €7,437 million in the first ten months, representing 51% year-over-year growth despite a 21% decrease in the number of transactions to 443, evidencing an increase in average ticket size",
-          "fuente": "TTR Data, Confilegal"
+          "texto": "The deployment of AI infrastructure and models recorded relevant milestones with year-end presentations. OpenAI launched on December 11 its GPT-6.3 Astra model with a context window of over one million tokens, while Nvidia and SpaceX announced the Nvidia Space Computing platform and the Kyber Galaxy AI network to process satellite data in orbit using Vera Rubin acceleration",
+          "fuente": "OpenAI, Nvidia Newsroom"
+        },
+        {
+          "texto": "Macroeconomic prospects for Spain show a medium-term moderation path. BBVA Research places GDP growth at 2.6% for 2026, projecting a slowdown to 2.2% in 2027 and 2.0% in 2028 due to credit costs and the gradual withdrawal of Next Generation funds. In M&A, firms such as Ashurst and Cuatrecasas confirm the consolidation of a fragmented market with fewer total operations but concentrated in strategic transactions and in the lower mid-market segment",
+          "fuente": "BBVA Research, Ashurst Perkins Coie"
         }
       ]
     },
@@ -98,13 +102,13 @@
           "titulo": "Edges for CT Advisory",
           "lineas": [
             {
-              "texto": "Although total Venture Capital transactions in Spain have decreased 21% to 443 deals, invested volume has increased 51% surpassing €7,437 million through October 2026, indicating a concentration of capital in later-stage rounds and higher valuations. Parallelly, steady flow in the IT and real estate transactional segment, with 225 and 547 transactions respectively out of a total of 2,525 corporate agreements, opens clear advisory space for boutique financial firms in origination and structuring of mid-sized deals in these specific sectors",
-              "fuente": "Confilegal, TTR Data"
+              "texto": "The accumulation of liquidity in the Spanish mid-market is translating into acquisitions of majority stakes in industrial automation and energy efficiency firms by managers such as Abac Capital and Trilantic Europe. For a corporate finance boutique, fund interest in companies in the segment of €0.5 million to €10 million in revenue opens concrete mandate opportunities for the sale of family-owned niche technical companies and specialized installations",
+              "fuente": "Albia IMAP, Ashurst Perkins Coie"
             }
           ]
         }
       ]
     }
   ],
-  "markdown": "## Today\nThe fragile truce in Ukraine broke immediately after the holiday window expired. Russia resumed its missile offensive on Kyiv just after midnight on December 26, hitting a residential building and critical infrastructure, leaving at least 11 wounded hours after the previously reported 48-hour Christmas truce ended on the front line.\n\nIn the Baltic front, military tension between Moscow and the Atlantic Alliance keeps escalating. Finland detected on Friday, December 25, a new violation of its airspace by a Russian military plane over the Gulf of Finland near Porvoo, hours after Helsinki shot down a Russian cruise missile, an event that NATO Secretary General Mark Rutte has formally labeled as a reckless provocation.\n\nSources: Kyiv Independent, The Guardian\n\n## This week\nIn international trade, the United States and China agreed on December 23 to extend their trade truce for six additional months under the Busan Agreement, announced by Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer, freezing reduced rates with U.S. tariffs at 30% and Chinese tariffs at 10% until July 10, 2027. In parallel, the U.S. Congress approved on December 21 unanimously (331-0 in the House of Representatives) the Export Controls Modernization Act of 2026, which tightens export controls on advanced AI chips and increases fraud sanctions and statute of limitations from 5 to 10 years.\n\nThe artificial intelligence sector accelerates its frontier launches before the fiscal year close. OpenAI presented on December 11 its flagship model GPT-6.3 Astra, focused on programming and complex professional tasks with a context of 1.05 million tokens at an API cost of $8 per million input tokens and $40 per million output tokens. In turn, Anthropic launched on December 21 the Claude Opus 5.6 and Sonnet 5.6 variants, designed with advanced offensive and controlled defensive cybersecurity capabilities.\n\nIn monetary and military matters, the European Central Bank made effective on December 23 the 25-basis-point increase agreed on December 17, setting the deposit rate at 2.75%, the refinancing rate at 2.90%, and the marginal lending facility at 3.15% amid the persistence of the energy shock. Meanwhile, the General Staff of Ukraine updated on December 25 the accumulated losses of the Russian army, raising casualty figures to approximately 1,704,626 troops since the start of the invasion.\n\nSources: The Guardian, Manufacturing Dive, MNB Research, LLM Stats, Deutsche Bundesbank, ArmyInform\n\n## This month\nIn U.S. macroeconomics, the FOMC of the Federal Reserve approved on December 9 unanimously 12-0 to raise the federal funds rate by 25 basis points to the range of 4.00% - 4.25%, driven by spending resilience and inflationary pressures. In commodity markets, MEES year-end analysis highlights oil market resilience after the global supply shock that began in late February 2026, consolidating the impact of the de facto closure and interruptions caused by Iran in the Strait of Hormuz throughout the year.\n\nRegarding the Spanish market, TTR Data placed the M&A cumulative through October 2026 at 2,525 transactions for €81,328 million, led by the real estate sector with 547 transactions and the IT segment with 225. Along the same lines, Venture Capital investment reached €7,437 million in the first ten months, representing 51% year-over-year growth despite a 21% decrease in the number of transactions to 443, evidencing an increase in average ticket size.\n\nSources: Federal Reserve, MEES, TTR Data, Confilegal\n\n## Strategic radar\n### Company operations and market\nAlthough total Venture Capital transactions in Spain have decreased 21% to 443 deals, invested volume has increased 51% surpassing €7,437 million through October 2026, indicating a concentration of capital in later-stage rounds and higher valuations. Parallelly, steady flow in the IT and real estate transactional segment, with 225 and 547 transactions respectively out of a total of 2,525 corporate agreements, opens clear advisory space for boutique financial firms in origination and structuring of mid-sized deals in these specific sectors.\n\nSources: Confilegal, TTR Data"
+  "markdown": "## Today\nMilitary tension in the Middle East again paralyzed critical infrastructure in Lebanon. Civil aviation authorities suspended operations at Beirut Rafic Hariri International Airport for six hours on December 27 due to road blockades and protests by Hezbollah supporters. The measure coincides with the announcement by the Israel Defense Forces of the elimination of Hezbollah chief of staff Bilal Abu Issa in a selective airstrike near the Lebanese capital.\n\nIn financial markets, the impact of regulatory tightening on technology continues to hit share prices. Sector analysts say the accumulated decline of nearly 30% in the PHLX Semiconductor index during the last half reflects pressure on the sector after approval in the U.S. of new export restrictions on advanced chips to China.\n\nSources: Gulf News, Nasdaq\n\n## This week\nOn the Ukrainian front, the attrition of the Russian army maintains its escalation pace. The General Staff of the Ukrainian Armed Forces raised the total of accumulated Russian military casualties to 1,705,641 after registering a daily increase of 1,015 personnel. In parallel, violence in Yemen left at least 7 dead and 60 injured from a drone attack attributed to the Houthis against a displaced persons school in the city of Taiz.\n\nIn U.S. regulatory and monetary matters, the legal and banking framework hardens its stance. The U.S. Congress approved on December 21 the Export Controls Modernization Act, which requires traceability and mandatory physical location of exported advanced chips. For its part, EY-Parthenon projects two additional rate hikes of 25 basis points each by the Federal Reserve in January and March 2027, which would put the federal funds rate between 4.50% and 4.75%.\n\nThe M&A and private equity market in Spain closed the third week of December with significant transaction volume in industrial services and consulting. Abac Capital acquired majority stakes in ANSOTEC and BIGMON ENERGÍA to create an integrated industrial services platform, while Trilantic Europe took a 60% stake in Nordés Ancín. Also, Aurica Capital closed the purchase of 70% of the consulting division of Axon Partners Group at a valuation of €35 million plus €5 million in conditional earn-out, and Rovensa agreed to sell its crop protection business in southern Europe to JT Crop Limited.\n\nSources: ArmyInform, The Guardian, DatacentersX, ANI News, Albia IMAP\n\n## This month\nThe Federal Reserve of the U.S. ratified its restrictive bias with the hike approved by the FOMC on December 9, setting rates in the 4.00%-4.25% range and projecting the median of the dot plot at 4.6% for year-end 2027. In parallel, the European Central Bank agreed to remove the requirement to link collateral eligibility with the CSRD sustainability directive following the European simplification package, while presenting the design of its new \"Rivers and Birds\" banknote series planned for the next decade.\n\nThe deployment of AI infrastructure and models recorded relevant milestones with year-end presentations. OpenAI launched on December 11 its GPT-6.3 Astra model with a context window of over one million tokens, while Nvidia and SpaceX announced the Nvidia Space Computing platform and the Kyber Galaxy AI network to process satellite data in orbit using Vera Rubin acceleration.\n\nMacroeconomic prospects for Spain show a medium-term moderation path. BBVA Research places GDP growth at 2.6% for 2026, projecting a slowdown to 2.2% in 2027 and 2.0% in 2028 due to credit costs and the gradual withdrawal of Next Generation funds. In M&A, firms such as Ashurst and Cuatrecasas confirm the consolidation of a fragmented market with fewer total operations but concentrated in strategic transactions and in the lower mid-market segment.\n\nSources: Federal Reserve, European Central Bank, OpenAI, Nvidia Newsroom, BBVA Research, Ashurst Perkins Coie\n\n## Strategic radar\n### Company operations and market\nThe accumulation of liquidity in the Spanish mid-market is translating into acquisitions of majority stakes in industrial automation and energy efficiency firms by managers such as Abac Capital and Trilantic Europe. For a corporate finance boutique, fund interest in companies in the segment of €0.5 million to €10 million in revenue opens concrete mandate opportunities for the sale of family-owned niche technical companies and specialized installations.\n\nSources: Albia IMAP, Ashurst Perkins Coie"
 }
