@@ -347,3 +347,40 @@
 .it-desglose li{display:flex;justify-content:space-between;gap:var(--e-3);padding:var(--e-1) 0;border-bottom:1px solid var(--line);font-size:var(--t-1);color:var(--ink-3)}
 .it-desglose li b{display:inline;font-family:var(--sans);font-size:var(--t-1);color:var(--ink-2);margin:0;font-variant-numeric:tabular-nums}
 #res-desglose p{color:var(--ink-3);font-size:var(--t-1);line-height:1.6;margin:var(--e-2) 0 0}
+
+/* — Guías prácticas de la Biblioteca (sitio/biblioteca/*.html): pasos, qué comprobar, error frecuente, tabla, lista y cierre — */
+.guia-texto .gp-pasos{list-style:none;margin:var(--e-4) 0 var(--e-5);padding:0;display:grid;gap:var(--e-5)}
+.guia-texto .gp-paso{display:grid;grid-template-columns:2.4rem minmax(0,1fr);gap:var(--e-3);padding-top:var(--e-4);border-top:1px solid var(--line);margin:0}
+.guia-texto .gp-n{width:2.2rem;height:2.2rem;border-radius:50%;border:1px solid var(--accent);color:var(--accent);display:grid;place-items:center;font-family:var(--serif);font-size:var(--t-4)}
+.guia-texto .gp-h{font-family:var(--serif);font-weight:400;font-size:var(--t-f1);line-height:1.25;color:var(--ink);margin:.2rem 0 var(--e-2);text-wrap:balance}
+.guia-texto .gp-paso p,.guia-texto .gp-ul{font-size:var(--t-3);line-height:1.65;margin:0 0 var(--e-2)}
+.guia-texto .gp-ul{padding-left:var(--e-4)}
+.guia-texto .gp-paso b{color:var(--ink);font-weight:500}
+.guia-texto .gp-mire,.guia-texto .gp-error{font-size:var(--t-2);padding:var(--e-1) var(--e-3);border-left:2px solid var(--accent)}
+.guia-texto .gp-error{border-left-color:var(--c-oro)}
+.guia-texto .gp-mire b,.guia-texto .gp-error b{display:block;font-size:var(--t-0);font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:var(--e-0)}
+.guia-texto .gp-error b{color:var(--c-oro)}
+.guia-texto .gp-tabla-wrap{overflow-x:auto;margin:var(--e-3) 0}
+.guia-texto .gp-tabla{width:100%;border-collapse:collapse;font-size:var(--t-2)}
+.guia-texto .gp-tabla th,.guia-texto .gp-tabla td{text-align:left;padding:var(--e-1) var(--e-2);border-bottom:1px solid var(--line);color:var(--ink-2);vertical-align:top}
+.guia-texto .gp-tabla th{color:var(--ink);font-weight:500}
+.guia-texto .gp-lista{margin:var(--e-5) 0 0;padding:var(--e-3) var(--e-4);border:1px solid var(--line);border-radius:4px}
+.guia-texto .gp-lista p{margin:0 0 var(--e-1);color:var(--ink)}
+.guia-texto .gp-lista ul{list-style:none;margin:0;padding:0;display:grid;gap:var(--e-1);color:var(--ink-2);font-size:var(--t-2)}
+.guia-texto .gp-lista li{margin:0}
+.guia-texto .gp-lista li::before{content:"☐ " / "";color:var(--accent)}
+.guia-texto .gp-cierre{margin-top:var(--e-5)}
+.guia-texto .gp-cierre p{margin:0 0 var(--e-3)}
+.guia-texto a.btn{color:var(--sobre-accent);border-bottom:0}
+.guia-texto .mq-kid{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--e-4);margin-top:var(--e-3)}
+.guia-texto .mq-doc-cab{font-size:var(--t-0);letter-spacing:.12em;color:var(--c-oro);margin:0 0 var(--e-2)}
+.guia-texto .mq-dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--e-1) var(--e-3);margin:var(--e-3) 0 0}
+.guia-texto .mq-dl dt{color:var(--ink-3);font-size:var(--t-2);display:flex;gap:var(--e-1);align-items:baseline}
+.guia-texto .mq-dl dd{margin:0;color:var(--ink)}
+.guia-texto .mq-n{display:inline-grid;place-items:center;width:1.3rem;height:1.3rem;border-radius:50%;border:1px solid var(--accent);color:var(--accent);font-size:var(--t-0);flex:0 0 auto}
+.guia-texto .mq-sri{display:inline-flex;gap:var(--e-0)}
+.guia-texto .mq-sri i{font-style:normal;width:1.5rem;height:1.5rem;display:inline-grid;place-items:center;border:1px solid var(--line);font-size:var(--t-1);color:var(--ink-3)}
+.guia-texto .mq-sri i.on{background:var(--accent);color:var(--sobre-accent);border-color:var(--accent)}
+.guia-texto .mq-notas{margin:0;padding-left:var(--e-4);display:grid;gap:var(--e-2);font-size:var(--t-3)}
+.guia-texto .mq-notas b{color:var(--ink)}
+@media (max-width:560px){.guia-texto .gp-paso{grid-template-columns:1fr}.guia-texto .gp-n{width:1.9rem;height:1.9rem}}
