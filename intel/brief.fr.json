@@ -1,62 +1,62 @@
 {
-  "fecha": "2026-12-27",
+  "fecha": "2026-12-28",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Pertes russes cumulées",
-      "valor": "1 705 641",
+      "etiqueta": "Pertes cumulées Russie",
+      "valor": "1 705 641 soldats",
       "fuente": "ArmyInform"
     },
     {
-      "etiqueta": "Taux d'intérêt de la Fed",
-      "valor": "4,00 % - 4,25 %",
-      "fuente": "Federal Reserve"
+      "etiqueta": "Taux Fed (fourchette)",
+      "valor": "4,00 %-4,25 %",
+      "fuente": "Central Banking"
     },
     {
-      "etiqueta": "Croissance PIB Espagne 2026",
-      "valor": "2,6 %",
-      "fuente": "BBVA Research"
+      "etiqueta": "Facilité de dépôt BCE",
+      "valor": "2,75 %",
+      "fuente": "Rankia"
     },
     {
-      "etiqueta": "Valorisation du cabinet Axon",
-      "valor": "35 M€",
-      "fuente": "Albia IMAP"
+      "etiqueta": "Multiple EBITDA PME",
+      "valor": "4x à 7x",
+      "fuente": "Diariocrítico.com"
     }
   ],
   "horizontes": [
     {
-      "horizonte": "Aujourd'hui",
+      "horizonte": "Aujourd’hui",
       "n": 3
     },
     {
       "horizonte": "Cette semaine",
-      "n": 8
+      "n": 4
     },
     {
       "horizonte": "Ce mois-ci",
-      "n": 7
+      "n": 4
     }
   ],
   "radar": null,
   "elaboracion": {
     "investigacion": "Gemini",
     "redaccion": [
-      "GLM"
+      "Gemini"
     ],
     "revision": null,
-    "texto": "Recherche : Gemini · Rédaction : GLM"
+    "texto": "Recherche : Gemini · Rédaction : Gemini"
   },
   "secciones": [
     {
-      "titulo": "Aujourd'hui",
+      "titulo": "Aujourd’hui",
       "lineas": [
         {
-          "texto": "La tension militaire au Moyen-Orient paralyse de nouveau les infrastructures critiques au Liban. Les autorités de l'aviation civile ont suspendu les opérations à l'aéroport international Rafic Hariri de Beyrouth pendant six heures ce 27 décembre en raison de blocages routiers et de manifestations de partisans du Hezbollah. Cette mesure coïncide avec l'annonce des Forces de défense israéliennes sur l'élimination du chef d'état-major du Hezbollah, Bilal Abu Issa, lors d'une frappe aérienne ciblée près de la capitale libanaise",
-          "fuente": "Gulf News"
+          "texto": "Les opérations avec armement lourd renforcent l’autonomie de l’armée ukrainienne après avoir mené une attaque directe dans la région russe de Briansk le 27 décembre, par le premier usage de son missile balistique de fabrication nationale FP-7, développé par la société Fire Point avec 200 km de portée et coordonné avec les projectiles Neptune et FP-5. Au Proche-Orient, la tension persiste avec la fermeture ininterrompue du détroit d’Ormuz, après trois puissantes explosions le 28 décembre dans le quartier de Madi au sud de Beyrouth, que la milice du Hezbollah a attribuées à une réaction chimique dans une usine de chaussures",
+          "fuente": "CNN en Español, El Periódico"
         },
         {
-          "texto": "Sur les marchés financiers, l'impact du durcissement réglementaire sur la technologie continue de peser sur les cotes. Les analystes du secteur indiquent que la chute cumulative de près de 30 % de l'indice PHLX Semiconductor au cours du dernier semestre reflète la pression sur le secteur après l'approbation aux États-Unis de nouvelles restrictions à l'exportation de puces avancées vers la Chine",
-          "fuente": "Nasdaq"
+          "texto": "La divergence monétaire entre les deux principaux blocs économiques marquera la politique de taux durant l’exercice 2027. Les analyses de marché projettent que la Réserve fédérale américaine maintiendra un biais restrictif plus agressif par trois hausses de taux supplémentaires, face à un seul relèvement prévu par la Banque centrale européenne qui coïncidera avec l’arrivée de Pablo Hernández de Cos à la présidence en mars",
+          "fuente": "elEconomista.es"
         }
       ]
     },
@@ -64,16 +64,16 @@
       "titulo": "Cette semaine",
       "lineas": [
         {
-          "texto": "Sur le front ukrainien, l'érosion de l'armée russe se poursuit à un rythme croissant. L'état-major des forces armées ukrainiennes a porté à 1 705 641 le total des pertes cumulées du personnel militaire russe après avoir enregistré une augmentation quotidienne de 1 015 effectifs. Parallèlement, la violence au Yémen a fait au moins 7 morts et 60 blessés lors d'une attaque de drones attribuée aux Houthis contre une école de déplacés dans la ville de Taëz",
-          "fuente": "ArmyInform, The Guardian"
+          "texto": "Les initiatives de trêve dans le conflit d’Europe de l’Est subissent un effondrement opérationnel immédiat. Les forces armées russes ont repris les frappes de missiles balistiques sur Kiev entre le 25 et le 26 décembre, à peine une heure après la fin de la première trêve de Noël de 48 heures coordonnée par les États-Unis, après quoi le gouvernement de Moscou a rejeté l’extension demandée par le président Zelensky",
+          "fuente": "LaSexta"
         },
         {
-          "texto": "Sur le plan réglementaire et monétaire américain, le cadre juridique et bancaire durcit sa position. Le Congrès des États-Unis a adopté le 21 décembre l'Export Controls Modernization Act, qui impose la traçabilité et la localisation physique obligatoire des puces avancées exportées. Par ailleurs, le cabinet EY-Parthenon prévoit deux hausses supplémentaires de taux de 25 points de base de la part de la Réserve fédérale en janvier et mars 2027, ce qui situerait le taux des fonds fédéraux entre 4,50 % et 4,75 %",
-          "fuente": "DatacentersX, ANI News"
+          "texto": "Le développement et le déploiement de modèles d’intelligence artificielle clôturent l’année avec un rythme de lancements sans précédent dans l’industrie. Les sociétés OpenAI et Anthropic ont atteint un catalogue conjoint de 73 modèles et variantes en 2026, avec la sortie de GPT-6.3 Astra le 11 décembre, tandis que la publication du guide d’optimisation de prompts pour Claude Opus 5.6 le 21 décembre a fixé des variations de coûts opérationnels dans la rédaction de rapports et contrats de 33 % à la baisse à 40 % à la hausse",
+          "fuente": "Vozpópuli, Origami"
         },
         {
-          "texto": "Le marché des fusions-acquisitions et du capital-investissement en Espagne a clôturé la troisième semaine de décembre avec un volume de transactions important dans les services industriels et le conseil. Abac Capital a acquis des participations majoritaires dans ANSOTEC et BIGMON ENERGÍA pour créer une plateforme intégrée de services industriels, tandis que Trilantic Europe a pris 60 % dans Nordés Ancín. De son côté, Aurica Capital a finalisé l'achat de 70 % de la division de conseil d'Axon Partners Group sur une valorisation de 35 millions d'euros plus 5 millions d'euros de earn-out conditionnel, et Rovensa a accepté la vente de son activité de protection des cultures en Europe du Sud à JT Crop Limited",
-          "fuente": "Albia IMAP"
+          "texto": "La demande de formation technique en finance d’entreprise augmente face aux exigences de structuration du middle market espagnol. TECH Global University a lancé le 23 décembre l’appel à candidatures de son programme spécialisé en cession et acquisition d’entreprises, valorisation et opérations de conseil",
+          "fuente": "TECH Global University"
         }
       ]
     },
@@ -81,16 +81,16 @@
       "titulo": "Ce mois-ci",
       "lineas": [
         {
-          "texto": "La Réserve fédérale des États-Unis a confirmé son biais restrictif avec la hausse approuvée par le FOMC le 9 décembre, fixant les taux dans la fourchette 4,00 %-4,25 % et projetant la médiane du dot plot à 4,6 % pour la fin de 2027. En parallèle, la Banque centrale européenne a accepté de supprimer l'exigence de lier l'éligibilité des garanties à la directive CSRD en matière de durabilité après le paquet européen de simplification, tout en présentant le design de sa nouvelle série de billets « Rivières et oiseaux » prévue pour la prochaine décennie",
-          "fuente": "Federal Reserve, European Central Bank"
+          "texto": "Les politiques monétaires internationales ont clôturé l’exercice 2026 par un durcissement coordonné sous l’effet des pressions inflationnistes. La Banque centrale européenne a appliqué le 23 décembre des hausses de 25 points de base, portant le taux de facilité de dépôt à 2,75 %, les opérations principales de financement à 2,90 % et la facilité marginale à 3,15 %, après avoir relevé sa prévision d’inflation moyenne pour 2027 à 3,1 % en raison du choc énergétique au Proche-Orient. Dans la même lignée, la Réserve fédérale des États-Unis a augmenté ses taux de 25 points de base jusqu’à la fourchette de 4,00 %-4,25 %, soutenue par une lecture du PCE sous-jacent de 3,26 % et une révision du taux de croissance du PIB à 2,9 %",
+          "fuente": "Rankia, Central Banking"
         },
         {
-          "texto": "Le déploiement d'infrastructures et de modèles d'IA a enregistré des étapes importantes avec les présentations de fin d'année. OpenAI a lancé le 11 décembre son modèle GPT-6.3 Astra avec une fenêtre de contexte supérieure au million de tokens, tandis que Nvidia et SpaceX ont annoncé la plateforme Nvidia Space Computing et le réseau Kyber Galaxy AI pour traiter les données satellitaires en orbite par accélération Vera Rubin",
-          "fuente": "OpenAI, Nvidia Newsroom"
+          "texto": "Le secteur de l’intelligence artificielle d’entreprise a basculé début décembre vers le déploiement massif d’architectures à poids ouverts pour environnements de données sécurisés, accéléré par les lancements simultanés de solutions d’entreprise telles qu’Amazon Ergo, Google DeepMind CellGemma, NVIDIA Nemotron 4, Mistral Clipstral et IBM Granite Docling V2",
+          "fuente": "Be Fun"
         },
         {
-          "texto": "Les perspectives macroéconomiques pour l'Espagne montrent une trajectoire de modération à moyen terme. BBVA Research table sur une croissance du PIB de 2,6 % pour 2026, avec un ralentissement à 2,2 % en 2027 et à 2,0 % en 2028 en raison du coût du crédit et du retrait progressif des fonds Next Generation. Dans les fusions-acquisitions, des cabinets comme Ashurst et Cuatrecasas confirment la consolidation d'un marché atomisé avec un nombre total d'opérations moindre mais concentré sur des transactions stratégiques et le segment du lower mid-market",
-          "fuente": "BBVA Research, Ashurst Perkins Coie"
+          "texto": "Les standards de valorisation dans le lower mid-market espagnol affichent une forte exigence d’épuration comptable. Les transactions de PME au quatrième trimestre 2026 reflètent des ajustements de 15 % à 30 % sur l’EBITDA comptable pour obtenir le chiffre normalisé, appliquant sur ce dernier des multiples de 4x à 7x pour les entreprises de services B2B récurrents et de 6x à 10x pour les sociétés de logiciels et modèles SaaS",
+          "fuente": "Diariocrítico.com"
         }
       ]
     },
@@ -102,13 +102,13 @@
           "titulo": "Leviers pour CT Advisory",
           "lineas": [
             {
-              "texto": "L'accumulation de liquidités sur le mid-market espagnol se traduit par des acquisitions de participations majoritaires dans des entreprises industrielles d'automatisation et d'efficacité énergétique par des gestionnaires comme Abac Capital et Trilantic Europe. Pour une boutique de finance d'entreprise, l'intérêt des fonds pour les entreprises du segment de 0,5 à 10 millions d'euros de chiffre d'affaires ouvre des opportunités concrètes de mandat dans la vente de sociétés familiales de niche technique et d'installations spécialisées",
-              "fuente": "Albia IMAP, Ashurst Perkins Coie"
+              "texto": "Les données de transactions dans le lower mid-market espagnol offrent une métrique précise pour les mandats de cession et de valorisation du cabinet. La pratique courante d’ajustements d’épuration pouvant aller jusqu’à 30 % sur l’EBITDA comptable permet à la firme de structurer des dossiers de vente mieux articulés pour les PME familiales de services B2B, justifiant des multiples de sortie de 4x à 7x face à la sélectivité accrue des acheteurs industriels et des fonds de private equity. L’arrivée de BBVA CIB dans la couverture directe des family offices accroît la concurrence dans le segment des grandes fortunes, mais laisse de la place dans le segment des opérations moyennes où le client requiert un conseil indépendant en cession et acquisition d’entreprises",
+              "fuente": "Diariocrítico.com, RankiaPro"
             }
           ]
         }
       ]
     }
   ],
-  "markdown": "## Aujourd'hui\nLa tension militaire au Moyen-Orient paralyse de nouveau les infrastructures critiques au Liban. Les autorités de l'aviation civile ont suspendu les opérations à l'aéroport international Rafic Hariri de Beyrouth pendant six heures ce 27 décembre en raison de blocages routiers et de manifestations de partisans du Hezbollah. Cette mesure coïncide avec l'annonce des Forces de défense israéliennes sur l'élimination du chef d'état-major du Hezbollah, Bilal Abu Issa, lors d'une frappe aérienne ciblée près de la capitale libanaise.\n\nSur les marchés financiers, l'impact du durcissement réglementaire sur la technologie continue de peser sur les cotes. Les analystes du secteur indiquent que la chute cumulative de près de 30 % de l'indice PHLX Semiconductor au cours du dernier semestre reflète la pression sur le secteur après l'approbation aux États-Unis de nouvelles restrictions à l'exportation de puces avancées vers la Chine.\n\nSources : Gulf News, Nasdaq\n\n## Cette semaine\nSur le front ukrainien, l'érosion de l'armée russe se poursuit à un rythme croissant. L'état-major des forces armées ukrainiennes a porté à 1 705 641 le total des pertes cumulées du personnel militaire russe après avoir enregistré une augmentation quotidienne de 1 015 effectifs. Parallèlement, la violence au Yémen a fait au moins 7 morts et 60 blessés lors d'une attaque de drones attribuée aux Houthis contre une école de déplacés dans la ville de Taëz.\n\nSur le plan réglementaire et monétaire américain, le cadre juridique et bancaire durcit sa position. Le Congrès des États-Unis a adopté le 21 décembre l'Export Controls Modernization Act, qui impose la traçabilité et la localisation physique obligatoire des puces avancées exportées. Par ailleurs, le cabinet EY-Parthenon prévoit deux hausses supplémentaires de taux de 25 points de base de la part de la Réserve fédérale en janvier et mars 2027, ce qui situerait le taux des fonds fédéraux entre 4,50 % et 4,75 %.\n\nLe marché des fusions-acquisitions et du capital-investissement en Espagne a clôturé la troisième semaine de décembre avec un volume de transactions important dans les services industriels et le conseil. Abac Capital a acquis des participations majoritaires dans ANSOTEC et BIGMON ENERGÍA pour créer une plateforme intégrée de services industriels, tandis que Trilantic Europe a pris 60 % dans Nordés Ancín. De son côté, Aurica Capital a finalisé l'achat de 70 % de la division de conseil d'Axon Partners Group sur une valorisation de 35 millions d'euros plus 5 millions d'euros de earn-out conditionnel, et Rovensa a accepté la vente de son activité de protection des cultures en Europe du Sud à JT Crop Limited.\n\nSources : ArmyInform, The Guardian, DatacentersX, ANI News, Albia IMAP\n\n## Ce mois-ci\nLa Réserve fédérale des États-Unis a confirmé son biais restrictif avec la hausse approuvée par le FOMC le 9 décembre, fixant les taux dans la fourchette 4,00 %-4,25 % et projetant la médiane du dot plot à 4,6 % pour la fin de 2027. En parallèle, la Banque centrale européenne a accepté de supprimer l'exigence de lier l'éligibilité des garanties à la directive CSRD en matière de durabilité après le paquet européen de simplification, tout en présentant le design de sa nouvelle série de billets « Rivières et oiseaux » prévue pour la prochaine décennie.\n\nLe déploiement d'infrastructures et de modèles d'IA a enregistré des étapes importantes avec les présentations de fin d'année. OpenAI a lancé le 11 décembre son modèle GPT-6.3 Astra avec une fenêtre de contexte supérieure au million de tokens, tandis que Nvidia et SpaceX ont annoncé la plateforme Nvidia Space Computing et le réseau Kyber Galaxy AI pour traiter les données satellitaires en orbite par accélération Vera Rubin.\n\nLes perspectives macroéconomiques pour l'Espagne montrent une trajectoire de modération à moyen terme. BBVA Research table sur une croissance du PIB de 2,6 % pour 2026, avec un ralentissement à 2,2 % en 2027 et à 2,0 % en 2028 en raison du coût du crédit et du retrait progressif des fonds Next Generation. Dans les fusions-acquisitions, des cabinets comme Ashurst et Cuatrecasas confirment la consolidation d'un marché atomisé avec un nombre total d'opérations moindre mais concentré sur des transactions stratégiques et le segment du lower mid-market.\n\nSources : Federal Reserve, European Central Bank, OpenAI, Nvidia Newsroom, BBVA Research, Ashurst Perkins Coie\n\n## Radar stratégique\n### Opérations et marché de entreprises\nL'accumulation de liquidités sur le mid-market espagnol se traduit par des acquisitions de participations majoritaires dans des entreprises industrielles d'automatisation et d'efficacité énergétique par des gestionnaires comme Abac Capital et Trilantic Europe. Pour une boutique de finance d'entreprise, l'intérêt des fonds pour les entreprises du segment de 0,5 à 10 millions d'euros de chiffre d'affaires ouvre des opportunités concrètes de mandat dans la vente de sociétés familiales de niche technique et d'installations spécialisées.\n\nSources : Albia IMAP, Ashurst Perkins Coie"
+  "markdown": "## Aujourd’hui\nLes opérations avec armement lourd renforcent l’autonomie de l’armée ukrainienne après avoir mené une attaque directe dans la région russe de Briansk le 27 décembre, par le premier usage de son missile balistique de fabrication nationale FP-7, développé par la société Fire Point avec 200 km de portée et coordonné avec les projectiles Neptune et FP-5. Au Proche-Orient, la tension persiste avec la fermeture ininterrompue du détroit d’Ormuz, après trois puissantes explosions le 28 décembre dans le quartier de Madi au sud de Beyrouth, que la milice du Hezbollah a attribuées à une réaction chimique dans une usine de chaussures.\n\nLa divergence monétaire entre les deux principaux blocs économiques marquera la politique de taux durant l’exercice 2027. Les analyses de marché projettent que la Réserve fédérale américaine maintiendra un biais restrictif plus agressif par trois hausses de taux supplémentaires, face à un seul relèvement prévu par la Banque centrale européenne qui coïncidera avec l’arrivée de Pablo Hernández de Cos à la présidence en mars.\n\nSources : CNN en Español, El Periódico, elEconomista.es\n\n## Cette semaine\nLes initiatives de trêve dans le conflit d’Europe de l’Est subissent un effondrement opérationnel immédiat. Les forces armées russes ont repris les frappes de missiles balistiques sur Kiev entre le 25 et le 26 décembre, à peine une heure après la fin de la première trêve de Noël de 48 heures coordonnée par les États-Unis, après quoi le gouvernement de Moscou a rejeté l’extension demandée par le président Zelensky.\n\nLe développement et le déploiement de modèles d’intelligence artificielle clôturent l’année avec un rythme de lancements sans précédent dans l’industrie. Les sociétés OpenAI et Anthropic ont atteint un catalogue conjoint de 73 modèles et variantes en 2026, avec la sortie de GPT-6.3 Astra le 11 décembre, tandis que la publication du guide d’optimisation de prompts pour Claude Opus 5.6 le 21 décembre a fixé des variations de coûts opérationnels dans la rédaction de rapports et contrats de 33 % à la baisse à 40 % à la hausse.\n\nLa demande de formation technique en finance d’entreprise augmente face aux exigences de structuration du middle market espagnol. TECH Global University a lancé le 23 décembre l’appel à candidatures de son programme spécialisé en cession et acquisition d’entreprises, valorisation et opérations de conseil.\n\nSources : LaSexta, Vozpópuli, Origami, TECH Global University\n\n## Ce mois-ci\nLes politiques monétaires internationales ont clôturé l’exercice 2026 par un durcissement coordonné sous l’effet des pressions inflationnistes. La Banque centrale européenne a appliqué le 23 décembre des hausses de 25 points de base, portant le taux de facilité de dépôt à 2,75 %, les opérations principales de financement à 2,90 % et la facilité marginale à 3,15 %, après avoir relevé sa prévision d’inflation moyenne pour 2027 à 3,1 % en raison du choc énergétique au Proche-Orient. Dans la même lignée, la Réserve fédérale des États-Unis a augmenté ses taux de 25 points de base jusqu’à la fourchette de 4,00 %-4,25 %, soutenue par une lecture du PCE sous-jacent de 3,26 % et une révision du taux de croissance du PIB à 2,9 %.\n\nLe secteur de l’intelligence artificielle d’entreprise a basculé début décembre vers le déploiement massif d’architectures à poids ouverts pour environnements de données sécurisés, accéléré par les lancements simultanés de solutions d’entreprise telles qu’Amazon Ergo, Google DeepMind CellGemma, NVIDIA Nemotron 4, Mistral Clipstral et IBM Granite Docling V2.\n\nLes standards de valorisation dans le lower mid-market espagnol affichent une forte exigence d’épuration comptable. Les transactions de PME au quatrième trimestre 2026 reflètent des ajustements de 15 % à 30 % sur l’EBITDA comptable pour obtenir le chiffre normalisé, appliquant sur ce dernier des multiples de 4x à 7x pour les entreprises de services B2B récurrents et de 6x à 10x pour les sociétés de logiciels et modèles SaaS.\n\nSources : Rankia, Central Banking, Be Fun, Diariocrítico.com\n\n## Radar stratégique\n### Opérations et marché de entreprises\nLes données de transactions dans le lower mid-market espagnol offrent une métrique précise pour les mandats de cession et de valorisation du cabinet. La pratique courante d’ajustements d’épuration pouvant aller jusqu’à 30 % sur l’EBITDA comptable permet à la firme de structurer des dossiers de vente mieux articulés pour les PME familiales de services B2B, justifiant des multiples de sortie de 4x à 7x face à la sélectivité accrue des acheteurs industriels et des fonds de private equity. L’arrivée de BBVA CIB dans la couverture directe des family offices accroît la concurrence dans le segment des grandes fortunes, mais laisse de la place dans le segment des opérations moyennes où le client requiert un conseil indépendant en cession et acquisition d’entreprises.\n\nSources : Diariocrítico.com, RankiaPro"
 }
