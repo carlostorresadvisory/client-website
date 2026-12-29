@@ -1,40 +1,40 @@
 {
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Rusia: bajas acumuladas",
-      "valor": "1,705,641 troops",
-      "fuente": "ArmyInform"
+      "etiqueta": "Prisoner swap in Ukraine",
+      "valor": "1,400 soldiers",
+      "fuente": "BioBioChile"
     },
     {
-      "etiqueta": "Fed rates (range)",
-      "valor": "4.00 %-4.25 %",
-      "fuente": "Central Banking"
+      "etiqueta": "Corporate M&A Spain cumulative",
+      "valor": "€83,979M",
+      "fuente": "Europa Press"
     },
     {
-      "etiqueta": "ECB deposit facility",
-      "valor": "2.75 %",
-      "fuente": "Rankia"
+      "etiqueta": "Nvidia direct investment in AI",
+      "valor": "$70,000M",
+      "fuente": "Informat.ro"
     },
     {
-      "etiqueta": "SME EBITDA multiple",
-      "valor": "4x to 7x",
-      "fuente": "Diariocrítico.com"
+      "etiqueta": "Real estate M&A Spain",
+      "valor": "608 deals",
+      "fuente": "Europa Press"
     }
   ],
   "horizontes": [
     {
       "horizonte": "Today",
-      "n": 3
+      "n": 4
     },
     {
       "horizonte": "This week",
-      "n": 4
+      "n": 6
     },
     {
       "horizonte": "This month",
-      "n": 4
+      "n": 8
     }
   ],
   "radar": null,
@@ -51,12 +51,12 @@
       "titulo": "Today",
       "lineas": [
         {
-          "texto": "Heavy weapons operations boost Ukrainian army autonomy after a direct attack in Russia's Bryansk region on December 27 with first use of its domestically made FP-7 ballistic missile, developed by Fire Point with 200 km range and coordinated with Neptune and FP-5 projectiles. In the Middle East front, tension persists with uninterrupted closure of the Strait of Hormuz, after three powerful explosions on December 28 in Madi neighborhood south of Beirut, which Hezbollah militia attributed to a chemical reaction in a footwear factory",
-          "fuente": "CNN en Español, El Periódico"
+          "texto": "Ukraine war tensions show two parallel moves. Moscow and Kyiv closed a new swap releasing 700 soldiers per side this Wednesday, December 30, raising to 1,702 the prisoners returned per side with Washington mediation. Diplomatically, Vladimir Putin admitted Russian responsibility for a cruise missile incursion into Finnish airspace blamed on an involuntary technical failure, which did not stop Sweden from summoning the Russian ambassador in protest.",
+          "fuente": "BioBioChile, El Periódico"
         },
         {
-          "texto": "Monetary divergence between the two main economic blocs will mark rate policy during fiscal year 2027. Market analyses project the U.S. Federal Reserve will maintain a more aggressive restrictive bias through three additional rate hikes, versus a single increase projected by the European Central Bank coinciding with Pablo Hernández de Cos taking the presidency in March",
-          "fuente": "elEconomista.es"
+          "texto": "On the U.S. political and institutional front, Donald Trump attacked the Federal Reserve on Truth Social, calling it the country's biggest and most dangerous enemy due to interest rate costs. Almost in parallel, the Export Controls Modernization Act is set to take effect the first week of January after unanimous congressional approval, promulgated without Trump's signature and formally banning exports of advanced chips like Nvidia's Blackwell to China.",
+          "fuente": "La Jornada, Moncloa"
         }
       ]
     },
@@ -64,16 +64,20 @@
       "titulo": "This week",
       "lineas": [
         {
-          "texto": "Truce initiatives in the Eastern European conflict suffer immediate operational collapse. Russian armed forces resumed ballistic missile attacks on Kyiv between December 25 and 26, just one hour after the end of the first 48-hour Christmas truce coordinated by the U.S., after which the Moscow government rejected the extension requested by President Zelenski",
-          "fuente": "LaSexta"
+          "texto": "Ukraine conflict keeps intensifying long-range capabilities after confirming first operational use of national FP-7 ballistic missiles, made by Fire Point with 200 km range, in incursions into Russia's Bryansk region. This follows the December 27 agreement, raising Kyiv's autonomy after combined attacks before the Christmas truce.",
+          "fuente": "CNN en Español"
         },
         {
-          "texto": "AI model development and deployment closes the year with an unprecedented launch pace in the industry. OpenAI and Anthropic reached a combined catalog of 73 models and variants during 2026, highlighting the release of GPT-6.3 Astra on December 11, while publication of the prompt optimization guide for Claude Opus 5.6 on December 21 set operating cost variations for report and contract drafting between a 33 % decrease and a 40 % increase",
-          "fuente": "Vozpópuli, Origami"
+          "texto": "GEOPOL 21 analysis confirmed expansion of Iran's naval actions beyond the Strait of Hormuz, reaching anchorages in Fujairah, infrastructure in Basra, and LNG terminals in Qatar.",
+          "fuente": "GEOPOL 21"
         },
         {
-          "texto": "Demand for technical training in corporate finance rises amid structuring requirements in Spain's mid-market. TECH Global University launched on December 23 its specialized program in M&A, company valuation and consulting operations",
-          "fuente": "TECH Global University"
+          "texto": "Semiconductor industry feels regulatory hardening in listed company values. Nvidia closed Christmas Eve at 141.83 dollars after a credit rating downgrade by S&P Global Ratings to AA- due to export regulatory risk. All in a week where Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 models at 4 and 2 dollars per million input tokens respectively, while OpenAI opened preview of GPT-Ada.",
+          "fuente": "FinanceFeeds, QCode.cc"
+        },
+        {
+          "texto": "In the Spanish market, BBVA CIB launched December 22 its specialized investment banking service for family offices and large fortunes, seeking to advise long-term corporate transactions from its Global Wealth division.",
+          "fuente": "El Español"
         }
       ]
     },
@@ -81,16 +85,20 @@
       "titulo": "This month",
       "lineas": [
         {
-          "texto": "International monetary policies closed fiscal year 2026 with coordinated tightening driven by inflationary pressures. The European Central Bank implemented on December 23 its 25 basis point hikes, setting the deposit facility at 2.75 %, main refinancing operations at 2.90 % and the marginal lending facility at 3.15 %, after raising the average inflation forecast for 2027 to 3.1 % due to the Middle East energy shock. Along the same line, the U.S. Federal Reserve raised rates 25 basis points to the 4.00 %-4.25 % range, backed by a 3.26 % core PCE reading and a GDP growth rate revision up to 2.9 %",
-          "fuente": "Rankia, Central Banking"
+          "texto": "The European Central Bank and the U.S. Federal Reserve ended December with monetary tightening to contain inflationary pressures. The ECB raised rates by 25 basis points on December 17, leaving the deposit facility at 2.75% and financing at 2.90%. Meanwhile, the Fed unanimously approved on December 9 setting federal funds between 4.00% and 4.25%. Despite the energy shock, IAE Business School set global growth forecast at 3.1%.",
+          "fuente": "Decisiones BCE, Federal Reserve, IAE Business School"
         },
         {
-          "texto": "The corporate AI sector turned in early December toward massive deployment of open weight architectures for secure data environments, accelerated by simultaneous launches of corporate solutions such as Amazon Ergo, Google DeepMind CellGemma, NVIDIA Nemotron 4, Mistral Clipstral and IBM Granite Docling V2",
-          "fuente": "Be Fun"
+          "texto": "On the international leadership board, Israel completed this month a deep institutional change with Gadi Eisenkot's support to form a new government, after Benjamin Netanyahu's bloc lost its majority in the fall.",
+          "fuente": "Ciudad Valencia"
         },
         {
-          "texto": "Valuation standards in Spain's lower mid-market show high accounting cleanup requirement. Small and medium company transactions in the fourth quarter of 2026 reflect adjustments of between 15 % and 30 % on reported EBITDA to obtain the normalized figure, applying multiples of 4x to 7x to recurrent B2B services companies and 6x to 10x to software companies and SaaS models",
-          "fuente": "Diariocrítico.com"
+          "texto": "In Europe, the Commission strengthened supervision under the Digital Services Act and consolidated the DC-EDIC consortium in Paris to boost technological sovereignty. In corporate investment, it was revealed that Nvidia channeled more than 70,000 million dollars in 2026 in 148 rounds within the AI ecosystem.",
+          "fuente": "Geopol 21, Informat.ro"
+        },
+        {
+          "texto": "The Spanish transactional market accumulated through November 2,780 deals worth 83,979 million euros, a 12% year-on-year drop according to TTR Data. By sector, real estate led with 608 transactions, followed by software and IT services with 242 deals.",
+          "fuente": "Europa Press"
         }
       ]
     },
@@ -99,16 +107,16 @@
       "lineas": [],
       "subsecciones": [
         {
-          "titulo": "CT Advisory edges",
+          "titulo": "Edges for CT Advisory",
           "lineas": [
             {
-              "texto": "Transaction data in Spain's lower mid-market offers a precise metric for sale mandates and valuations of the boutique. Common practice of making cleanup adjustments of up to 30 % on reported EBITDA allows the firm to structure better articulated sales books for family-owned B2B services SMEs, justifying exit multiples of 4x to 7x amid greater buyer industrial selectivity and private equity funds. BBVA CIB's entry into direct coverage of family offices increases competition in the large wealth segment, but leaves room in the medium transactions segment where clients require independent M&A advisory",
-              "fuente": "Diariocrítico.com, RankiaPro"
+              "texto": "TTR Data year-end figures show a 12% contraction in M&A volume in Spain, but resilience in sectors like software and IT (242 deals) and real estate (608 deals). This allows focusing sell-side mandates on industrial buyers in tech niches, where valuations must justify normalized EBITDA. Corporate banking entry into large wealth coverage underscores the need to offer family-owned SMEs independent M&A advisory in the mid-market.",
+              "fuente": "Europa Press, El Español"
             }
           ]
         }
       ]
     }
   ],
-  "markdown": "## Today\nHeavy weapons operations boost Ukrainian army autonomy after a direct attack in Russia's Bryansk region on December 27 with first use of its domestically made FP-7 ballistic missile, developed by Fire Point with 200 km range and coordinated with Neptune and FP-5 projectiles. In the Middle East front, tension persists with uninterrupted closure of the Strait of Hormuz, after three powerful explosions on December 28 in Madi neighborhood south of Beirut, which Hezbollah militia attributed to a chemical reaction in a footwear factory.\n\nMonetary divergence between the two main economic blocs will mark rate policy during fiscal year 2027. Market analyses project the U.S. Federal Reserve will maintain a more aggressive restrictive bias through three additional rate hikes, versus a single increase projected by the European Central Bank coinciding with Pablo Hernández de Cos taking the presidency in March.\n\nSources: CNN en Español, El Periódico, elEconomista.es\n\n## This week\nTruce initiatives in the Eastern European conflict suffer immediate operational collapse. Russian armed forces resumed ballistic missile attacks on Kyiv between December 25 and 26, just one hour after the end of the first 48-hour Christmas truce coordinated by the U.S., after which the Moscow government rejected the extension requested by President Zelenski.\n\nAI model development and deployment closes the year with an unprecedented launch pace in the industry. OpenAI and Anthropic reached a combined catalog of 73 models and variants during 2026, highlighting the release of GPT-6.3 Astra on December 11, while publication of the prompt optimization guide for Claude Opus 5.6 on December 21 set operating cost variations for report and contract drafting between a 33 % decrease and a 40 % increase.\n\nDemand for technical training in corporate finance rises amid structuring requirements in Spain's mid-market. TECH Global University launched on December 23 its specialized program in M&A, company valuation and consulting operations.\n\nSources: LaSexta, Vozpópuli, Origami, TECH Global University\n\n## This month\nInternational monetary policies closed fiscal year 2026 with coordinated tightening driven by inflationary pressures. The European Central Bank implemented on December 23 its 25 basis point hikes, setting the deposit facility at 2.75 %, main refinancing operations at 2.90 % and the marginal lending facility at 3.15 %, after raising the average inflation forecast for 2027 to 3.1 % due to the Middle East energy shock. Along the same line, the U.S. Federal Reserve raised rates 25 basis points to the 4.00 %-4.25 % range, backed by a 3.26 % core PCE reading and a GDP growth rate revision up to 2.9 %.\n\nThe corporate AI sector turned in early December toward massive deployment of open weight architectures for secure data environments, accelerated by simultaneous launches of corporate solutions such as Amazon Ergo, Google DeepMind CellGemma, NVIDIA Nemotron 4, Mistral Clipstral and IBM Granite Docling V2.\n\nValuation standards in Spain's lower mid-market show high accounting cleanup requirement. Small and medium company transactions in the fourth quarter of 2026 reflect adjustments of between 15 % and 30 % on reported EBITDA to obtain the normalized figure, applying multiples of 4x to 7x to recurrent B2B services companies and 6x to 10x to software companies and SaaS models.\n\nSources: Rankia, Central Banking, Be Fun, Diariocrítico.com\n\n## Strategic radar\n### Business operations and market\nTransaction data in Spain's lower mid-market offers a precise metric for sale mandates and valuations of the boutique. Common practice of making cleanup adjustments of up to 30 % on reported EBITDA allows the firm to structure better articulated sales books for family-owned B2B services SMEs, justifying exit multiples of 4x to 7x amid greater buyer industrial selectivity and private equity funds. BBVA CIB's entry into direct coverage of family offices increases competition in the large wealth segment, but leaves room in the medium transactions segment where clients require independent M&A advisory.\n\nSources: Diariocrítico.com, RankiaPro"
+  "markdown": "## Today\nUkraine war tensions show two parallel moves. Moscow and Kyiv closed a new swap releasing 700 soldiers per side this Wednesday, December 30, raising to 1,702 the prisoners returned per side with Washington mediation. Diplomatically, Vladimir Putin admitted Russian responsibility for a cruise missile incursion into Finnish airspace blamed on an involuntary technical failure, which did not stop Sweden from summoning the Russian ambassador in protest.\n\nOn the U.S. political and institutional front, Donald Trump attacked the Federal Reserve on Truth Social, calling it the country's biggest and most dangerous enemy due to interest rate costs. Almost in parallel, the Export Controls Modernization Act is set to take effect the first week of January after unanimous congressional approval, promulgated without Trump's signature and formally banning exports of advanced chips like Nvidia's Blackwell to China.\n\nSources: BioBioChile, El Periódico, La Jornada, Moncloa\n\n## This week\nUkraine conflict keeps intensifying long-range capabilities after confirming first operational use of national FP-7 ballistic missiles, made by Fire Point with 200 km range, in incursions into Russia's Bryansk region. This follows the December 27 agreement, raising Kyiv's autonomy after combined attacks before the Christmas truce.\n\nGEOPOL 21 analysis confirmed expansion of Iran's naval actions beyond the Strait of Hormuz, reaching anchorages in Fujairah, infrastructure in Basra, and LNG terminals in Qatar.\n\nSemiconductor industry feels regulatory hardening in listed company values. Nvidia closed Christmas Eve at 141.83 dollars after a credit rating downgrade by S&P Global Ratings to AA- due to export regulatory risk. All in a week where Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 models at 4 and 2 dollars per million input tokens respectively, while OpenAI opened preview of GPT-Ada.\n\nIn the Spanish market, BBVA CIB launched December 22 its specialized investment banking service for family offices and large fortunes, seeking to advise long-term corporate transactions from its Global Wealth division.\n\nSources: CNN en Español, GEOPOL 21, FinanceFeeds, QCode.cc, El Español\n\n## This month\nThe European Central Bank and the U.S. Federal Reserve ended December with monetary tightening to contain inflationary pressures. The ECB raised rates by 25 basis points on December 17, leaving the deposit facility at 2.75% and financing at 2.90%. Meanwhile, the Fed unanimously approved on December 9 setting federal funds between 4.00% and 4.25%. Despite the energy shock, IAE Business School set global growth forecast at 3.1%.\n\nOn the international leadership board, Israel completed this month a deep institutional change with Gadi Eisenkot's support to form a new government, after Benjamin Netanyahu's bloc lost its majority in the fall.\n\nIn Europe, the Commission strengthened supervision under the Digital Services Act and consolidated the DC-EDIC consortium in Paris to boost technological sovereignty. In corporate investment, it was revealed that Nvidia channeled more than 70,000 million dollars in 2026 in 148 rounds within the AI ecosystem.\n\nThe Spanish transactional market accumulated through November 2,780 deals worth 83,979 million euros, a 12% year-on-year drop according to TTR Data. By sector, real estate led with 608 transactions, followed by software and IT services with 242 deals.\n\nSources: Decisiones BCE, Federal Reserve, IAE Business School, Ciudad Valencia, Geopol 21, Informat.ro, Europa Press\n\n## Strategic radar\n### Corporate and company market\nTTR Data year-end figures show a 12% contraction in M&A volume in Spain, but resilience in sectors like software and IT (242 deals) and real estate (608 deals). This allows focusing sell-side mandates on industrial buyers in tech niches, where valuations must justify normalized EBITDA. Corporate banking entry into large wealth coverage underscores the need to offer family-owned SMEs independent M&A advisory in the mid-market.\n\nSources: Europa Press, El Español"
 }

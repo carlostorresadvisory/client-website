@@ -1,40 +1,40 @@
 {
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Bajas acumuladas de Rusia",
-      "valor": "1.705.641 efectivos",
-      "fuente": "ArmyInform"
+      "etiqueta": "Liberación canjeada en Ucrania",
+      "valor": "1.400 soldados",
+      "fuente": "BioBioChile"
     },
     {
-      "etiqueta": "Tipos Fed (rango)",
-      "valor": "4,00 %-4,25 %",
-      "fuente": "Central Banking"
+      "etiqueta": "M&A en España acumulado",
+      "valor": "83.979 M€",
+      "fuente": "Europa Press"
     },
     {
-      "etiqueta": "Facilidad depósito BCE",
-      "valor": "2,75 %",
-      "fuente": "Rankia"
+      "etiqueta": "Inversión directa Nvidia en IA",
+      "valor": "70.000 M$",
+      "fuente": "Informat.ro"
     },
     {
-      "etiqueta": "Multiplicador EBITDA Pymes",
-      "valor": "4x a 7x",
-      "fuente": "Diariocrítico.com"
+      "etiqueta": "Inmobiliario M&A España",
+      "valor": "608 operaciones",
+      "fuente": "Europa Press"
     }
   ],
   "horizontes": [
     {
       "horizonte": "Hoy",
-      "n": 3
+      "n": 4
     },
     {
       "horizonte": "Esta semana",
-      "n": 4
+      "n": 6
     },
     {
       "horizonte": "Este mes",
-      "n": 4
+      "n": 8
     }
   ],
   "radar": null,
@@ -51,12 +51,12 @@
       "titulo": "Hoy",
       "lineas": [
         {
-          "texto": "Las operaciones con armamento pesado elevan la autonomía del ejército ucraniano tras ejecutar un ataque directo en la región rusa de Bryansk el 27 de diciembre mediante el primer uso de su misil balístico de fabricación nacional FP-7, desarrollado por la firma Fire Point con 200 km de alcance y coordinado con proyectiles Neptune y FP-5. En el frente de Oriente Medio, la tensión persiste con el cierre ininterrumpido del estrecho de Ormuz, tras registrarse tres potentes explosiones el 28 de diciembre en el barrio de Madi al sur de Beirut, que la milicia Hezbolá atribuyó a una reacción química en una fábrica de calzado",
-          "fuente": "CNN en Español, El Periódico"
+          "texto": "Las tensiones de la guerra en Ucrania registran dos movimientos paralelos en la jornada. Moscú y Kiev han cerrado un nuevo canje que liberará a 700 soldados por cada bando este miércoles 30 de diciembre, elevando a 1.702 los prisioneros retornados por cada lado con la mediación de Washington. En el ámbito diplomático, Vladimir Putin reconoció la responsabilidad rusa por la incursión de un misil de crucero en el espacio aéreo de Finlandia atribuida a un fallo técnico involuntario, lo que no impidió que Suecia convocara al embajador ruso en protesta",
+          "fuente": "BioBioChile, El Periódico"
         },
         {
-          "texto": "La divergencia monetaria entre los dos principales bloques económicos marcará la política de tipos durante el ejercicio 2027. Los análisis de mercado proyectan que la Reserva Federal estadounidense mantendrá un sesgo restrictivo más agresivo mediante tres subidas adicionales de tipos, frente a un único incremento previsto por el Banco Central Europeo que coincidirá con la entrada de Pablo Hernández de Cos a la presidencia en marzo",
-          "fuente": "elEconomista.es"
+          "texto": "En el frente político e institucional estadounidense, Donald Trump atacó en Truth Social a la Reserva Federal, calificándola como el enemigo más grande y peligroso del país debido al coste de los tipos de interés. Casi en paralelo, la Export Controls Modernization Act se encamina a entrar en vigor la primera semana de enero tras su aprobación unánime en el Congreso, promulgándose sin la firma de Trump y vetando formalmente la exportación de chips avanzados como los Blackwell de Nvidia a China",
+          "fuente": "La Jornada, Moncloa"
         }
       ]
     },
@@ -64,16 +64,20 @@
       "titulo": "Esta semana",
       "lineas": [
         {
-          "texto": "Las iniciativas de tregua en el conflicto de Europa Oriental sufren un colapso operativo inmediato. Las fuerzas armadas rusas reanudaron los ataques con misiles balísticos sobre la ciudad de Kiev entre el 25 y el 26 de diciembre, apenas una hora después de finalizar la primera pausa navideña de 48 horas coordinada por EE. UU., tras la cual el gobierno de Moscú rechazó la extensión solicitada por el presidente Zelenski",
-          "fuente": "LaSexta"
+          "texto": "El conflicto de Ucrania mantiene una intensificación de capacidades de largo alcance tras confirmarse el primer uso operativo de los misiles balísticos nacionales de la serie FP-7, fabricados por Fire Point con 200 km de alcance, en incursiones contra la región rusa de Briansk. Esta acción sigue a lo acordado desde el 27 de diciembre, elevando la autonomía de Kiev tras los ataques combinados previa tregua navideña",
+          "fuente": "CNN en Español"
         },
         {
-          "texto": "El desarrollo y despliegue de modelos de inteligencia artificial cierra el año con un ritmo de lanzamientos sin precedentes en la industria. Las firmas OpenAI y Anthropic alcanzaron un catálogo conjunto de 73 modelos y variantes durante 2026, destacando la salida de GPT-6.3 Astra el 11 de diciembre, mientras que la publicación de la guía de optimización de prompts para Claude Opus 5.6 el 21 de diciembre fijó variaciones de costes operativos en la redacción de informes y contratos de entre un 33 % a la baja y un 40 % al alza",
-          "fuente": "Vozpópuli, Origami"
+          "texto": "En la vertiente de infraestructuras y logística militar global, el análisis de GEOPOL 21 confirmó la expansión de las acciones navales de Irán más allá del estrecho de Ormuz, alcanzando zonas de anclaje en Fujairah, infraestructuras en Basora y terminales de GNL en Qatar",
+          "fuente": "GEOPOL 21"
         },
         {
-          "texto": "La demanda de capacitación técnica en finanzas corporativas aumenta ante la exigencia de estructuración en el mid-market español. TECH Global University inició el 23 de diciembre la convocatoria de su programa especializado en M&A, valoración de empresas y operaciones de consultoría",
-          "fuente": "TECH Global University"
+          "texto": "La industria de semiconductores acusa el endurecimiento regulatorio en el valor de sus cotizadas. Nvidia cerró Nochebuena en los 141,83 dólares tras sufrir una rebaja de calificación crediticia por parte de S&P Global Ratings a AA- derivada del riesgo regulatorio en exportaciones. Todo ello en una semana donde la firma Anthropic lanzó los modelos Claude Opus 5.6 y Claude Sonnet 5.6 a 4 y 2 dólares por millón de tokens de entrada respectivamente, mientras OpenAI abrió la vista previa de GPT-Ada",
+          "fuente": "FinanceFeeds, QCode.cc"
+        },
+        {
+          "texto": "En el mercado español, BBVA CIB desplegó el 22 de diciembre su servicio especializado de banca de inversión para family offices y grandes patrimonios, buscando asesorar transacciones corporativas de largo plazo desde su división de Global Wealth",
+          "fuente": "El Español"
         }
       ]
     },
@@ -81,16 +85,20 @@
       "titulo": "Este mes",
       "lineas": [
         {
-          "texto": "Las políticas monetarias internacionales cerraron el ejercicio 2026 con un endurecimiento coordinado impulsado por las presiones inflacionarias. El Banco Central Europeo hizo efectivas el 23 de diciembre sus subidas de 25 puntos básicos, situando la facilidad de depósito en el 2,75 %, las operaciones principales de financiación en el 2,90 % y la facilidad marginal en el 3,15 %, tras elevar la previsión de inflación media para 2027 al 3,1 % debido al shock energético de Oriente Medio. En esa misma línea, la Reserva Federal de Estados Unidos incrementó los tipos 25 puntos básicos hasta la horquilla del 4,00 %-4,25 %, respaldada por una lectura del PCE subyacente del 3,26 % y una revisión de la tasa de crecimiento del PIB hasta el 2,9 %",
-          "fuente": "Rankia, Central Banking"
+          "texto": "El Banco Central Europeo y la Reserva Federal de EE. UU. concluyeron diciembre con endurecimientos monetarios para contener las presiones inflacionarias. El BCE elevó sus tipos en 25 puntos básicos el 17 de diciembre, dejando la facilidad de depósito en el 2,75 % y la financiación en el 2,90 %. Por su parte, la Fed aprobó por unanimidad el 9 de diciembre situar los fondos federales entre el 4,00 % y el 4,25 %. Pese al shock energético, IAE Business School situó la previsión de crecimiento global en el 3,1 %",
+          "fuente": "Decisiones BCE, Federal Reserve, IAE Business School"
         },
         {
-          "texto": "El sector de la inteligencia artificial corporativa giró a principios de diciembre hacia el despliegue masivo de arquitecturas de pesos abiertos para entornos de datos seguros, acelerado por los lanzamientos simultáneos de soluciones corporativas como Amazon Ergo, Google DeepMind CellGemma, NVIDIA Nemotron 4, Mistral Clipstral e IBM Granite Docling V2",
-          "fuente": "Be Fun"
+          "texto": "En el tablero de liderazgo internacional, Israel completó este mes un cambio institucional profundo con la suma de apoyos de Gadi Eisenkot para formar un nuevo gobierno, tras la pérdida de mayoría del bloque de Benjamín Netanyahu en otoño",
+          "fuente": "Ciudad Valencia"
         },
         {
-          "texto": "Los estándares de valoración en el lower mid-market español muestran una alta exigencia en la depuración contable. Las transacciones de pymes en el cuarto trimestre de 2026 reflejan ajustes de entre el 15 % y el 30 % sobre el EBITDA contable para obtener la cifra normalizada, aplicando sobre esta última múltiplos de 4x a 7x en empresas de servicios B2B recurrentes y de 6x a 10x en compañías de software y modelos SaaS",
-          "fuente": "Diariocrítico.com"
+          "texto": "En Europa, la Comisión reforzó la supervisión bajo la Ley de Servicios Digitales y consolidó el consorcio DC-EDIC en París para impulsar la soberanía tecnológica. En inversión corporativa, se reveló que Nvidia canalizó más de 70.000 millones de dólares en 2026 en 148 rondas dentro del ecosistema de IA",
+          "fuente": "Geopol 21, Informat.ro"
+        },
+        {
+          "texto": "El mercado transaccional español acumuló hasta noviembre 2.780 operaciones por 83.979 millones de euros, una caída interanual del 12 % según TTR Data. Por sectores, el inmobiliario lideró con 608 transacciones, seguido por el software y servicios IT con 242 operaciones",
+          "fuente": "Europa Press"
         }
       ]
     },
@@ -102,13 +110,13 @@
           "titulo": "Edges para CT Advisory",
           "lineas": [
             {
-              "texto": "Los datos de transacciones en el lower mid-market español ofrecen una métrica precisa para los mandatos de venta y valoración de la boutique. La práctica habitual de realizar ajustes de depuración de hasta el 30 % sobre el EBITDA contable permite a la firma estructurar cuadernos de venta mejor articulados para pymes familiares de servicios B2B, justificando múltiplos de salida de 4x a 7x ante la mayor selectividad del comprador industrial y los fondos de capital privado. La entrada de BBVA CIB en la cobertura directa de family offices incrementa la competencia en el segmento de grandes patrimonios, pero deja espacio en el segmento de operaciones medianas donde el cliente requiere asesoramiento independiente de M&A",
-              "fuente": "Diariocrítico.com, RankiaPro"
+              "texto": "Los datos de cierre de año de TTR Data constatan una contracción del 12 % en el volumen de M&A en España, pero muestran resistencia en sectores específicos como software e IT (242 operaciones) e inmobiliario (608 operaciones). Esto permite enfocar los mandatos de venta hacia el buyer industrial en nichos tecnológicos, donde las valoraciones requieren justificar el EBITDA normalizado. La entrada de banca corporativa en la cobertura de grandes patrimonios acentúa la necesidad de ofrecer a las pymes familiares un asesoramiento de M&A independiente en el mid-market",
+              "fuente": "Europa Press, El Español"
             }
           ]
         }
       ]
     }
   ],
-  "markdown": "## Hoy\nLas operaciones con armamento pesado elevan la autonomía del ejército ucraniano tras ejecutar un ataque directo en la región rusa de Bryansk el 27 de diciembre mediante el primer uso de su misil balístico de fabricación nacional FP-7, desarrollado por la firma Fire Point con 200 km de alcance y coordinado con proyectiles Neptune y FP-5. En el frente de Oriente Medio, la tensión persiste con el cierre ininterrumpido del estrecho de Ormuz, tras registrarse tres potentes explosiones el 28 de diciembre en el barrio de Madi al sur de Beirut, que la milicia Hezbolá atribuyó a una reacción química en una fábrica de calzado.\n\nLa divergencia monetaria entre los dos principales bloques económicos marcará la política de tipos durante el ejercicio 2027. Los análisis de mercado proyectan que la Reserva Federal estadounidense mantendrá un sesgo restrictivo más agresivo mediante tres subidas adicionales de tipos, frente a un único incremento previsto por el Banco Central Europeo que coincidirá con la entrada de Pablo Hernández de Cos a la presidencia en marzo.\n\nFuentes: CNN en Español, El Periódico, elEconomista.es\n\n## Esta semana\nLas iniciativas de tregua en el conflicto de Europa Oriental sufren un colapso operativo inmediato. Las fuerzas armadas rusas reanudaron los ataques con misiles balísticos sobre la ciudad de Kiev entre el 25 y el 26 de diciembre, apenas una hora después de finalizar la primera pausa navideña de 48 horas coordinada por EE. UU., tras la cual el gobierno de Moscú rechazó la extensión solicitada por el presidente Zelenski.\n\nEl desarrollo y despliegue de modelos de inteligencia artificial cierra el año con un ritmo de lanzamientos sin precedentes en la industria. Las firmas OpenAI y Anthropic alcanzaron un catálogo conjunto de 73 modelos y variantes durante 2026, destacando la salida de GPT-6.3 Astra el 11 de diciembre, mientras que la publicación de la guía de optimización de prompts para Claude Opus 5.6 el 21 de diciembre fijó variaciones de costes operativos en la redacción de informes y contratos de entre un 33 % a la baja y un 40 % al alza.\n\nLa demanda de capacitación técnica en finanzas corporativas aumenta ante la exigencia de estructuración en el mid-market español. TECH Global University inició el 23 de diciembre la convocatoria de su programa especializado en M&A, valoración de empresas y operaciones de consultoría.\n\nFuentes: LaSexta, Vozpópuli, Origami, TECH Global University\n\n## Este mes\nLas políticas monetarias internacionales cerraron el ejercicio 2026 con un endurecimiento coordinado impulsado por las presiones inflacionarias. El Banco Central Europeo hizo efectivas el 23 de diciembre sus subidas de 25 puntos básicos, situando la facilidad de depósito en el 2,75 %, las operaciones principales de financiación en el 2,90 % y la facilidad marginal en el 3,15 %, tras elevar la previsión de inflación media para 2027 al 3,1 % debido al shock energético de Oriente Medio. En esa misma línea, la Reserva Federal de Estados Unidos incrementó los tipos 25 puntos básicos hasta la horquilla del 4,00 %-4,25 %, respaldada por una lectura del PCE subyacente del 3,26 % y una revisión de la tasa de crecimiento del PIB hasta el 2,9 %.\n\nEl sector de la inteligencia artificial corporativa giró a principios de diciembre hacia el despliegue masivo de arquitecturas de pesos abiertos para entornos de datos seguros, acelerado por los lanzamientos simultáneos de soluciones corporativas como Amazon Ergo, Google DeepMind CellGemma, NVIDIA Nemotron 4, Mistral Clipstral e IBM Granite Docling V2.\n\nLos estándares de valoración en el lower mid-market español muestran una alta exigencia en la depuración contable. Las transacciones de pymes en el cuarto trimestre de 2026 reflejan ajustes de entre el 15 % y el 30 % sobre el EBITDA contable para obtener la cifra normalizada, aplicando sobre esta última múltiplos de 4x a 7x en empresas de servicios B2B recurrentes y de 6x a 10x en compañías de software y modelos SaaS.\n\nFuentes: Rankia, Central Banking, Be Fun, Diariocrítico.com\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nLos datos de transacciones en el lower mid-market español ofrecen una métrica precisa para los mandatos de venta y valoración de la boutique. La práctica habitual de realizar ajustes de depuración de hasta el 30 % sobre el EBITDA contable permite a la firma estructurar cuadernos de venta mejor articulados para pymes familiares de servicios B2B, justificando múltiplos de salida de 4x a 7x ante la mayor selectividad del comprador industrial y los fondos de capital privado. La entrada de BBVA CIB en la cobertura directa de family offices incrementa la competencia en el segmento de grandes patrimonios, pero deja espacio en el segmento de operaciones medianas donde el cliente requiere asesoramiento independiente de M&A.\n\nFuentes: Diariocrítico.com, RankiaPro"
+  "markdown": "## Hoy\nLas tensiones de la guerra en Ucrania registran dos movimientos paralelos en la jornada. Moscú y Kiev han cerrado un nuevo canje que liberará a 700 soldados por cada bando este miércoles 30 de diciembre, elevando a 1.702 los prisioneros retornados por cada lado con la mediación de Washington. En el ámbito diplomático, Vladimir Putin reconoció la responsabilidad rusa por la incursión de un misil de crucero en el espacio aéreo de Finlandia atribuida a un fallo técnico involuntario, lo que no impidió que Suecia convocara al embajador ruso en protesta.\n\nEn el frente político e institucional estadounidense, Donald Trump atacó en Truth Social a la Reserva Federal, calificándola como el enemigo más grande y peligroso del país debido al coste de los tipos de interés. Casi en paralelo, la Export Controls Modernization Act se encamina a entrar en vigor la primera semana de enero tras su aprobación unánime en el Congreso, promulgándose sin la firma de Trump y vetando formalmente la exportación de chips avanzados como los Blackwell de Nvidia a China.\n\nFuentes: BioBioChile, El Periódico, La Jornada, Moncloa\n\n## Esta semana\nEl conflicto de Ucrania mantiene una intensificación de capacidades de largo alcance tras confirmarse el primer uso operativo de los misiles balísticos nacionales de la serie FP-7, fabricados por Fire Point con 200 km de alcance, en incursiones contra la región rusa de Briansk. Esta acción sigue a lo acordado desde el 27 de diciembre, elevando la autonomía de Kiev tras los ataques combinados previa tregua navideña.\n\nEn la vertiente de infraestructuras y logística militar global, el análisis de GEOPOL 21 confirmó la expansión de las acciones navales de Irán más allá del estrecho de Ormuz, alcanzando zonas de anclaje en Fujairah, infraestructuras en Basora y terminales de GNL en Qatar.\n\nLa industria de semiconductores acusa el endurecimiento regulatorio en el valor de sus cotizadas. Nvidia cerró Nochebuena en los 141,83 dólares tras sufrir una rebaja de calificación crediticia por parte de S&P Global Ratings a AA- derivada del riesgo regulatorio en exportaciones. Todo ello en una semana donde la firma Anthropic lanzó los modelos Claude Opus 5.6 y Claude Sonnet 5.6 a 4 y 2 dólares por millón de tokens de entrada respectivamente, mientras OpenAI abrió la vista previa de GPT-Ada.\n\nEn el mercado español, BBVA CIB desplegó el 22 de diciembre su servicio especializado de banca de inversión para family offices y grandes patrimonios, buscando asesorar transacciones corporativas de largo plazo desde su división de Global Wealth.\n\nFuentes: CNN en Español, GEOPOL 21, FinanceFeeds, QCode.cc, El Español\n\n## Este mes\nEl Banco Central Europeo y la Reserva Federal de EE. UU. concluyeron diciembre con endurecimientos monetarios para contener las presiones inflacionarias. El BCE elevó sus tipos en 25 puntos básicos el 17 de diciembre, dejando la facilidad de depósito en el 2,75 % y la financiación en el 2,90 %. Por su parte, la Fed aprobó por unanimidad el 9 de diciembre situar los fondos federales entre el 4,00 % y el 4,25 %. Pese al shock energético, IAE Business School situó la previsión de crecimiento global en el 3,1 %.\n\nEn el tablero de liderazgo internacional, Israel completó este mes un cambio institucional profundo con la suma de apoyos de Gadi Eisenkot para formar un nuevo gobierno, tras la pérdida de mayoría del bloque de Benjamín Netanyahu en otoño.\n\nEn Europa, la Comisión reforzó la supervisión bajo la Ley de Servicios Digitales y consolidó el consorcio DC-EDIC en París para impulsar la soberanía tecnológica. En inversión corporativa, se reveló que Nvidia canalizó más de 70.000 millones de dólares en 2026 en 148 rondas dentro del ecosistema de IA.\n\nEl mercado transaccional español acumuló hasta noviembre 2.780 operaciones por 83.979 millones de euros, una caída interanual del 12 % según TTR Data. Por sectores, el inmobiliario lideró con 608 transacciones, seguido por el software y servicios IT con 242 operaciones.\n\nFuentes: Decisiones BCE, Federal Reserve, IAE Business School, Ciudad Valencia, Geopol 21, Informat.ro, Europa Press\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nLos datos de cierre de año de TTR Data constatan una contracción del 12 % en el volumen de M&A en España, pero muestran resistencia en sectores específicos como software e IT (242 operaciones) e inmobiliario (608 operaciones). Esto permite enfocar los mandatos de venta hacia el buyer industrial en nichos tecnológicos, donde las valoraciones requieren justificar el EBITDA normalizado. La entrada de banca corporativa en la cobertura de grandes patrimonios acentúa la necesidad de ofrecer a las pymes familiares un asesoramiento de M&A independiente en el mid-market.\n\nFuentes: Europa Press, El Español"
 }
