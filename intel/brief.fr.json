@@ -1,62 +1,66 @@
 {
-  "fecha": "2026-12-29",
+  "fecha": "2026-12-30",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Libération échangée en Ukraine",
-      "valor": "1 400 soldats",
-      "fuente": "BioBioChile"
+      "etiqueta": "Pétrole Brent",
+      "valor": "91,21 USD",
+      "fuente": "DiarioBitcoin"
     },
     {
-      "etiqueta": "M & A en Espagne cumulé",
-      "valor": "83 979 M€",
-      "fuente": "Europa Press"
+      "etiqueta": "Capacité drones russes",
+      "valor": "2 000/mois",
+      "fuente": "El Español"
     },
     {
-      "etiqueta": "Investissement direct Nvidia dans l’IA",
+      "etiqueta": "Taux BCE dépôt",
+      "valor": "2,75 %",
+      "fuente": "BCE"
+    },
+    {
+      "etiqueta": "Investissement Nvidia 2026",
       "valor": "70 000 M$",
-      "fuente": "Informat.ro"
-    },
-    {
-      "etiqueta": "Immobilier M&A Espagne",
-      "valor": "608 opérations",
-      "fuente": "Europa Press"
+      "fuente": "growclub"
     }
   ],
   "horizontes": [
     {
       "horizonte": "Aujourd’hui",
-      "n": 4
+      "n": 3
     },
     {
       "horizonte": "Cette semaine",
-      "n": 6
+      "n": 4
     },
     {
       "horizonte": "Ce mois-ci",
-      "n": 8
+      "n": 3
     }
   ],
   "radar": null,
   "elaboracion": {
     "investigacion": "Gemini",
     "redaccion": [
-      "Gemini"
+      "Nemotron"
     ],
     "revision": null,
-    "texto": "Recherche : Gemini · Rédaction : Gemini"
+    "texto": "Recherche : Gemini · Rédaction : Nemotron"
   },
   "secciones": [
     {
       "titulo": "Aujourd’hui",
       "lineas": [
         {
-          "texto": "Les tensions de la guerre en Ukraine enregistrent deux mouvements parallèles dans la journée. Moscou et Kiev ont conclu un nouvel échange qui libérera 700 soldats de chaque côté ce mercredi 30 décembre, portant à 1 702 les prisonniers retournés de chaque côté avec la médiation de Washington. Sur le plan diplomatique, Vladimir Putin a reconnu la responsabilité russe pour l’incursion d’un missile de croisière dans l’espace aérien finlandais attribuée à un problème technique involontaire, ce qui n’a pas empêché la Suède de convoquer l’ambassadeur russe en protestation",
-          "fuente": "BioBioChile, El Periódico"
+          "texto": "L’Iran a fait état d’explosions et d’incendies sur trois pétroliers, causés par des mines marines dans le détroit d’Ormuz le 29 décembre, alors que la UKMTO a confirmé deux impacts de projectiles contre des pétroliers au large de Musandam, avec un blessé, maintenant le Brent à 91,21 USD et le WTI à 80,88 USD",
+          "fuente": "Al Mayadeen, Empresa Exterior, DiarioBitcoin"
         },
         {
-          "texto": "Sur le front politique et institutionnel américain, Donald Trump a attaqué sur Truth Social la Réserve fédérale, la qualifiant d’ennemi le plus grand et le plus dangereux du pays en raison du coût des taux d’intérêt. Presque en parallèle, l’Export Controls Modernization Act est sur le point d’entrer en vigueur la première semaine de janvier après son approbation unanime au Congrès, promulguée sans la signature de Trump et interdisant formellement l’exportation de puces avancées telles que les Blackwell de Nvidia vers la Chine",
-          "fuente": "La Jornada, Moncloa"
+          "texto": "Cuba a rompu ses relations diplomatiques avec les États-Unis le 29 décembre, après des frappes aériennes ordonnées par Trump contre le port de La Havane",
+          "fuente": "Democracy Now!"
+        },
+        {
+          "texto": "La Russie a atteint une capacité de production supérieure à 2 000 drones à réaction Geran 4 et 5 par mois, tandis que l’Ukraine a consolidé l’usage opérationnel de son missile balistique national FP-7 de 200 km développé par Fire Point",
+          "fuente": "El Español, CNN en Español"
         }
       ]
     },
@@ -64,20 +68,20 @@
       "titulo": "Cette semaine",
       "lineas": [
         {
-          "texto": "Le conflit en Ukraine maintient une intensification des capacités de longue portée après la confirmation du premier usage opérationnel des missiles balistiques nationaux de la série FP-7, fabriqués par Fire Point avec une portée de 200 km, lors d’incursions contre la région russe de Briansk. Cette action fait suite aux accords conclus à partir du 27 décembre, augmentant l’autonomie de Kiev après les attaques combinées avant la trêve de Noël",
-          "fuente": "CNN en Español"
+          "texto": "OpenAI a augmenté de 22,3 points le score OECI agrégé de ses modèles entre janvier et décembre 2026, plaçant GPT-Ada à 176,9 points contre 176,1 pour Claude Opus 5.6 d’Anthropic",
+          "fuente": "TokenPost, FomoEra"
         },
         {
-          "texto": "Dans le volet infrastructures et logistique militaire globale, l’analyse de GEOPOL 21 a confirmé l’expansion des actions navales de l’Iran au-delà du détroit d’Ormuz, atteignant des zones d’ancrage à Fujairah, des infrastructures à Bassorah et des terminaux de GNL au Qatar",
-          "fuente": "GEOPOL 21"
+          "texto": "Nvidia a injecté au moins 70 000 millions de dollars dans 148 levées de fonds de start-up d’IA et de neoclouds durant 2026 et a racheté ses actions pour 58 100 millions sur les neuf mois jusqu’à octobre",
+          "fuente": "growclub, FomoEra"
         },
         {
-          "texto": "L’industrie des semi-conducteurs subit le durcissement réglementaire dans la valeur de ses cotisations. Nvidia a clôturé le soir de Noël à 141,83 dollars après avoir subi une dégradation de sa notation de crédit par S&P Global Ratings à AA- due au risque réglementaire à l’exportation. Tout cela dans une semaine où la firme Anthropic a lancé les modèles Claude Opus 5.6 et Claude Sonnet 5.6 à 4 et 2 dollars par million de tokens d’entrée respectivement, tandis qu’OpenAI a ouvert l’aperçu de GPT-Ada",
-          "fuente": "FinanceFeeds, QCode.cc"
+          "texto": "Trump et Bessent ont accordé une prorogation de six mois, jusqu’au 10 juillet 2027, de la trêve tarifaire mutuelle avec la Chine qui expirait en janvier",
+          "fuente": "Animal Político"
         },
         {
-          "texto": "Sur le marché espagnol, BBVA CIB a déployé le 22 décembre son service spécialisé de banque d’investissement pour les family offices et les grands patrimoines, cherchant à conseiller des transactions corporatives à long terme depuis sa division de Global Wealth",
-          "fuente": "El Español"
+          "texto": "Le marché M&A ibérique a enregistré un recul de 15 % sur un an en volume d’opérations, reflétant une forte sélectivité des fonds de private equity",
+          "fuente": "Vaultinum"
         }
       ]
     },
@@ -85,20 +89,16 @@
       "titulo": "Ce mois-ci",
       "lineas": [
         {
-          "texto": "La Banque centrale européenne et la Réserve fédérale des États-Unis ont conclu décembre avec des durcissements monétaires pour contenir les pressions inflationnistes. La BCE a relevé ses taux de 25 points de base le 17 décembre, laissant la facilité de dépôt à 2,75 % et le financement à 2,90 %. De son côté, la Fed a approuvé à l’unanimité le 9 décembre de situer les fonds fédéraux entre 4,00 % et 4,25 %. Malgré le choc énergétique, l’IAE Business School a situ la prévision de croissance mondiale à 3,1 %",
-          "fuente": "Decisiones BCE, Federal Reserve, IAE Business School"
+          "texto": "La BCE a relevé ses taux de 25 points de base le 17 décembre, portant la facilité de dépôt à 2,75 % et le taux de refinancement à 2,90 %, avec une inflation de la zone euro à 3,7 % et des projections moyennes à 3,1 % pour 2026 et 2027",
+          "fuente": "BCE, Morningstar España"
         },
         {
-          "texto": "Dans l’échiquier du leadership international, Israël a achevé ce mois un changement institutionnel profond avec le ralliement de soutiens de Gadi Eisenkot pour former un nouveau gouvernement, après la perte de la majorité du bloc de Benyamin Netanyahou à l’automne",
-          "fuente": "Ciudad Valencia"
+          "texto": "La Fed a relevé ses taux de 25 points de base les 8-9 décembre, à la fourchette 4,00 %-4,25 %, projetant une croissance du PIB américain de 2,9 % et une inflation PCE de 3,84 % en 2026",
+          "fuente": "Federal Reserve"
         },
         {
-          "texto": "En Europe, la Commission a renforcé la surveillance en vertu de la Loi sur les services numériques et a consolidé le consortium DC-EDIC à Paris pour impulser la souveraineté technologique. Dans l’investissement corporate, il a été révélé que Nvidia a canalisé plus de 70 000 millions de dollars en 2026 dans 148 rondes au sein de l’écosystème de l’IA",
-          "fuente": "Geopol 21, Informat.ro"
-        },
-        {
-          "texto": "Le marché transactionnel espagnol a accumulé jusqu’en novembre 2 780 opérations pour 83 979 millions d’euros, une baisse interannuelle de 12 % selon TTR Data. Par secteurs, l’immobilier a mené avec 608 transactions, suivi par le logiciel et les services informatiques avec 242 opérations",
-          "fuente": "Europa Press"
+          "texto": "KPMG Espagne a dominé le conseil financier parmi les Big Four avec 184 opérations au total et 167 mandats de due diligence (40 % de part de marché), incluant 23 opérations pures de M&A, 25 processus de dette et plus de 1 300 millions dans des portefeuilles de créances douteuses",
+          "fuente": "Forbes España, KPMG"
         }
       ]
     },
@@ -107,16 +107,16 @@
       "lineas": [],
       "subsecciones": [
         {
-          "titulo": "Atouts pour CT Advisory",
+          "titulo": "Leviers pour CT Advisory",
           "lineas": [
             {
-              "texto": "Les données de clôture d’année de TTR Data constatent une contraction de 12 % du volume de M&A en Espagne, mais montrent une résistance dans des secteurs spécifiques comme le logiciel et l’informatique (242 opérations) et l’immobilier (608 opérations). Cela permet d’orienter les mandats de vente vers l’acheteur industriel dans les niches technologiques, où les valorisations requièrent de justifier l’EBITDA normalisé. L’entrée de la banque corporate dans la couverture des grands patrimoines accentue la nécessité d’offrir aux PME familiales un conseil en M&A indépendant dans le mid-market",
-              "fuente": "Europa Press, El Español"
+              "texto": "La contraction de 15 % du marché M&A ibérique et la domination de KPMG en due diligence avec 167 mandats (40 % de part de marché) confirment que l’origination doit s’adresser aux acheteurs industriels dans les niches technologiques, ainsi qu’aux processus de dette (25 mandats KPMG) et aux créances douteuses (> 1 300 M€), où la valorisation exige de normaliser l’EBITDA et de structurer un financement alternatif face à la sélectivité des fonds de private equity",
+              "fuente": "Vaultinum, Forbes España, KPMG"
             }
           ]
         }
       ]
     }
   ],
-  "markdown": "## Aujourd’hui\nLes tensions de la guerre en Ukraine enregistrent deux mouvements parallèles dans la journée. Moscou et Kiev ont conclu un nouvel échange qui libérera 700 soldats de chaque côté ce mercredi 30 décembre, portant à 1 702 les prisonniers retournés de chaque côté avec la médiation de Washington. Sur le plan diplomatique, Vladimir Putin a reconnu la responsabilité russe pour l’incursion d’un missile de croisière dans l’espace aérien finlandais attribuée à un problème technique involontaire, ce qui n’a pas empêché la Suède de convoquer l’ambassadeur russe en protestation.\n\nSur le front politique et institutionnel américain, Donald Trump a attaqué sur Truth Social la Réserve fédérale, la qualifiant d’ennemi le plus grand et le plus dangereux du pays en raison du coût des taux d’intérêt. Presque en parallèle, l’Export Controls Modernization Act est sur le point d’entrer en vigueur la première semaine de janvier après son approbation unanime au Congrès, promulguée sans la signature de Trump et interdisant formellement l’exportation de puces avancées telles que les Blackwell de Nvidia vers la Chine.\n\nSources : BioBioChile, El Periódico, La Jornada, Moncloa\n\n## Cette semaine\nLe conflit en Ukraine maintient une intensification des capacités de longue portée après la confirmation du premier usage opérationnel des missiles balistiques nationaux de la série FP-7, fabriqués par Fire Point avec une portée de 200 km, lors d’incursions contre la région russe de Briansk. Cette action fait suite aux accords conclus à partir du 27 décembre, augmentant l’autonomie de Kiev après les attaques combinées avant la trêve de Noël.\n\nDans le volet infrastructures et logistique militaire globale, l’analyse de GEOPOL 21 a confirmé l’expansion des actions navales de l’Iran au-delà du détroit d’Ormuz, atteignant des zones d’ancrage à Fujairah, des infrastructures à Bassorah et des terminaux de GNL au Qatar.\n\nL’industrie des semi-conducteurs subit le durcissement réglementaire dans la valeur de ses cotisations. Nvidia a clôturé le soir de Noël à 141,83 dollars après avoir subi une dégradation de sa notation de crédit par S&P Global Ratings à AA- due au risque réglementaire à l’exportation. Tout cela dans une semaine où la firme Anthropic a lancé les modèles Claude Opus 5.6 et Claude Sonnet 5.6 à 4 et 2 dollars par million de tokens d’entrée respectivement, tandis qu’OpenAI a ouvert l’aperçu de GPT-Ada.\n\nSur le marché espagnol, BBVA CIB a déployé le 22 décembre son service spécialisé de banque d’investissement pour les family offices et les grands patrimoines, cherchant à conseiller des transactions corporatives à long terme depuis sa division de Global Wealth.\n\nSources : CNN en Español, GEOPOL 21, FinanceFeeds, QCode.cc, El Español\n\n## Ce mois-ci\nLa Banque centrale européenne et la Réserve fédérale des États-Unis ont conclu décembre avec des durcissements monétaires pour contenir les pressions inflationnistes. La BCE a relevé ses taux de 25 points de base le 17 décembre, laissant la facilité de dépôt à 2,75 % et le financement à 2,90 %. De son côté, la Fed a approuvé à l’unanimité le 9 décembre de situer les fonds fédéraux entre 4,00 % et 4,25 %. Malgré le choc énergétique, l’IAE Business School a situ la prévision de croissance mondiale à 3,1 %.\n\nDans l’échiquier du leadership international, Israël a achevé ce mois un changement institutionnel profond avec le ralliement de soutiens de Gadi Eisenkot pour former un nouveau gouvernement, après la perte de la majorité du bloc de Benyamin Netanyahou à l’automne.\n\nEn Europe, la Commission a renforcé la surveillance en vertu de la Loi sur les services numériques et a consolidé le consortium DC-EDIC à Paris pour impulser la souveraineté technologique. Dans l’investissement corporate, il a été révélé que Nvidia a canalisé plus de 70 000 millions de dollars en 2026 dans 148 rondes au sein de l’écosystème de l’IA.\n\nLe marché transactionnel espagnol a accumulé jusqu’en novembre 2 780 opérations pour 83 979 millions d’euros, une baisse interannuelle de 12 % selon TTR Data. Par secteurs, l’immobilier a mené avec 608 transactions, suivi par le logiciel et les services informatiques avec 242 opérations.\n\nSources : Decisiones BCE, Federal Reserve, IAE Business School, Ciudad Valencia, Geopol 21, Informat.ro, Europa Press\n\n## Radar stratégique\n### Opérations et marché de entreprises\nLes données de clôture d’année de TTR Data constatent une contraction de 12 % du volume de M&A en Espagne, mais montrent une résistance dans des secteurs spécifiques comme le logiciel et l’informatique (242 opérations) et l’immobilier (608 opérations). Cela permet d’orienter les mandats de vente vers l’acheteur industriel dans les niches technologiques, où les valorisations requièrent de justifier l’EBITDA normalisé. L’entrée de la banque corporate dans la couverture des grands patrimoines accentue la nécessité d’offrir aux PME familiales un conseil en M&A indépendant dans le mid-market.\n\nSources : Europa Press, El Español"
+  "markdown": "## Aujourd’hui\nL’Iran a fait état d’explosions et d’incendies sur trois pétroliers, causés par des mines marines dans le détroit d’Ormuz le 29 décembre, alors que la UKMTO a confirmé deux impacts de projectiles contre des pétroliers au large de Musandam, avec un blessé, maintenant le Brent à 91,21 USD et le WTI à 80,88 USD.\n\nCuba a rompu ses relations diplomatiques avec les États-Unis le 29 décembre, après des frappes aériennes ordonnées par Trump contre le port de La Havane.\n\nLa Russie a atteint une capacité de production supérieure à 2 000 drones à réaction Geran 4 et 5 par mois, tandis que l’Ukraine a consolidé l’usage opérationnel de son missile balistique national FP-7 de 200 km développé par Fire Point.\n\nSources : Al Mayadeen, Empresa Exterior, DiarioBitcoin, Democracy Now!, El Español, CNN en Español\n\n## Cette semaine\nOpenAI a augmenté de 22,3 points le score OECI agrégé de ses modèles entre janvier et décembre 2026, plaçant GPT-Ada à 176,9 points contre 176,1 pour Claude Opus 5.6 d’Anthropic.\n\nNvidia a injecté au moins 70 000 millions de dollars dans 148 levées de fonds de start-up d’IA et de neoclouds durant 2026 et a racheté ses actions pour 58 100 millions sur les neuf mois jusqu’à octobre.\n\nTrump et Bessent ont accordé une prorogation de six mois, jusqu’au 10 juillet 2027, de la trêve tarifaire mutuelle avec la Chine qui expirait en janvier.\n\nLe marché M&A ibérique a enregistré un recul de 15 % sur un an en volume d’opérations, reflétant une forte sélectivité des fonds de private equity.\n\nSources : TokenPost, FomoEra, growclub, Animal Político, Vaultinum\n\n## Ce mois-ci\nLa BCE a relevé ses taux de 25 points de base le 17 décembre, portant la facilité de dépôt à 2,75 % et le taux de refinancement à 2,90 %, avec une inflation de la zone euro à 3,7 % et des projections moyennes à 3,1 % pour 2026 et 2027.\n\nLa Fed a relevé ses taux de 25 points de base les 8-9 décembre, à la fourchette 4,00 %-4,25 %, projetant une croissance du PIB américain de 2,9 % et une inflation PCE de 3,84 % en 2026.\n\nKPMG Espagne a dominé le conseil financier parmi les Big Four avec 184 opérations au total et 167 mandats de due diligence (40 % de part de marché), incluant 23 opérations pures de M&A, 25 processus de dette et plus de 1 300 millions dans des portefeuilles de créances douteuses.\n\nSources : BCE, Morningstar España, Federal Reserve, Forbes España, KPMG\n\n## Radar stratégique\n### Opérations et marché de entreprises\nLa contraction de 15 % du marché M&A ibérique et la domination de KPMG en due diligence avec 167 mandats (40 % de part de marché) confirment que l’origination doit s’adresser aux acheteurs industriels dans les niches technologiques, ainsi qu’aux processus de dette (25 mandats KPMG) et aux créances douteuses (> 1 300 M€), où la valorisation exige de normaliser l’EBITDA et de structurer un financement alternatif face à la sélectivité des fonds de private equity.\n\nSources : Vaultinum, Forbes España, KPMG"
 }
