@@ -1,26 +1,26 @@
 {
-  "fecha": "2026-12-30",
+  "fecha": "2026-12-31",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Crudo Brent",
-      "valor": "91,21 USD",
-      "fuente": "DiarioBitcoin"
+      "etiqueta": "Arancel cobre EE. UU.",
+      "valor": "15%",
+      "fuente": "Lianhe Zaobao"
     },
     {
-      "etiqueta": "Capacidad drones rusos",
-      "valor": "2.000/mes",
-      "fuente": "El Español"
+      "etiqueta": "Veto vehículos China",
+      "valor": "2042",
+      "fuente": "Lianhe Zaobao"
     },
     {
-      "etiqueta": "Tipos BCE depósito",
+      "etiqueta": "Tipo depósito BCE",
       "valor": "2,75%",
       "fuente": "BCE"
     },
     {
       "etiqueta": "Inversión Nvidia 2026",
-      "valor": "70.000 M$",
-      "fuente": "growclub"
+      "valor": "70.100 M$",
+      "fuente": "Anadolu Ajansı"
     }
   ],
   "horizontes": [
@@ -30,11 +30,11 @@
     },
     {
       "horizonte": "Esta semana",
-      "n": 4
+      "n": 5
     },
     {
       "horizonte": "Este mes",
-      "n": 3
+      "n": 6
     }
   ],
   "radar": null,
@@ -51,16 +51,8 @@
       "titulo": "Hoy",
       "lineas": [
         {
-          "texto": "Irán reportó explosiones e incendios en tres petroleros por minas marinas en el estrecho de Ormuz el 29 de diciembre, mientras la UKMTO confirmó dos impactos de proyectiles contra buques cisterna frente a Musandam con un herido, manteniendo el Brent en 91,21 USD y el WTI en 80,88 USD",
-          "fuente": "Al Mayadeen, Empresa Exterior, DiarioBitcoin"
-        },
-        {
-          "texto": "Cuba rompió relaciones diplomáticas con EE. UU. el 29 de diciembre tras ataques aéreos ordenados por Trump contra el puerto de La Habana",
-          "fuente": "Democracy Now!"
-        },
-        {
-          "texto": "Rusia alcanzó una capacidad productiva superior a 2.000 drones a reacción Geran 4 y 5 mensuales, mientras Ucrania consolidó el uso operativo de su misil balístico nacional FP-7 de 200 km desarrollado por Fire Point",
-          "fuente": "El Español, CNN en Español"
+          "texto": "Rusia ejecutó un paquete masivo de misiles y drones de largo alcance contra Ucrania, incluidas Kyiv y Zaporizhzhia, entre el 29 y el 30 de diciembre, horas antes de expirar la tregua de Año Nuevo. Simultáneamente, Trump firmó una proclamación que impone un arancel del 15% al cobre refinado a partir del 1 de enero de 2027, escalando al 30% en 2028, y una ley que veta la importación de vehículos, camiones y autobuses fabricados en China hasta al menos 2042. En el frente energético, el ISW advierte que Irán calibra sus ataques en el estrecho de Ormuz para erosionar la voluntad política de EE. UU. sin desencadenar una guerra abierta",
+          "fuente": "ISW, Lianhe Zaobao"
         }
       ]
     },
@@ -68,20 +60,24 @@
       "titulo": "Esta semana",
       "lineas": [
         {
-          "texto": "OpenAI elevó 22,3 puntos la puntuación agregada OECI de sus modelos entre enero y diciembre de 2026, situando a GPT-Ada en 176,9 puntos frente a los 176,1 de Claude Opus 5.6 de Anthropic",
-          "fuente": "TokenPost, FomoEra"
+          "texto": "EE. UU. y China prorrogaron seis meses, hasta el 10 de julio de 2027, la tregua comercial del Acuerdo de Busan, evitando una escalada arancelaria inmediata y restricciones de tierras raras",
+          "fuente": "The Guardian"
         },
         {
-          "texto": "Nvidia inyectó al menos 70.000 millones de dólares en 148 rondas de startups de IA y neoclouds durante 2026 y recompró acciones por 58.100 millones en los nueve meses hasta octubre",
-          "fuente": "growclub, FomoEra"
+          "texto": "El Congreso aprobó por unanimidad la Ley S. 6088 de bloqueo permanente de chips de IA avanzados y equipos de fabricación a China; Trump confirmó que no la vetará, permitiendo su entrada en vigor tácita",
+          "fuente": "Investing.com"
         },
         {
-          "texto": "Trump y Bessent acordaron prorrogar seis meses, hasta el 10 de julio de 2027, la tregua arancelaria mutua con China que expiraba en enero",
-          "fuente": "Animal Político"
+          "texto": "Anthropic y OpenAI lanzaron modelos de frontera enfocados en ciberseguridad ofensiva y defensiva (Claude Opus 5.6, Sonnet 5.6 y GPT-6.2 Cyber) los días 21-22 de diciembre",
+          "fuente": "Blogger / Google Threat Intel"
         },
         {
-          "texto": "El mercado M&A ibérico acumuló un descenso interanual del 15% en volumen de operaciones, reflejando una fuerte selectividad de los fondos de private equity",
-          "fuente": "Vaultinum"
+          "texto": "Nvidia desplegó al menos 70.100 millones de dólares en 2026 comprando capital de empresas de IA, nubes y centros de datos, incluyendo 10.000 millones en Anthropic y rondas en OpenAI y xAI, elevando sus adquisiciones de valores en nueve meses a 58.100 millones (+1.073% interanual según SEC)",
+          "fuente": "Anadolu Ajansı"
+        },
+        {
+          "texto": "En Irak, las fuerzas de seguridad elevaron la alerta máxima tras amenazas directas de Kataib Hezbollah contra la Embajada de EE. UU. en Bagdad",
+          "fuente": "Conflict Digest / Reuters"
         }
       ]
     },
@@ -89,16 +85,16 @@
       "titulo": "Este mes",
       "lineas": [
         {
-          "texto": "El BCE subió 25 puntos básicos el 17 de diciembre, dejando la facilidad de depósito en el 2,75% y el tipo de refinanciación en el 2,90%, con la inflación eurozona en el 3,7% y proyecciones medias al 3,1% para 2026 y 2027",
-          "fuente": "BCE, Morningstar España"
+          "texto": "El BCE subió 25 puntos básicos el 17 de diciembre, situando la facilidad de depósito en el 2,75%, la de refinanciación en el 2,90% y la marginal en el 3,15%, citando la persistencia del shock energético. La Fed elevó 25 puntos básicos el 9 de diciembre al rango 4,00%-4,25% (voto 12-0), con la prime rate en 7,25% y proyección mediana al 4,6% para finales de 2027",
+          "fuente": "BCE, Stablecoin Insider / Federal Reserve"
         },
         {
-          "texto": "La Fed elevó 25 puntos básicos el 8-9 de diciembre al rango 4,00%-4,25%, proyectando un PIB estadounidense del 2,9% y una inflación PCE del 3,84% en 2026",
-          "fuente": "Federal Reserve"
+          "texto": "S&P rebajó la calificación de Nvidia de AA a AA- a mediados de diciembre por escrutinio regulatorio de exportaciones y políticas financieras agresivas. Epoch AI registra una cadencia récord en 2026: OpenAI lanzó 34 modelos (uno cada 12 días) y Anthropic 17 (uno cada 21), con el 52,5% ya multimodales y los pesos abiertos cayendo al 38%",
+          "fuente": "Arageek, AI Workshop"
         },
         {
-          "texto": "KPMG España lideró el asesoramiento financiero entre las Big Four con 184 operaciones totales y 167 mandatos de due diligence (40% de cuota), incluyendo 23 deals puros de M&A, 25 procesos de deuda y más de 1.300 millones en carteras de NPLs",
-          "fuente": "Forbes España, KPMG"
+          "texto": "En España, el lower mid-market concentra la actividad M&A 2026, impulsado por la presión de salida de fondos con carteras superiores a 5 años de retención media y la sucesión en empresas familiares. Ashurst y Herbert Smith Freehills documentan un endurecimiento del control de inversiones extranjeras y una CNMC más intervencionista, elevando costes de transacción y cláusulas de riesgo regulatorio en los contratos",
+          "fuente": "Grafton Corporate / Global Law Experts, Ashurst Perkins Coie"
         }
       ]
     },
@@ -110,13 +106,21 @@
           "titulo": "Edges para CT Advisory",
           "lineas": [
             {
-              "texto": "La contracción del 15% en el mercado M&A ibérico y el dominio de KPMG en due diligence con 167 mandatos (40% cuota) confirman que la origination debe dirigirse a compradores industriales en nichos tecnológicos y a procesos de deuda (25 mandatos KPMG) y NPLs (>1.300 M€), donde la valoración exige normalizar EBITDA y estructurar financiación alternativa frente a la selectividad de los fondos de private equity",
-              "fuente": "Vaultinum, Forbes España, KPMG"
+              "texto": "El M&A español se concentra en lower mid-market por presión de salida de fondos (carteras >5 años) y relevo generacional familiar, mientras el endurecimiento del screening de IED y la CNMC intervencionista encarecen los procesos y exigen cláusulas de riesgo regulatorio específicas",
+              "fuente": "Grafton Corporate / Global Law Experts, Ashurst Perkins Coie"
+            },
+            {
+              "texto": "La rebaja de Nvidia a AA- por S&P señala que el escrutinio de exportaciones y la apalancamiento agresivo penalizan crédito incluso en large caps tecnológicas, referencia directa para valorar estructuras de deuda en deals tecnológicos medianos",
+              "fuente": "Arageek"
+            },
+            {
+              "texto": "La explosión de capex en IA (Nvidia +1.073% en compras de capital en 9 meses) y el cierre de código abierto (pesos abiertos 38%) desplazan la creación de valor hacia infraestructura propietaria y vertical SaaS defensiva, nichos donde compradores industriales pueden pagar prima estratégica frente a la selectividad del private equity",
+              "fuente": "Anadolu Ajansı, AI Workshop"
             }
           ]
         }
       ]
     }
   ],
-  "markdown": "## Hoy\nIrán reportó explosiones e incendios en tres petroleros por minas marinas en el estrecho de Ormuz el 29 de diciembre, mientras la UKMTO confirmó dos impactos de proyectiles contra buques cisterna frente a Musandam con un herido, manteniendo el Brent en 91,21 USD y el WTI en 80,88 USD.\n\nCuba rompió relaciones diplomáticas con EE. UU. el 29 de diciembre tras ataques aéreos ordenados por Trump contra el puerto de La Habana.\n\nRusia alcanzó una capacidad productiva superior a 2.000 drones a reacción Geran 4 y 5 mensuales, mientras Ucrania consolidó el uso operativo de su misil balístico nacional FP-7 de 200 km desarrollado por Fire Point.\n\nFuentes: Al Mayadeen, Empresa Exterior, DiarioBitcoin, Democracy Now!, El Español, CNN en Español\n\n## Esta semana\nOpenAI elevó 22,3 puntos la puntuación agregada OECI de sus modelos entre enero y diciembre de 2026, situando a GPT-Ada en 176,9 puntos frente a los 176,1 de Claude Opus 5.6 de Anthropic.\n\nNvidia inyectó al menos 70.000 millones de dólares en 148 rondas de startups de IA y neoclouds durante 2026 y recompró acciones por 58.100 millones en los nueve meses hasta octubre.\n\nTrump y Bessent acordaron prorrogar seis meses, hasta el 10 de julio de 2027, la tregua arancelaria mutua con China que expiraba en enero.\n\nEl mercado M&A ibérico acumuló un descenso interanual del 15% en volumen de operaciones, reflejando una fuerte selectividad de los fondos de private equity.\n\nFuentes: TokenPost, FomoEra, growclub, Animal Político, Vaultinum\n\n## Este mes\nEl BCE subió 25 puntos básicos el 17 de diciembre, dejando la facilidad de depósito en el 2,75% y el tipo de refinanciación en el 2,90%, con la inflación eurozona en el 3,7% y proyecciones medias al 3,1% para 2026 y 2027.\n\nLa Fed elevó 25 puntos básicos el 8-9 de diciembre al rango 4,00%-4,25%, proyectando un PIB estadounidense del 2,9% y una inflación PCE del 3,84% en 2026.\n\nKPMG España lideró el asesoramiento financiero entre las Big Four con 184 operaciones totales y 167 mandatos de due diligence (40% de cuota), incluyendo 23 deals puros de M&A, 25 procesos de deuda y más de 1.300 millones en carteras de NPLs.\n\nFuentes: BCE, Morningstar España, Federal Reserve, Forbes España, KPMG\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nLa contracción del 15% en el mercado M&A ibérico y el dominio de KPMG en due diligence con 167 mandatos (40% cuota) confirman que la origination debe dirigirse a compradores industriales en nichos tecnológicos y a procesos de deuda (25 mandatos KPMG) y NPLs (>1.300 M€), donde la valoración exige normalizar EBITDA y estructurar financiación alternativa frente a la selectividad de los fondos de private equity.\n\nFuentes: Vaultinum, Forbes España, KPMG"
+  "markdown": "## Hoy\nRusia ejecutó un paquete masivo de misiles y drones de largo alcance contra Ucrania, incluidas Kyiv y Zaporizhzhia, entre el 29 y el 30 de diciembre, horas antes de expirar la tregua de Año Nuevo. Simultáneamente, Trump firmó una proclamación que impone un arancel del 15% al cobre refinado a partir del 1 de enero de 2027, escalando al 30% en 2028, y una ley que veta la importación de vehículos, camiones y autobuses fabricados en China hasta al menos 2042. En el frente energético, el ISW advierte que Irán calibra sus ataques en el estrecho de Ormuz para erosionar la voluntad política de EE. UU. sin desencadenar una guerra abierta.\n\nFuentes: ISW, Lianhe Zaobao\n\n## Esta semana\nEE. UU. y China prorrogaron seis meses, hasta el 10 de julio de 2027, la tregua comercial del Acuerdo de Busan, evitando una escalada arancelaria inmediata y restricciones de tierras raras.\n\nEl Congreso aprobó por unanimidad la Ley S. 6088 de bloqueo permanente de chips de IA avanzados y equipos de fabricación a China; Trump confirmó que no la vetará, permitiendo su entrada en vigor tácita.\n\nAnthropic y OpenAI lanzaron modelos de frontera enfocados en ciberseguridad ofensiva y defensiva (Claude Opus 5.6, Sonnet 5.6 y GPT-6.2 Cyber) los días 21-22 de diciembre.\n\nNvidia desplegó al menos 70.100 millones de dólares en 2026 comprando capital de empresas de IA, nubes y centros de datos, incluyendo 10.000 millones en Anthropic y rondas en OpenAI y xAI, elevando sus adquisiciones de valores en nueve meses a 58.100 millones (+1.073% interanual según SEC).\n\nEn Irak, las fuerzas de seguridad elevaron la alerta máxima tras amenazas directas de Kataib Hezbollah contra la Embajada de EE. UU. en Bagdad.\n\nFuentes: The Guardian, Investing.com, Blogger / Google Threat Intel, Anadolu Ajansı, Conflict Digest / Reuters\n\n## Este mes\nEl BCE subió 25 puntos básicos el 17 de diciembre, situando la facilidad de depósito en el 2,75%, la de refinanciación en el 2,90% y la marginal en el 3,15%, citando la persistencia del shock energético. La Fed elevó 25 puntos básicos el 9 de diciembre al rango 4,00%-4,25% (voto 12-0), con la prime rate en 7,25% y proyección mediana al 4,6% para finales de 2027.\n\nS&P rebajó la calificación de Nvidia de AA a AA- a mediados de diciembre por escrutinio regulatorio de exportaciones y políticas financieras agresivas. Epoch AI registra una cadencia récord en 2026: OpenAI lanzó 34 modelos (uno cada 12 días) y Anthropic 17 (uno cada 21), con el 52,5% ya multimodales y los pesos abiertos cayendo al 38%.\n\nEn España, el lower mid-market concentra la actividad M&A 2026, impulsado por la presión de salida de fondos con carteras superiores a 5 años de retención media y la sucesión en empresas familiares. Ashurst y Herbert Smith Freehills documentan un endurecimiento del control de inversiones extranjeras y una CNMC más intervencionista, elevando costes de transacción y cláusulas de riesgo regulatorio en los contratos.\n\nFuentes: BCE, Stablecoin Insider / Federal Reserve, Arageek, AI Workshop, Grafton Corporate / Global Law Experts, Ashurst Perkins Coie\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nEl M&A español se concentra en lower mid-market por presión de salida de fondos (carteras >5 años) y relevo generacional familiar, mientras el endurecimiento del screening de IED y la CNMC intervencionista encarecen los procesos y exigen cláusulas de riesgo regulatorio específicas.\n\nLa rebaja de Nvidia a AA- por S&P señala que el escrutinio de exportaciones y la apalancamiento agresivo penalizan crédito incluso en large caps tecnológicas, referencia directa para valorar estructuras de deuda en deals tecnológicos medianos.\n\nLa explosión de capex en IA (Nvidia +1.073% en compras de capital en 9 meses) y el cierre de código abierto (pesos abiertos 38%) desplazan la creación de valor hacia infraestructura propietaria y vertical SaaS defensiva, nichos donde compradores industriales pueden pagar prima estratégica frente a la selectividad del private equity.\n\nFuentes: Grafton Corporate / Global Law Experts, Ashurst Perkins Coie, Arageek, Anadolu Ajansı, AI Workshop"
 }

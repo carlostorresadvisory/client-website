@@ -1,62 +1,58 @@
 {
-  "fecha": "2026-12-29",
+  "fecha": "2026-12-31",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Prisoner swap in Ukraine",
-      "valor": "1,400 soldiers",
-      "fuente": "BioBioChile"
+      "etiqueta": "US copper tariffs",
+      "valor": "15%",
+      "fuente": "Lianhe Zaobao"
     },
     {
-      "etiqueta": "Corporate M&A Spain cumulative",
-      "valor": "€83,979M",
-      "fuente": "Europa Press"
+      "etiqueta": "Ban Chinese vehicles",
+      "valor": "2042",
+      "fuente": "Lianhe Zaobao"
     },
     {
-      "etiqueta": "Nvidia direct investment in AI",
-      "valor": "$70,000M",
-      "fuente": "Informat.ro"
+      "etiqueta": "ECB deposit rate",
+      "valor": "2.75%",
+      "fuente": "BCE"
     },
     {
-      "etiqueta": "Real estate M&A Spain",
-      "valor": "608 deals",
-      "fuente": "Europa Press"
+      "etiqueta": "Nvidia investment 2026",
+      "valor": "$70,100M",
+      "fuente": "Anadolu Ajansı"
     }
   ],
   "horizontes": [
     {
       "horizonte": "Today",
-      "n": 4
+      "n": 3
     },
     {
       "horizonte": "This week",
-      "n": 6
+      "n": 5
     },
     {
       "horizonte": "This month",
-      "n": 8
+      "n": 6
     }
   ],
   "radar": null,
   "elaboracion": {
     "investigacion": "Gemini",
     "redaccion": [
-      "Gemini"
+      "Nemotron"
     ],
     "revision": null,
-    "texto": "Research: Gemini · Writing: Gemini"
+    "texto": "Research: Gemini · Writing: Nemotron"
   },
   "secciones": [
     {
       "titulo": "Today",
       "lineas": [
         {
-          "texto": "Ukraine war tensions show two parallel moves. Moscow and Kyiv closed a new swap releasing 700 soldiers per side this Wednesday, December 30, raising to 1,702 the prisoners returned per side with Washington mediation. Diplomatically, Vladimir Putin admitted Russian responsibility for a cruise missile incursion into Finnish airspace blamed on an involuntary technical failure, which did not stop Sweden from summoning the Russian ambassador in protest.",
-          "fuente": "BioBioChile, El Periódico"
-        },
-        {
-          "texto": "On the U.S. political and institutional front, Donald Trump attacked the Federal Reserve on Truth Social, calling it the country's biggest and most dangerous enemy due to interest rate costs. Almost in parallel, the Export Controls Modernization Act is set to take effect the first week of January after unanimous congressional approval, promulgated without Trump's signature and formally banning exports of advanced chips like Nvidia's Blackwell to China.",
-          "fuente": "La Jornada, Moncloa"
+          "texto": "Russia launched a massive package of long-range missiles and drones against Ukraine, including Kyiv and Zaporizhzhia, between December 29 and 30, hours before the New Year truce expired. Simultaneously, Trump signed a proclamation imposing a 15% tariff on refined copper starting January 1, 2027, escalating to 30% in 2028, and a law banning the import of vehicles, trucks, and buses made in China until at least 2042. In the energy front, ISW warns Iran calibrates its attacks in the Strait of Hormuz to erode US political will without triggering an open war",
+          "fuente": "ISW, Lianhe Zaobao"
         }
       ]
     },
@@ -64,20 +60,24 @@
       "titulo": "This week",
       "lineas": [
         {
-          "texto": "Ukraine conflict keeps intensifying long-range capabilities after confirming first operational use of national FP-7 ballistic missiles, made by Fire Point with 200 km range, in incursions into Russia's Bryansk region. This follows the December 27 agreement, raising Kyiv's autonomy after combined attacks before the Christmas truce.",
-          "fuente": "CNN en Español"
+          "texto": "US and China extended six months, until July 10, 2027, the trade truce of the Busan Agreement, avoiding an immediate tariff escalation and rare earth restrictions",
+          "fuente": "The Guardian"
         },
         {
-          "texto": "GEOPOL 21 analysis confirmed expansion of Iran's naval actions beyond the Strait of Hormuz, reaching anchorages in Fujairah, infrastructure in Basra, and LNG terminals in Qatar.",
-          "fuente": "GEOPOL 21"
+          "texto": "Congress unanimously approved Law S. 6088 on permanent blocking of advanced AI chips and manufacturing equipment to China; Trump confirmed he will not veto it, allowing its tacit entry into force",
+          "fuente": "Investing.com"
         },
         {
-          "texto": "Semiconductor industry feels regulatory hardening in listed company values. Nvidia closed Christmas Eve at 141.83 dollars after a credit rating downgrade by S&P Global Ratings to AA- due to export regulatory risk. All in a week where Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 models at 4 and 2 dollars per million input tokens respectively, while OpenAI opened preview of GPT-Ada.",
-          "fuente": "FinanceFeeds, QCode.cc"
+          "texto": "Anthropic and OpenAI launched frontier models focused on offensive and defensive cybersecurity (Claude Opus 5.6, Sonnet 5.6 and GPT-6.2 Cyber) on December 21-22",
+          "fuente": "Blogger / Google Threat Intel"
         },
         {
-          "texto": "In the Spanish market, BBVA CIB launched December 22 its specialized investment banking service for family offices and large fortunes, seeking to advise long-term corporate transactions from its Global Wealth division.",
-          "fuente": "El Español"
+          "texto": "Nvidia deployed at least 70,100 million dollars in 2026 buying capital from AI companies, clouds and data centers, including 10,000 million in Anthropic and rounds in OpenAI and xAI, raising its asset acquisitions in nine months to 58,100 million (+1,073% year-over-year according to SEC)",
+          "fuente": "Anadolu Ajansı"
+        },
+        {
+          "texto": "In Iraq, security forces raised maximum alert after direct threats from Kataib Hezbollah against the US Embassy in Baghdad",
+          "fuente": "Conflict Digest / Reuters"
         }
       ]
     },
@@ -85,20 +85,16 @@
       "titulo": "This month",
       "lineas": [
         {
-          "texto": "The European Central Bank and the U.S. Federal Reserve ended December with monetary tightening to contain inflationary pressures. The ECB raised rates by 25 basis points on December 17, leaving the deposit facility at 2.75% and financing at 2.90%. Meanwhile, the Fed unanimously approved on December 9 setting federal funds between 4.00% and 4.25%. Despite the energy shock, IAE Business School set global growth forecast at 3.1%.",
-          "fuente": "Decisiones BCE, Federal Reserve, IAE Business School"
+          "texto": "The ECB raised 25 basis points on December 17, setting the deposit facility at 2.75%, the refinancing facility at 2.90% and the marginal facility at 3.15%, citing the persistence of the energy shock. The Fed raised 25 basis points on December 9 to the 4.00%-4.25% range (12-0 vote), with the prime rate at 7.25% and median projection at 4.6% for end of 2027",
+          "fuente": "BCE, Stablecoin Insider / Federal Reserve"
         },
         {
-          "texto": "On the international leadership board, Israel completed this month a deep institutional change with Gadi Eisenkot's support to form a new government, after Benjamin Netanyahu's bloc lost its majority in the fall.",
-          "fuente": "Ciudad Valencia"
+          "texto": "S&P downgraded Nvidia rating from AA to AA- in mid-December over export regulatory scrutiny and aggressive financial policies. Epoch AI records record cadence in 2026: OpenAI launched 34 models (one every 12 days) and Anthropic 17 (one every 21), with 52.5% already multimodal and open weights falling to 38%",
+          "fuente": "Arageek, AI Workshop"
         },
         {
-          "texto": "In Europe, the Commission strengthened supervision under the Digital Services Act and consolidated the DC-EDIC consortium in Paris to boost technological sovereignty. In corporate investment, it was revealed that Nvidia channeled more than 70,000 million dollars in 2026 in 148 rounds within the AI ecosystem.",
-          "fuente": "Geopol 21, Informat.ro"
-        },
-        {
-          "texto": "The Spanish transactional market accumulated through November 2,780 deals worth 83,979 million euros, a 12% year-on-year drop according to TTR Data. By sector, real estate led with 608 transactions, followed by software and IT services with 242 deals.",
-          "fuente": "Europa Press"
+          "texto": "In Spain, lower mid-market concentrates 2026 M&A activity, driven by fund exit pressure with portfolios over 5 years average retention and succession in family businesses. Ashurst and Herbert Smith Freehills document hardening of foreign investment control and a more interventionist CNMC, raising transaction costs and regulatory risk clauses in contracts",
+          "fuente": "Grafton Corporate / Global Law Experts, Ashurst Perkins Coie"
         }
       ]
     },
@@ -110,13 +106,21 @@
           "titulo": "Edges for CT Advisory",
           "lineas": [
             {
-              "texto": "TTR Data year-end figures show a 12% contraction in M&A volume in Spain, but resilience in sectors like software and IT (242 deals) and real estate (608 deals). This allows focusing sell-side mandates on industrial buyers in tech niches, where valuations must justify normalized EBITDA. Corporate banking entry into large wealth coverage underscores the need to offer family-owned SMEs independent M&A advisory in the mid-market.",
-              "fuente": "Europa Press, El Español"
+              "texto": "Spanish M&A concentrates in lower mid-market due to fund exit pressure (portfolios over 5 years) and family generational succession, while hardening of foreign investment screening and interventionist CNMC raise processes and require specific regulatory risk clauses",
+              "fuente": "Grafton Corporate / Global Law Experts, Ashurst Perkins Coie"
+            },
+            {
+              "texto": "Nvidia downgrade to AA- by S&P indicates export scrutiny and aggressive leverage penalize credit even in large cap tech companies, direct reference to value debt structures in medium tech deals",
+              "fuente": "Arageek"
+            },
+            {
+              "texto": "AI capex explosion (Nvidia +1,073% in capital purchases in 9 months) and closed open source (open weights 38%) shift value creation toward proprietary infrastructure and defensive vertical SaaS, niches where industrial buyers can pay strategic premium vs private equity selectivity",
+              "fuente": "Anadolu Ajansı, AI Workshop"
             }
           ]
         }
       ]
     }
   ],
-  "markdown": "## Today\nUkraine war tensions show two parallel moves. Moscow and Kyiv closed a new swap releasing 700 soldiers per side this Wednesday, December 30, raising to 1,702 the prisoners returned per side with Washington mediation. Diplomatically, Vladimir Putin admitted Russian responsibility for a cruise missile incursion into Finnish airspace blamed on an involuntary technical failure, which did not stop Sweden from summoning the Russian ambassador in protest.\n\nOn the U.S. political and institutional front, Donald Trump attacked the Federal Reserve on Truth Social, calling it the country's biggest and most dangerous enemy due to interest rate costs. Almost in parallel, the Export Controls Modernization Act is set to take effect the first week of January after unanimous congressional approval, promulgated without Trump's signature and formally banning exports of advanced chips like Nvidia's Blackwell to China.\n\nSources: BioBioChile, El Periódico, La Jornada, Moncloa\n\n## This week\nUkraine conflict keeps intensifying long-range capabilities after confirming first operational use of national FP-7 ballistic missiles, made by Fire Point with 200 km range, in incursions into Russia's Bryansk region. This follows the December 27 agreement, raising Kyiv's autonomy after combined attacks before the Christmas truce.\n\nGEOPOL 21 analysis confirmed expansion of Iran's naval actions beyond the Strait of Hormuz, reaching anchorages in Fujairah, infrastructure in Basra, and LNG terminals in Qatar.\n\nSemiconductor industry feels regulatory hardening in listed company values. Nvidia closed Christmas Eve at 141.83 dollars after a credit rating downgrade by S&P Global Ratings to AA- due to export regulatory risk. All in a week where Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 models at 4 and 2 dollars per million input tokens respectively, while OpenAI opened preview of GPT-Ada.\n\nIn the Spanish market, BBVA CIB launched December 22 its specialized investment banking service for family offices and large fortunes, seeking to advise long-term corporate transactions from its Global Wealth division.\n\nSources: CNN en Español, GEOPOL 21, FinanceFeeds, QCode.cc, El Español\n\n## This month\nThe European Central Bank and the U.S. Federal Reserve ended December with monetary tightening to contain inflationary pressures. The ECB raised rates by 25 basis points on December 17, leaving the deposit facility at 2.75% and financing at 2.90%. Meanwhile, the Fed unanimously approved on December 9 setting federal funds between 4.00% and 4.25%. Despite the energy shock, IAE Business School set global growth forecast at 3.1%.\n\nOn the international leadership board, Israel completed this month a deep institutional change with Gadi Eisenkot's support to form a new government, after Benjamin Netanyahu's bloc lost its majority in the fall.\n\nIn Europe, the Commission strengthened supervision under the Digital Services Act and consolidated the DC-EDIC consortium in Paris to boost technological sovereignty. In corporate investment, it was revealed that Nvidia channeled more than 70,000 million dollars in 2026 in 148 rounds within the AI ecosystem.\n\nThe Spanish transactional market accumulated through November 2,780 deals worth 83,979 million euros, a 12% year-on-year drop according to TTR Data. By sector, real estate led with 608 transactions, followed by software and IT services with 242 deals.\n\nSources: Decisiones BCE, Federal Reserve, IAE Business School, Ciudad Valencia, Geopol 21, Informat.ro, Europa Press\n\n## Strategic radar\n### Corporate and company market\nTTR Data year-end figures show a 12% contraction in M&A volume in Spain, but resilience in sectors like software and IT (242 deals) and real estate (608 deals). This allows focusing sell-side mandates on industrial buyers in tech niches, where valuations must justify normalized EBITDA. Corporate banking entry into large wealth coverage underscores the need to offer family-owned SMEs independent M&A advisory in the mid-market.\n\nSources: Europa Press, El Español"
+  "markdown": "## Today\nRussia launched a massive package of long-range missiles and drones against Ukraine, including Kyiv and Zaporizhzhia, between December 29 and 30, hours before the New Year truce expired. Simultaneously, Trump signed a proclamation imposing a 15% tariff on refined copper starting January 1, 2027, escalating to 30% in 2028, and a law banning the import of vehicles, trucks, and buses made in China until at least 2042. In the energy front, ISW warns Iran calibrates its attacks in the Strait of Hormuz to erode US political will without triggering an open war.\n\nSources: ISW, Lianhe Zaobao\n\n## This week\nUS and China extended six months, until July 10, 2027, the trade truce of the Busan Agreement, avoiding an immediate tariff escalation and rare earth restrictions.\n\nCongress unanimously approved Law S. 6088 on permanent blocking of advanced AI chips and manufacturing equipment to China; Trump confirmed he will not veto it, allowing its tacit entry into force.\n\nAnthropic and OpenAI launched frontier models focused on offensive and defensive cybersecurity (Claude Opus 5.6, Sonnet 5.6 and GPT-6.2 Cyber) on December 21-22.\n\nNvidia deployed at least 70,100 million dollars in 2026 buying capital from AI companies, clouds and data centers, including 10,000 million in Anthropic and rounds in OpenAI and xAI, raising its asset acquisitions in nine months to 58,100 million (+1,073% year-over-year according to SEC).\n\nIn Iraq, security forces raised maximum alert after direct threats from Kataib Hezbollah against the US Embassy in Baghdad.\n\nSources: The Guardian, Investing.com, Blogger / Google Threat Intel, Anadolu Ajansı, Conflict Digest / Reuters\n\n## This month\nThe ECB raised 25 basis points on December 17, setting the deposit facility at 2.75%, the refinancing facility at 2.90% and the marginal facility at 3.15%, citing the persistence of the energy shock. The Fed raised 25 basis points on December 9 to the 4.00%-4.25% range (12-0 vote), with the prime rate at 7.25% and median projection at 4.6% for end of 2027.\n\nS&P downgraded Nvidia rating from AA to AA- in mid-December over export regulatory scrutiny and aggressive financial policies. Epoch AI records record cadence in 2026: OpenAI launched 34 models (one every 12 days) and Anthropic 17 (one every 21), with 52.5% already multimodal and open weights falling to 38%.\n\nIn Spain, lower mid-market concentrates 2026 M&A activity, driven by fund exit pressure with portfolios over 5 years average retention and succession in family businesses. Ashurst and Herbert Smith Freehills document hardening of foreign investment control and a more interventionist CNMC, raising transaction costs and regulatory risk clauses in contracts.\n\nSources: BCE, Stablecoin Insider / Federal Reserve, Arageek, AI Workshop, Grafton Corporate / Global Law Experts, Ashurst Perkins Coie\n\n## Strategic radar\n### Company operations and market\nSpanish M&A concentrates in lower mid-market due to fund exit pressure (portfolios over 5 years) and family generational succession, while hardening of foreign investment screening and interventionist CNMC raise processes and require specific regulatory risk clauses.\n\nNvidia downgrade to AA- by S&P indicates export scrutiny and aggressive leverage penalize credit even in large cap tech companies, direct reference to value debt structures in medium tech deals.\n\nAI capex explosion (Nvidia +1,073% in capital purchases in 9 months) and closed open source (open weights 38%) shift value creation toward proprietary infrastructure and defensive vertical SaaS, niches where industrial buyers can pay strategic premium vs private equity selectivity.\n\nSources: Grafton Corporate / Global Law Experts, Ashurst Perkins Coie, Arageek, Anadolu Ajansı, AI Workshop"
 }
