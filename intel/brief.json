@@ -1,40 +1,40 @@
 {
-  "fecha": "2026-12-31",
+  "fecha": "2027-01-01",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Arancel cobre EE. UU.",
-      "valor": "15%",
-      "fuente": "Lianhe Zaobao"
+      "etiqueta": "Facilidad depósito BCE",
+      "valor": "2,75 %",
+      "fuente": null
     },
     {
-      "etiqueta": "Veto vehículos China",
-      "valor": "2042",
-      "fuente": "Lianhe Zaobao"
+      "etiqueta": "Inflación media eurozona",
+      "valor": "3,1 %",
+      "fuente": null
     },
     {
-      "etiqueta": "Tipo depósito BCE",
-      "valor": "2,75%",
-      "fuente": "BCE"
+      "etiqueta": "Modelos IA lanzados 2026",
+      "valor": "457",
+      "fuente": null
     },
     {
-      "etiqueta": "Inversión Nvidia 2026",
-      "valor": "70.100 M$",
-      "fuente": "Anadolu Ajansı"
+      "etiqueta": "Facturación grupo Plásticos Dúrex",
+      "valor": "50 M€",
+      "fuente": null
     }
   ],
   "horizontes": [
     {
       "horizonte": "Hoy",
-      "n": 3
+      "n": 2
     },
     {
       "horizonte": "Esta semana",
-      "n": 5
+      "n": 2
     },
     {
       "horizonte": "Este mes",
-      "n": 6
+      "n": 3
     }
   ],
   "radar": null,
@@ -48,55 +48,25 @@
   },
   "secciones": [
     {
+      "titulo": "Cifras clave",
+      "lineas": []
+    },
+    {
       "titulo": "Hoy",
-      "lineas": [
-        {
-          "texto": "Rusia ejecutó un paquete masivo de misiles y drones de largo alcance contra Ucrania, incluidas Kyiv y Zaporizhzhia, entre el 29 y el 30 de diciembre, horas antes de expirar la tregua de Año Nuevo. Simultáneamente, Trump firmó una proclamación que impone un arancel del 15% al cobre refinado a partir del 1 de enero de 2027, escalando al 30% en 2028, y una ley que veta la importación de vehículos, camiones y autobuses fabricados en China hasta al menos 2042. En el frente energético, el ISW advierte que Irán calibra sus ataques en el estrecho de Ormuz para erosionar la voluntad política de EE. UU. sin desencadenar una guerra abierta",
-          "fuente": "ISW, Lianhe Zaobao"
-        }
-      ]
+      "lineas": []
     },
     {
       "titulo": "Esta semana",
       "lineas": [
         {
-          "texto": "EE. UU. y China prorrogaron seis meses, hasta el 10 de julio de 2027, la tregua comercial del Acuerdo de Busan, evitando una escalada arancelaria inmediata y restricciones de tierras raras",
-          "fuente": "The Guardian"
-        },
-        {
-          "texto": "El Congreso aprobó por unanimidad la Ley S. 6088 de bloqueo permanente de chips de IA avanzados y equipos de fabricación a China; Trump confirmó que no la vetará, permitiendo su entrada en vigor tácita",
-          "fuente": "Investing.com"
-        },
-        {
-          "texto": "Anthropic y OpenAI lanzaron modelos de frontera enfocados en ciberseguridad ofensiva y defensiva (Claude Opus 5.6, Sonnet 5.6 y GPT-6.2 Cyber) los días 21-22 de diciembre",
-          "fuente": "Blogger / Google Threat Intel"
-        },
-        {
-          "texto": "Nvidia desplegó al menos 70.100 millones de dólares en 2026 comprando capital de empresas de IA, nubes y centros de datos, incluyendo 10.000 millones en Anthropic y rondas en OpenAI y xAI, elevando sus adquisiciones de valores en nueve meses a 58.100 millones (+1.073% interanual según SEC)",
-          "fuente": "Anadolu Ajansı"
-        },
-        {
-          "texto": "En Irak, las fuerzas de seguridad elevaron la alerta máxima tras amenazas directas de Kataib Hezbollah contra la Embajada de EE. UU. en Bagdad",
-          "fuente": "Conflict Digest / Reuters"
+          "texto": "OpenAI publica su informe actualizado \"Research Acceleration: The Jagged Frontier\" revelando puntuaciones de siete modelos internos previos, desde 155,7 (Altair) hasta 176,3 (Gacrux), situándose este último a solo 0,6 puntos de GPT-Ada",
+          "fuente": "GPT-7 Is Coming, OpenAI Just Revealed Its Secret AI Models"
         }
       ]
     },
     {
       "titulo": "Este mes",
-      "lineas": [
-        {
-          "texto": "El BCE subió 25 puntos básicos el 17 de diciembre, situando la facilidad de depósito en el 2,75%, la de refinanciación en el 2,90% y la marginal en el 3,15%, citando la persistencia del shock energético. La Fed elevó 25 puntos básicos el 9 de diciembre al rango 4,00%-4,25% (voto 12-0), con la prime rate en 7,25% y proyección mediana al 4,6% para finales de 2027",
-          "fuente": "BCE, Stablecoin Insider / Federal Reserve"
-        },
-        {
-          "texto": "S&P rebajó la calificación de Nvidia de AA a AA- a mediados de diciembre por escrutinio regulatorio de exportaciones y políticas financieras agresivas. Epoch AI registra una cadencia récord en 2026: OpenAI lanzó 34 modelos (uno cada 12 días) y Anthropic 17 (uno cada 21), con el 52,5% ya multimodales y los pesos abiertos cayendo al 38%",
-          "fuente": "Arageek, AI Workshop"
-        },
-        {
-          "texto": "En España, el lower mid-market concentra la actividad M&A 2026, impulsado por la presión de salida de fondos con carteras superiores a 5 años de retención media y la sucesión en empresas familiares. Ashurst y Herbert Smith Freehills documentan un endurecimiento del control de inversiones extranjeras y una CNMC más intervencionista, elevando costes de transacción y cláusulas de riesgo regulatorio en los contratos",
-          "fuente": "Grafton Corporate / Global Law Experts, Ashurst Perkins Coie"
-        }
-      ]
+      "lineas": []
     },
     {
       "titulo": "Radar estratégico",
@@ -104,23 +74,10 @@
       "subsecciones": [
         {
           "titulo": "Edges para CT Advisory",
-          "lineas": [
-            {
-              "texto": "El M&A español se concentra en lower mid-market por presión de salida de fondos (carteras >5 años) y relevo generacional familiar, mientras el endurecimiento del screening de IED y la CNMC intervencionista encarecen los procesos y exigen cláusulas de riesgo regulatorio específicas",
-              "fuente": "Grafton Corporate / Global Law Experts, Ashurst Perkins Coie"
-            },
-            {
-              "texto": "La rebaja de Nvidia a AA- por S&P señala que el escrutinio de exportaciones y la apalancamiento agresivo penalizan crédito incluso en large caps tecnológicas, referencia directa para valorar estructuras de deuda en deals tecnológicos medianos",
-              "fuente": "Arageek"
-            },
-            {
-              "texto": "La explosión de capex en IA (Nvidia +1.073% en compras de capital en 9 meses) y el cierre de código abierto (pesos abiertos 38%) desplazan la creación de valor hacia infraestructura propietaria y vertical SaaS defensiva, nichos donde compradores industriales pueden pagar prima estratégica frente a la selectividad del private equity",
-              "fuente": "Anadolu Ajansı, AI Workshop"
-            }
-          ]
+          "lineas": []
         }
       ]
     }
   ],
-  "markdown": "## Hoy\nRusia ejecutó un paquete masivo de misiles y drones de largo alcance contra Ucrania, incluidas Kyiv y Zaporizhzhia, entre el 29 y el 30 de diciembre, horas antes de expirar la tregua de Año Nuevo. Simultáneamente, Trump firmó una proclamación que impone un arancel del 15% al cobre refinado a partir del 1 de enero de 2027, escalando al 30% en 2028, y una ley que veta la importación de vehículos, camiones y autobuses fabricados en China hasta al menos 2042. En el frente energético, el ISW advierte que Irán calibra sus ataques en el estrecho de Ormuz para erosionar la voluntad política de EE. UU. sin desencadenar una guerra abierta.\n\nFuentes: ISW, Lianhe Zaobao\n\n## Esta semana\nEE. UU. y China prorrogaron seis meses, hasta el 10 de julio de 2027, la tregua comercial del Acuerdo de Busan, evitando una escalada arancelaria inmediata y restricciones de tierras raras.\n\nEl Congreso aprobó por unanimidad la Ley S. 6088 de bloqueo permanente de chips de IA avanzados y equipos de fabricación a China; Trump confirmó que no la vetará, permitiendo su entrada en vigor tácita.\n\nAnthropic y OpenAI lanzaron modelos de frontera enfocados en ciberseguridad ofensiva y defensiva (Claude Opus 5.6, Sonnet 5.6 y GPT-6.2 Cyber) los días 21-22 de diciembre.\n\nNvidia desplegó al menos 70.100 millones de dólares en 2026 comprando capital de empresas de IA, nubes y centros de datos, incluyendo 10.000 millones en Anthropic y rondas en OpenAI y xAI, elevando sus adquisiciones de valores en nueve meses a 58.100 millones (+1.073% interanual según SEC).\n\nEn Irak, las fuerzas de seguridad elevaron la alerta máxima tras amenazas directas de Kataib Hezbollah contra la Embajada de EE. UU. en Bagdad.\n\nFuentes: The Guardian, Investing.com, Blogger / Google Threat Intel, Anadolu Ajansı, Conflict Digest / Reuters\n\n## Este mes\nEl BCE subió 25 puntos básicos el 17 de diciembre, situando la facilidad de depósito en el 2,75%, la de refinanciación en el 2,90% y la marginal en el 3,15%, citando la persistencia del shock energético. La Fed elevó 25 puntos básicos el 9 de diciembre al rango 4,00%-4,25% (voto 12-0), con la prime rate en 7,25% y proyección mediana al 4,6% para finales de 2027.\n\nS&P rebajó la calificación de Nvidia de AA a AA- a mediados de diciembre por escrutinio regulatorio de exportaciones y políticas financieras agresivas. Epoch AI registra una cadencia récord en 2026: OpenAI lanzó 34 modelos (uno cada 12 días) y Anthropic 17 (uno cada 21), con el 52,5% ya multimodales y los pesos abiertos cayendo al 38%.\n\nEn España, el lower mid-market concentra la actividad M&A 2026, impulsado por la presión de salida de fondos con carteras superiores a 5 años de retención media y la sucesión en empresas familiares. Ashurst y Herbert Smith Freehills documentan un endurecimiento del control de inversiones extranjeras y una CNMC más intervencionista, elevando costes de transacción y cláusulas de riesgo regulatorio en los contratos.\n\nFuentes: BCE, Stablecoin Insider / Federal Reserve, Arageek, AI Workshop, Grafton Corporate / Global Law Experts, Ashurst Perkins Coie\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nEl M&A español se concentra en lower mid-market por presión de salida de fondos (carteras >5 años) y relevo generacional familiar, mientras el endurecimiento del screening de IED y la CNMC intervencionista encarecen los procesos y exigen cláusulas de riesgo regulatorio específicas.\n\nLa rebaja de Nvidia a AA- por S&P señala que el escrutinio de exportaciones y la apalancamiento agresivo penalizan crédito incluso en large caps tecnológicas, referencia directa para valorar estructuras de deuda en deals tecnológicos medianos.\n\nLa explosión de capex en IA (Nvidia +1.073% en compras de capital en 9 meses) y el cierre de código abierto (pesos abiertos 38%) desplazan la creación de valor hacia infraestructura propietaria y vertical SaaS defensiva, nichos donde compradores industriales pueden pagar prima estratégica frente a la selectividad del private equity.\n\nFuentes: Grafton Corporate / Global Law Experts, Ashurst Perkins Coie, Arageek, Anadolu Ajansı, AI Workshop"
+  "markdown": "## Hoy\nPolandia adopta su estrategia exterior 2026-2030 bajo Radosław Sikorski, consagrando a Rusia como amenaza sistémica de largo plazo para la seguridad europea y elevando la seguridad económica y la transición energética a ejes prioritarios de su diplomacia.\n\nEl balance retrospectivo de 2026 certifica la marginalización diplomática de la UE en Ucrania y Oriente Medio, atribuida a la falta de anticipación estratégica y a la fragmentación de los 27.\n\nFuentes: A year of hardball diplomacy and mass evacuations. Poland\\'s foreign policy in 2026, How Ukraine, Iran wars exposed Europe\\'s declining global influence: RS\n\n## Esta semana\nLa tregua de Año Nuevo en Ucrania entra en vigor a las 21:01 GMT del miércoles con un descenso generalizado de la intensidad y un intercambio de 350 prisioneros por bando mediado por EE. UU. y Emiratos Árabes Unidos.\n\nOpenAI publica su informe actualizado \"Research Acceleration: The Jagged Frontier\" revelando puntuaciones de siete modelos internos previos, desde 155,7 (Altair) hasta 176,3 (Gacrux), situándose este último a solo 0,6 puntos de GPT-Ada.\n\nFuentes: Russia-Ukraine New Year\\'s truce appears to hold | The Daily Star, GPT-7 Is Coming, OpenAI Just Revealed Its Secret AI Models\n\n## Este mes\nEl BCE sube 25 pb el 17 de diciembre, tercera alza del año, situando la facilidad de depósito en 2,75 %, refinanciación en 2,90 % y marginal en 3,15 %, mientras sus proyecciones revisan la inflación media al 3,1 % para 2026 y 2027 y retrasan el retorno al 2 % hasta 2029, con PIB al 1,1 % y 1,4 % respectivamente.\n\nAnthropic lanza Claude Opus 5.6 y Sonnet 5.6 el 21 de diciembre manteniendo precios (Opus 4/20 USD, Sonnet 2/10 USD por millón), OpenAI estrena GPT-6.3 Astra el 11 a 8/40 USD con tarifa dual 16/60 USD para contextos >272k tokens, y Google DeepMind presenta Gemini Helium el 18 a 1,5/7,5 USD, completando una oleada de lanzamientos frontera en dos semanas.\n\nFuentes: ECB Lifts Rates to 2.75% in Third Hike of 2026 as Lagarde Hands Over to de Cos, AI Model Releases December 2026: 48 Launches, GPT-6.2 Cyber, Claude Opus 5.6, AI News December 2026: 8 Stories and the Pattern Behind Them - YouTube, AI Model Releases December 2026: Opus 5.6, GPT-6.3 Astra - BeevR\n\n## Radar estratégico\n### Operaciones y mercado de empresas\nPlásticos Dúrex ejecuta su cuarta plataforma industrial transfronteriza (España, Polonia, México, Hungría) alcanzando 50 M€ y 500 empleados, validando la tesis de buy-and-build industrial en lower mid-market con múltiplos de salida soportados por la presión de rotación de fondos (vehículos de continuación al 20 % según DC Advisory) y la concentración de dealflow en Horeca (39 deals desde 2024, 4x ritmo anterior).\n\nFuentes: Noticias - Compraventa de Empresas - Corporate Finance - M&A - Albia IMAP, La actividad de M&A crecerá un 15% en 2026 ante la presión de los fondos para rotar carteras, según DC Advisory - Capital-Riesgo.es"
 }

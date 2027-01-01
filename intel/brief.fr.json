@@ -1,36 +1,36 @@
 {
-  "fecha": "2026-12-30",
+  "fecha": "2027-01-01",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Pétrole Brent",
-      "valor": "91,21 USD",
-      "fuente": "DiarioBitcoin"
-    },
-    {
-      "etiqueta": "Capacité drones russes",
-      "valor": "2 000/mois",
-      "fuente": "El Español"
-    },
-    {
-      "etiqueta": "Taux BCE dépôt",
+      "etiqueta": "Facilité de dépôt BCE",
       "valor": "2,75 %",
-      "fuente": "BCE"
+      "fuente": null
     },
     {
-      "etiqueta": "Investissement Nvidia 2026",
-      "valor": "70 000 M$",
-      "fuente": "growclub"
+      "etiqueta": "Inflation moyenne zone euro",
+      "valor": "3,1 %",
+      "fuente": null
+    },
+    {
+      "etiqueta": "Modèles IA lancés en 2026",
+      "valor": "457",
+      "fuente": null
+    },
+    {
+      "etiqueta": "Chiffre d’affaires groupe Plásticos Dúrex",
+      "valor": "50 M€",
+      "fuente": null
     }
   ],
   "horizontes": [
     {
       "horizonte": "Aujourd’hui",
-      "n": 3
+      "n": 2
     },
     {
       "horizonte": "Cette semaine",
-      "n": 4
+      "n": 2
     },
     {
       "horizonte": "Ce mois-ci",
@@ -48,75 +48,36 @@
   },
   "secciones": [
     {
+      "titulo": "Chiffres clés",
+      "lineas": []
+    },
+    {
       "titulo": "Aujourd’hui",
-      "lineas": [
-        {
-          "texto": "L’Iran a fait état d’explosions et d’incendies sur trois pétroliers, causés par des mines marines dans le détroit d’Ormuz le 29 décembre, alors que la UKMTO a confirmé deux impacts de projectiles contre des pétroliers au large de Musandam, avec un blessé, maintenant le Brent à 91,21 USD et le WTI à 80,88 USD",
-          "fuente": "Al Mayadeen, Empresa Exterior, DiarioBitcoin"
-        },
-        {
-          "texto": "Cuba a rompu ses relations diplomatiques avec les États-Unis le 29 décembre, après des frappes aériennes ordonnées par Trump contre le port de La Havane",
-          "fuente": "Democracy Now!"
-        },
-        {
-          "texto": "La Russie a atteint une capacité de production supérieure à 2 000 drones à réaction Geran 4 et 5 par mois, tandis que l’Ukraine a consolidé l’usage opérationnel de son missile balistique national FP-7 de 200 km développé par Fire Point",
-          "fuente": "El Español, CNN en Español"
-        }
-      ]
+      "lineas": []
     },
     {
       "titulo": "Cette semaine",
       "lineas": [
         {
-          "texto": "OpenAI a augmenté de 22,3 points le score OECI agrégé de ses modèles entre janvier et décembre 2026, plaçant GPT-Ada à 176,9 points contre 176,1 pour Claude Opus 5.6 d’Anthropic",
-          "fuente": "TokenPost, FomoEra"
-        },
-        {
-          "texto": "Nvidia a injecté au moins 70 000 millions de dollars dans 148 levées de fonds de start-up d’IA et de neoclouds durant 2026 et a racheté ses actions pour 58 100 millions sur les neuf mois jusqu’à octobre",
-          "fuente": "growclub, FomoEra"
-        },
-        {
-          "texto": "Trump et Bessent ont accordé une prorogation de six mois, jusqu’au 10 juillet 2027, de la trêve tarifaire mutuelle avec la Chine qui expirait en janvier",
-          "fuente": "Animal Político"
-        },
-        {
-          "texto": "Le marché M&A ibérique a enregistré un recul de 15 % sur un an en volume d’opérations, reflétant une forte sélectivité des fonds de private equity",
-          "fuente": "Vaultinum"
+          "texto": "OpenAI publie son rapport actualisé \"Research Acceleration: The Jagged Frontier\" révélant les notes de sept modèles internes antérieurs, de 155,7 (Altair) à 176,3 (Gacrux), ce dernier se situant à seulement 0,6 point de GPT-Ada",
+          "fuente": "GPT-7 Is Coming, OpenAI Just Revealed Its Secret AI Models"
         }
       ]
     },
     {
       "titulo": "Ce mois-ci",
-      "lineas": [
-        {
-          "texto": "La BCE a relevé ses taux de 25 points de base le 17 décembre, portant la facilité de dépôt à 2,75 % et le taux de refinancement à 2,90 %, avec une inflation de la zone euro à 3,7 % et des projections moyennes à 3,1 % pour 2026 et 2027",
-          "fuente": "BCE, Morningstar España"
-        },
-        {
-          "texto": "La Fed a relevé ses taux de 25 points de base les 8-9 décembre, à la fourchette 4,00 %-4,25 %, projetant une croissance du PIB américain de 2,9 % et une inflation PCE de 3,84 % en 2026",
-          "fuente": "Federal Reserve"
-        },
-        {
-          "texto": "KPMG Espagne a dominé le conseil financier parmi les Big Four avec 184 opérations au total et 167 mandats de due diligence (40 % de part de marché), incluant 23 opérations pures de M&A, 25 processus de dette et plus de 1 300 millions dans des portefeuilles de créances douteuses",
-          "fuente": "Forbes España, KPMG"
-        }
-      ]
+      "lineas": []
     },
     {
       "titulo": "Radar stratégique",
       "lineas": [],
       "subsecciones": [
         {
-          "titulo": "Leviers pour CT Advisory",
-          "lineas": [
-            {
-              "texto": "La contraction de 15 % du marché M&A ibérique et la domination de KPMG en due diligence avec 167 mandats (40 % de part de marché) confirment que l’origination doit s’adresser aux acheteurs industriels dans les niches technologiques, ainsi qu’aux processus de dette (25 mandats KPMG) et aux créances douteuses (> 1 300 M€), où la valorisation exige de normaliser l’EBITDA et de structurer un financement alternatif face à la sélectivité des fonds de private equity",
-              "fuente": "Vaultinum, Forbes España, KPMG"
-            }
-          ]
+          "titulo": "Atouts pour CT Advisory",
+          "lineas": []
         }
       ]
     }
   ],
-  "markdown": "## Aujourd’hui\nL’Iran a fait état d’explosions et d’incendies sur trois pétroliers, causés par des mines marines dans le détroit d’Ormuz le 29 décembre, alors que la UKMTO a confirmé deux impacts de projectiles contre des pétroliers au large de Musandam, avec un blessé, maintenant le Brent à 91,21 USD et le WTI à 80,88 USD.\n\nCuba a rompu ses relations diplomatiques avec les États-Unis le 29 décembre, après des frappes aériennes ordonnées par Trump contre le port de La Havane.\n\nLa Russie a atteint une capacité de production supérieure à 2 000 drones à réaction Geran 4 et 5 par mois, tandis que l’Ukraine a consolidé l’usage opérationnel de son missile balistique national FP-7 de 200 km développé par Fire Point.\n\nSources : Al Mayadeen, Empresa Exterior, DiarioBitcoin, Democracy Now!, El Español, CNN en Español\n\n## Cette semaine\nOpenAI a augmenté de 22,3 points le score OECI agrégé de ses modèles entre janvier et décembre 2026, plaçant GPT-Ada à 176,9 points contre 176,1 pour Claude Opus 5.6 d’Anthropic.\n\nNvidia a injecté au moins 70 000 millions de dollars dans 148 levées de fonds de start-up d’IA et de neoclouds durant 2026 et a racheté ses actions pour 58 100 millions sur les neuf mois jusqu’à octobre.\n\nTrump et Bessent ont accordé une prorogation de six mois, jusqu’au 10 juillet 2027, de la trêve tarifaire mutuelle avec la Chine qui expirait en janvier.\n\nLe marché M&A ibérique a enregistré un recul de 15 % sur un an en volume d’opérations, reflétant une forte sélectivité des fonds de private equity.\n\nSources : TokenPost, FomoEra, growclub, Animal Político, Vaultinum\n\n## Ce mois-ci\nLa BCE a relevé ses taux de 25 points de base le 17 décembre, portant la facilité de dépôt à 2,75 % et le taux de refinancement à 2,90 %, avec une inflation de la zone euro à 3,7 % et des projections moyennes à 3,1 % pour 2026 et 2027.\n\nLa Fed a relevé ses taux de 25 points de base les 8-9 décembre, à la fourchette 4,00 %-4,25 %, projetant une croissance du PIB américain de 2,9 % et une inflation PCE de 3,84 % en 2026.\n\nKPMG Espagne a dominé le conseil financier parmi les Big Four avec 184 opérations au total et 167 mandats de due diligence (40 % de part de marché), incluant 23 opérations pures de M&A, 25 processus de dette et plus de 1 300 millions dans des portefeuilles de créances douteuses.\n\nSources : BCE, Morningstar España, Federal Reserve, Forbes España, KPMG\n\n## Radar stratégique\n### Opérations et marché de entreprises\nLa contraction de 15 % du marché M&A ibérique et la domination de KPMG en due diligence avec 167 mandats (40 % de part de marché) confirment que l’origination doit s’adresser aux acheteurs industriels dans les niches technologiques, ainsi qu’aux processus de dette (25 mandats KPMG) et aux créances douteuses (> 1 300 M€), où la valorisation exige de normaliser l’EBITDA et de structurer un financement alternatif face à la sélectivité des fonds de private equity.\n\nSources : Vaultinum, Forbes España, KPMG"
+  "markdown": "## Aujourd’hui\nPologne adopte sa stratégie extérieure 2026-2030 sous la houlette de Radosław Sikorski, consacrant la Russie comme menace systémique de long terme pour la sécurité européenne et élevant la sécurité économique et la transition énergétique à des axes prioritaires de sa diplomatie.\n\nLe bilan rétrospectif de 2026 certifie la marginalisation diplomatique de l’UE en Ukraine et au Moyen-Orient, attribuée à l’absence d’anticipation stratégique et à la fragmentation des 27.\n\nSources : A year of hardball diplomacy and mass evacuations. Poland\\'s foreign policy in 2026, How Ukraine, Iran wars exposed Europe\\'s declining global influence: RS\n\n## Cette semaine\nLa trêve du Nouvel An en Ukraine entre en vigueur à 21 h 01 GMT mercredi avec un recul généralisé de l’intensité et un échange de 350 prisonniers par camp, médiaté par les États-Unis et les Émirats arabes unis.\n\nOpenAI publie son rapport actualisé \"Research Acceleration: The Jagged Frontier\" révélant les notes de sept modèles internes antérieurs, de 155,7 (Altair) à 176,3 (Gacrux), ce dernier se situant à seulement 0,6 point de GPT-Ada.\n\nSources : Russia-Ukraine New Year\\'s truce appears to hold | The Daily Star, GPT-7 Is Coming, OpenAI Just Revealed Its Secret AI Models\n\n## Ce mois-ci\nLa BCE relève ses taux de 25 points de base le 17 décembre, troisième hausse de l’année, portant le taux de dépôt à 2,75 %, le taux de refinancement à 2,90 % et le taux marginal à 3,15 %, tandis que ses projections révisent l’inflation moyenne à 3,1 % pour 2026 et 2027 et repoussent le retour à 2 % à 2029, avec une croissance du PIB de 1,1 % et 1,4 % respectivement.\n\nAnthropic lance Claude Opus 5.6 et Sonnet 5.6 le 21 décembre en maintenant ses prix (Opus 4/20 USD, Sonnet 2/10 USD par million), OpenAI lance GPT-6.3 Astra le 11 à 8/40 USD avec un tarif dual de 16/60 USD pour les contextes supérieurs à 272k tokens, et Google DeepMind dévoile Gemini Helium le 18 à 1,5/7,5 USD, achevant une vague de lancements de frontière en deux semaines.\n\nSources : ECB Lifts Rates to 2.75% in Third Hike of 2026 as Lagarde Hands Over to de Cos, AI Model Releases December 2026: 48 Launches, GPT-6.2 Cyber, Claude Opus 5.6, AI News December 2026: 8 Stories and the Pattern Behind Them - YouTube, AI Model Releases December 2026: Opus 5.6, GPT-6.3 Astra - BeevR\n\n## Radar stratégique\n### Opérations et marché des entreprises\nPlásticos Dúrex execute sa quatrième plateforme industrielle transfrontalière (Espagne, Pologne, Mexique, Hongrie) atteignant 50 M€ et 500 employés, validant la thèse de buy-and-build industriel sur le lower mid-market avec des multiples de sortie soutenus par la pression de rotation des fonds (véhicules de continuation à 20 % selon DC Advisory) et la concentration du dealflow dans l’hôtellerie-restauration (39 deals depuis 2024, 4 fois le rythme antérieur).\n\nSources : Noticias - Compraventa de Empresas - Corporate Finance - M&A - Albia IMAP, La actividad de M&A crecerá un 15% en 2026 ante la presión de los fondos para rotar carteras, según DC Advisory - Capital-Riesgo.es"
 }
