@@ -1,40 +1,40 @@
 {
-  "fecha": "2027-01-01",
+  "fecha": "2027-01-02",
   "lectura": "",
   "cifras": [
     {
-      "etiqueta": "Facilité de dépôt BCE",
+      "etiqueta": "Brent mars",
+      "valor": "90,33 $",
+      "fuente": "Yonhap"
+    },
+    {
+      "etiqueta": "WTI février",
+      "valor": "80,87 $",
+      "fuente": "Yonhap"
+    },
+    {
+      "etiqueta": "Taux de dépôt BCE",
       "valor": "2,75 %",
-      "fuente": null
+      "fuente": "The European Post"
     },
     {
-      "etiqueta": "Inflation moyenne zone euro",
-      "valor": "3,1 %",
-      "fuente": null
-    },
-    {
-      "etiqueta": "Modèles IA lancés en 2026",
-      "valor": "457",
-      "fuente": null
-    },
-    {
-      "etiqueta": "Chiffre d’affaires groupe Plásticos Dúrex",
-      "valor": "50 M€",
-      "fuente": null
+      "etiqueta": "Probabilité FOMC janv.",
+      "valor": "87,3 %",
+      "fuente": "FinanceFeeds"
     }
   ],
   "horizontes": [
     {
       "horizonte": "Aujourd’hui",
-      "n": 2
+      "n": 4
     },
     {
       "horizonte": "Cette semaine",
-      "n": 2
+      "n": 4
     },
     {
       "horizonte": "Ce mois-ci",
-      "n": 3
+      "n": 5
     }
   ],
   "radar": null,
@@ -48,36 +48,95 @@
   },
   "secciones": [
     {
-      "titulo": "Chiffres clés",
-      "lineas": []
-    },
-    {
       "titulo": "Aujourd’hui",
-      "lineas": []
+      "lineas": [
+        {
+          "texto": "États-Unis et Israël lancent une campagne conjointe de frappes aériennes sur l’Iran avec des explosions à Téhéran et Machhad, provoquant une réaction législative des démocrates au Congrès promettant des lois contraignantes pour freiner le conflit",
+          "fuente": "Anadolu Ajansı"
+        },
+        {
+          "texto": "L’escalade fait bondir le pétrole : le contrat Brent mars grimpe de 7,13 % à 90,33 $ et le WTI février de 5,91 % à 80,87 $, obligeant la Corée du Sud à convoquer une réunion urgente d’approvisionnement pétrolier pour ce jour même face au risque sur ses routes d’importation asiatiques",
+          "fuente": "Yonhap"
+        },
+        {
+          "texto": "Le cessez-le-feu de deux jours entre la Russie et l’Ukraine expire à 2101 GMT le 2 janvier après 5 726 violations dénoncées par Kiev et 4 007 par Moscou, refermant la fenêtre de distension de Noël sans avancée politique",
+          "fuente": "Anadolu Ajansı"
+        },
+        {
+          "texto": "Dans les actifs numériques, le Bitcoin chute depuis 49 600 $ et réduit drastiquement les valeurs rentables du top 100 mondial, tandis qu’en IA ouverte Soniva Labs publie Qwen3.8-Flash-Next-W3W4-RDNA4 (123,96 B paramètres, 5,52 B actifs) optimisé pour AMD RDNA4 avec 93,5 % au GSM8K",
+          "fuente": "BeInCrypto, AIFOD"
+        }
+      ]
     },
     {
       "titulo": "Cette semaine",
       "lineas": [
         {
-          "texto": "OpenAI publie son rapport actualisé \"Research Acceleration: The Jagged Frontier\" révélant les notes de sept modèles internes antérieurs, de 155,7 (Altair) à 176,3 (Gacrux), ce dernier se situant à seulement 0,6 point de GPT-Ada",
-          "fuente": "GPT-7 Is Coming, OpenAI Just Revealed Its Secret AI Models"
+          "texto": "États-Unis et Chine prorrogent de six mois (jusqu’au 10 juillet 2027) l’accord commercial de Busan d’octobre 2025, évitant l’échéance du 10 janvier et maintenant suspendus les tarifs douaniers les plus pénalisants",
+          "fuente": "Kuehne + Nagel"
+        },
+        {
+          "texto": "Donald Tusk avertit dans son discours du Nouvel An que la guerre hybride, les cyberattaques et la désinformation depuis Moscou s’intensifieront de manière exceptionnelle en 2027 contre les partenaires de l’OTAN, s’alignant avec la nouvelle stratégie extérieure polonaise 2026-2030 qui consacre la Russie comme menace systémique",
+          "fuente": "Anadolu Ajansı"
+        },
+        {
+          "texto": "Les comptes rendus de la Fed des 8-9 décembre montrent un soutien quasi unanime à de nouvelles hausses ; les contrats à terme CME attribuent une probabilité de 87,3 % à une hausse de 25 points de base les 26-27 janvier portant la fourchette à 4,25 %-4,50 %",
+          "fuente": "FinanceFeeds"
+        },
+        {
+          "texto": "En Espagne, l’Ordre TED/1358/2026 relève l’objectif d’économie d’énergie de 6 % jusqu’à 850 ktep et élargit le périmètre des obligés à contribuer au FNEE depuis le 1er janvier 2027, tandis que l’Ordre TED/1395/2026 fixe les nouveaux tarifs du système électrique pour l’exercice 2027 tout entier",
+          "fuente": "Centro de Formación Jurídica (CFJ)"
         }
       ]
     },
     {
       "titulo": "Ce mois-ci",
-      "lineas": []
+      "lineas": [
+        {
+          "texto": "La BCE fixe lors de sa réunion du 17 décembre le taux de dépôt à 2,75 % et le taux de refinancement à 2,90 %, laissant à Pablo Hernández de Cos (prise de fonction le 8 février) des projections d’inflation générale et sous-jacente de 3,1 % et 2,8 % pour 2027",
+          "fuente": "The European Post"
+        },
+        {
+          "texto": "TTR Data clôt les neuf premiers mois de 2026 avec 2 261 opérations et 73 803 M€ en Espagne, des baisses annuelles de 15 % en nombre et 6 % en volume, en tête dans l’immobilier avec 510 deals",
+          "fuente": "Iberian Lawyer"
+        },
+        {
+          "texto": "Les centres de données captent 60 % de la valeur des opérations de cession et acquisition d’entreprises dans l’infrastructure numérique ibérique, portés par des contrats de puissance garantie et des permis réglementaires stricts",
+          "fuente": "TMT Finance / Datasite"
+        },
+        {
+          "texto": "La plateforme électronique centralisée des Certificats d’Économie d’Énergie entre en vigueur le 1er janvier 2027 exigeant une déclaration contraignante du prix, de la quantité et de l’année d’expiration à chaque transmission",
+          "fuente": "Energía Estratégica"
+        },
+        {
+          "texto": "BenchLeader place Claude Opus 5.6 au sommet mondial avec 87,0 points et 89,4 en codification, tandis qu’OpenAI, Google et Anthropic procèdent à des obsolescences massives de modèles et à des révisions tarifaires (Gemini double l’entrée flash à 1,50 $ par million de tokens depuis le 1er janvier) dans les premières semaines de 2027",
+          "fuente": "BenchLeader, CloudInsight"
+        }
+      ]
     },
     {
       "titulo": "Radar stratégique",
       "lineas": [],
       "subsecciones": [
         {
-          "titulo": "Atouts pour CT Advisory",
-          "lineas": []
+          "titulo": "Edges pour CT Advisory",
+          "lineas": [
+            {
+              "texto": "Le double arrêté ministériel sur l’énergie (TED/1358 et TED/1395) et la plateforme CAE obligatoire depuis le 1er janvier créent un train réglementaire immédiat qui oblige les fournisseurs d’énergie et les consommateurs directs à réviser leurs dépenses d’investissement et leur structure de coûts, ouvrant un mandat de conseil en restructuration de bilans et en efficacité fiscale",
+              "fuente": "Energía Estratégica"
+            },
+            {
+              "texto": "57 % des dirigeants de PME de plus de 55 ans et la baisse de 15 % du flux d’opérations en 2026 avec des fonds sélectifs sur le marché intermédiaire valident la thèse de croissance externe par acquisitions successives en succession familiale avec due diligence renforcée",
+              "fuente": "Capital-Riesgo.es, Iberian Lawyer"
+            },
+            {
+              "texto": "La concentration de 60 % de la valeur des opérations de cession et acquisition d’entreprises numériques dans les centres de données avec contrats de puissance garantie signale des niches de roll-up dans les infrastructures énergétiques critiques",
+              "fuente": "TMT Finance / Datasite"
+            }
+          ]
         }
       ]
     }
   ],
-  "markdown": "## Aujourd’hui\nPologne adopte sa stratégie extérieure 2026-2030 sous la houlette de Radosław Sikorski, consacrant la Russie comme menace systémique de long terme pour la sécurité européenne et élevant la sécurité économique et la transition énergétique à des axes prioritaires de sa diplomatie.\n\nLe bilan rétrospectif de 2026 certifie la marginalisation diplomatique de l’UE en Ukraine et au Moyen-Orient, attribuée à l’absence d’anticipation stratégique et à la fragmentation des 27.\n\nSources : A year of hardball diplomacy and mass evacuations. Poland\\'s foreign policy in 2026, How Ukraine, Iran wars exposed Europe\\'s declining global influence: RS\n\n## Cette semaine\nLa trêve du Nouvel An en Ukraine entre en vigueur à 21 h 01 GMT mercredi avec un recul généralisé de l’intensité et un échange de 350 prisonniers par camp, médiaté par les États-Unis et les Émirats arabes unis.\n\nOpenAI publie son rapport actualisé \"Research Acceleration: The Jagged Frontier\" révélant les notes de sept modèles internes antérieurs, de 155,7 (Altair) à 176,3 (Gacrux), ce dernier se situant à seulement 0,6 point de GPT-Ada.\n\nSources : Russia-Ukraine New Year\\'s truce appears to hold | The Daily Star, GPT-7 Is Coming, OpenAI Just Revealed Its Secret AI Models\n\n## Ce mois-ci\nLa BCE relève ses taux de 25 points de base le 17 décembre, troisième hausse de l’année, portant le taux de dépôt à 2,75 %, le taux de refinancement à 2,90 % et le taux marginal à 3,15 %, tandis que ses projections révisent l’inflation moyenne à 3,1 % pour 2026 et 2027 et repoussent le retour à 2 % à 2029, avec une croissance du PIB de 1,1 % et 1,4 % respectivement.\n\nAnthropic lance Claude Opus 5.6 et Sonnet 5.6 le 21 décembre en maintenant ses prix (Opus 4/20 USD, Sonnet 2/10 USD par million), OpenAI lance GPT-6.3 Astra le 11 à 8/40 USD avec un tarif dual de 16/60 USD pour les contextes supérieurs à 272k tokens, et Google DeepMind dévoile Gemini Helium le 18 à 1,5/7,5 USD, achevant une vague de lancements de frontière en deux semaines.\n\nSources : ECB Lifts Rates to 2.75% in Third Hike of 2026 as Lagarde Hands Over to de Cos, AI Model Releases December 2026: 48 Launches, GPT-6.2 Cyber, Claude Opus 5.6, AI News December 2026: 8 Stories and the Pattern Behind Them - YouTube, AI Model Releases December 2026: Opus 5.6, GPT-6.3 Astra - BeevR\n\n## Radar stratégique\n### Opérations et marché des entreprises\nPlásticos Dúrex execute sa quatrième plateforme industrielle transfrontalière (Espagne, Pologne, Mexique, Hongrie) atteignant 50 M€ et 500 employés, validant la thèse de buy-and-build industriel sur le lower mid-market avec des multiples de sortie soutenus par la pression de rotation des fonds (véhicules de continuation à 20 % selon DC Advisory) et la concentration du dealflow dans l’hôtellerie-restauration (39 deals depuis 2024, 4 fois le rythme antérieur).\n\nSources : Noticias - Compraventa de Empresas - Corporate Finance - M&A - Albia IMAP, La actividad de M&A crecerá un 15% en 2026 ante la presión de los fondos para rotar carteras, según DC Advisory - Capital-Riesgo.es"
+  "markdown": "## Aujourd’hui\nÉtats-Unis et Israël lancent une campagne conjointe de frappes aériennes sur l’Iran avec des explosions à Téhéran et Machhad, provoquant une réaction législative des démocrates au Congrès promettant des lois contraignantes pour freiner le conflit.\n\nL’escalade fait bondir le pétrole : le contrat Brent mars grimpe de 7,13 % à 90,33 $ et le WTI février de 5,91 % à 80,87 $, obligeant la Corée du Sud à convoquer une réunion urgente d’approvisionnement pétrolier pour ce jour même face au risque sur ses routes d’importation asiatiques.\n\nLe cessez-le-feu de deux jours entre la Russie et l’Ukraine expire à 2101 GMT le 2 janvier après 5 726 violations dénoncées par Kiev et 4 007 par Moscou, refermant la fenêtre de distension de Noël sans avancée politique.\n\nDans les actifs numériques, le Bitcoin chute depuis 49 600 $ et réduit drastiquement les valeurs rentables du top 100 mondial, tandis qu’en IA ouverte Soniva Labs publie Qwen3.8-Flash-Next-W3W4-RDNA4 (123,96 B paramètres, 5,52 B actifs) optimisé pour AMD RDNA4 avec 93,5 % au GSM8K.\n\nSources : Anadolu Ajansı, Yonhap, BeInCrypto, AIFOD\n\n## Cette semaine\nÉtats-Unis et Chine prorrogent de six mois (jusqu’au 10 juillet 2027) l’accord commercial de Busan d’octobre 2025, évitant l’échéance du 10 janvier et maintenant suspendus les tarifs douaniers les plus pénalisants.\n\nDonald Tusk avertit dans son discours du Nouvel An que la guerre hybride, les cyberattaques et la désinformation depuis Moscou s’intensifieront de manière exceptionnelle en 2027 contre les partenaires de l’OTAN, s’alignant avec la nouvelle stratégie extérieure polonaise 2026-2030 qui consacre la Russie comme menace systémique.\n\nLes comptes rendus de la Fed des 8-9 décembre montrent un soutien quasi unanime à de nouvelles hausses ; les contrats à terme CME attribuent une probabilité de 87,3 % à une hausse de 25 points de base les 26-27 janvier portant la fourchette à 4,25 %-4,50 %.\n\nEn Espagne, l’Ordre TED/1358/2026 relève l’objectif d’économie d’énergie de 6 % jusqu’à 850 ktep et élargit le périmètre des obligés à contribuer au FNEE depuis le 1er janvier 2027, tandis que l’Ordre TED/1395/2026 fixe les nouveaux tarifs du système électrique pour l’exercice 2027 tout entier.\n\nSources : Kuehne + Nagel, Anadolu Ajansı, FinanceFeeds, El Periódico de la Energía, Centro de Formación Jurídica (CFJ)\n\n## Ce mois-ci\nLa BCE fixe lors de sa réunion du 17 décembre le taux de dépôt à 2,75 % et le taux de refinancement à 2,90 %, laissant à Pablo Hernández de Cos (prise de fonction le 8 février) des projections d’inflation générale et sous-jacente de 3,1 % et 2,8 % pour 2027.\n\nTTR Data clôt les neuf premiers mois de 2026 avec 2 261 opérations et 73 803 M€ en Espagne, des baisses annuelles de 15 % en nombre et 6 % en volume, en tête dans l’immobilier avec 510 deals.\n\nLes centres de données captent 60 % de la valeur des opérations de cession et acquisition d’entreprises dans l’infrastructure numérique ibérique, portés par des contrats de puissance garantie et des permis réglementaires stricts.\n\nLa plateforme électronique centralisée des Certificats d’Économie d’Énergie entre en vigueur le 1er janvier 2027 exigeant une déclaration contraignante du prix, de la quantité et de l’année d’expiration à chaque transmission.\n\nBenchLeader place Claude Opus 5.6 au sommet mondial avec 87,0 points et 89,4 en codification, tandis qu’OpenAI, Google et Anthropic procèdent à des obsolescences massives de modèles et à des révisions tarifaires (Gemini double l’entrée flash à 1,50 $ par million de tokens depuis le 1er janvier) dans les premières semaines de 2027.\n\nSources : The European Post, Iberian Lawyer, TMT Finance / Datasite, Energía Estratégica, BenchLeader, CloudInsight\n\n## Radar stratégique\n### Opérations et marché d’entreprise\nLe double arrêté ministériel sur l’énergie (TED/1358 et TED/1395) et la plateforme CAE obligatoire depuis le 1er janvier créent un train réglementaire immédiat qui oblige les fournisseurs d’énergie et les consommateurs directs à réviser leurs dépenses d’investissement et leur structure de coûts, ouvrant un mandat de conseil en restructuration de bilans et en efficacité fiscale.\n\n57 % des dirigeants de PME de plus de 55 ans et la baisse de 15 % du flux d’opérations en 2026 avec des fonds sélectifs sur le marché intermédiaire valident la thèse de croissance externe par acquisitions successives en succession familiale avec due diligence renforcée.\n\nLa concentration de 60 % de la valeur des opérations de cession et acquisition d’entreprises numériques dans les centres de données avec contrats de puissance garantie signale des niches de roll-up dans les infrastructures énergétiques critiques.\n\nSources : El Periódico de la Energía, Centro de Formación Jurídica (CFJ), Energía Estratégica, Capital-Riesgo.es, Iberian Lawyer, TMT Finance / Datasite"
 }
